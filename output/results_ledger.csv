@@ -1,4 +1,8 @@
 ﻿slip_id,date,slip_name,total_odds,legs_count,average_confidence,status,stake,payout,profit,winning_legs_count,lost_legs_count
+2026-11-24-10odds,2026-11-24,Onítẹ́tẹ́ 10-Odds Multiplier Slip,6.45,8,77.6,LOST,1.0,0.0,-1.0,4,2
+2026-11-24-5odds,2026-11-24,Onítẹ́tẹ́ 5-Odds Banker Slip,4.53,6,76.9,PENDING,1.0,0.0,0.0,4,0
+2026-11-24-3odds,2026-11-24,Onítẹ́tẹ́ 3-Odds Banker Slip,2.05,4,82.5,PENDING,1.0,0.0,0.0,3,0
+2026-11-24-1.5odds,2026-11-24,Onítẹ́tẹ́ 1.5-Odds Ultra Banker Slip,1.48,3,91.5,PENDING,1.0,0.0,0.0,2,0
 2026-11-23-10odds,2026-11-23,Onítẹ́tẹ́ 10-Odds Multiplier Slip,6.55,8,79.7,PENDING,1.0,0.0,0.0,7,0
 2026-11-23-5odds,2026-11-23,Onítẹ́tẹ́ 5-Odds Banker Slip,3.39,5,80.2,WON,1.0,3.39,2.39,5,0
 2026-11-23-3odds,2026-11-23,Onítẹ́tẹ́ 3-Odds Banker Slip,2.22,4,84.9,WON,1.0,2.22,1.22,4,0
