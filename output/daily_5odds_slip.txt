@@ -5,76 +5,74 @@
 --- [ 1.5-ODDS ULTRA BANKER ] ---
 >> ONÍTẸ́TẸ́ 1.5-ODDS ULTRA BANKER SLIP
    Ultra-conservative 2-3 leg banker ticket with top-tier statistical safety.
-   Total Odds: 1.25x  |  Avg Confidence: 94.7%  |  Legs: 2
+   Total Odds: 1.25x  |  Avg Confidence: 95.3%  |  Legs: 2
 --------------------------------------------------------------------------------------------
 Time   | Fixture                      | Market         | Selection                  | Odds  | Conf
 --------------------------------------------------------------------------------------------
-19:45  | Cardiff Metro vs Airbus UK Bro | Goals          | Over 1.5 Goals             | 1.12x | 94.7%
-       ↳ Justification: Over 1.5 Goals: 94% model rating + 4.1 avg recent match goals.
-13:00  | Al-Sailiya vs Al-Gharafa     | Goals          | Over 1.5 Goals             | 1.12x | 94.7%
-       ↳ Justification: Over 1.5 Goals: 94% model rating + 3.8 avg recent match goals.
+20:00  | Real Madrid vs Deportivo Ala | Goals          | Over 1.5 Goals             | 1.12x | 95.3%
+       ↳ Justification: Over 1.5 Goals: 95% model rating + 3.9 avg recent match goals.
+15:00  | Bodo/Glimt vs KFUM Oslo      | Goals          | Over 1.5 Goals             | 1.12x | 95.3%
+       ↳ Justification: Over 1.5 Goals: 95% model rating + 3.3 avg recent match goals.
 
 --- [ 3-ODDS BANKER ] ---
 >> ONÍTẸ́TẸ́ 3-ODDS BANKER SLIP
    High-probability 3-4 leg slip with balanced, multi-market safety picks.
-   Total Odds: 2.04x  |  Avg Confidence: 82.8%  |  Legs: 4
+   Total Odds: 2.19x  |  Avg Confidence: 83.0%  |  Legs: 4
 --------------------------------------------------------------------------------------------
 Time   | Fixture                      | Market         | Selection                  | Odds  | Conf
 --------------------------------------------------------------------------------------------
-12:30  | Haras El Hodo vs Pharco FC   | Double Chance  | Haras El Hodood or Draw (1 | 1.19x | 86.8%
+14:30  | FSV Mainz 05 vs Union Berlin | Double Chance  | FSV Mainz 05 or Draw (1X)  | 1.18x | 83.8%
+       ↳ Justification: Double Chance 1X: 79% non-loss probability, Home won/drew 3/10 recent matches.
+16:30  | ASD Sorrento vs Cosenza      | Double Chance  | ASD Sorrento or Draw (1X)  | 1.19x | 83.5%
+       ↳ Justification: Double Chance 1X: 78% non-loss probability, Home won/drew 9/10 recent matches.
+15:00  | Worcester vs Leiston FC      | Double Chance  | Worcester or Draw (1X)     | 1.19x | 83.5%
        ↳ Justification: Double Chance 1X: 78% non-loss probability, Home won/drew 6/10 recent matches.
-17:00  | Shooting Star vs Rivers United | Double Chance  | Shooting Stars or Draw (1X | 1.19x | 83.5%
-       ↳ Justification: Double Chance 1X: 78% non-loss probability, Home won/drew 10/10 recent matches.
-13:00  | Al-Sailiya vs Al-Gharafa     | Goals          | Over 2.5 Goals             | 1.19x | 80.8%
-       ↳ Justification: Over 2.5 Goals: High-tempo matchup (78% model) with 3.8 combined goals/game.
-19:45  | Cardiff Metro vs Airbus UK Bro | Goals          | Over 2.5 Goals             | 1.21x | 80.2%
-       ↳ Justification: Over 2.5 Goals: High-tempo matchup (77% model) with 4.1 combined goals/game.
+15:00  | Rangers vs Falkirk           | 1X2            | Rangers To Win             | 1.31x | 81.1%
+       ↳ Justification: Straight Home Win: 71% model prob + 100% crowd consensus + strong home form.
 
 --- [ 5-ODDS BANKER ] ---
 >> ONÍTẸ́TẸ́ 5-ODDS BANKER SLIP
    Classic Onítẹ́tẹ́ 5-odds multi-market accumulator with strict risk filters.
-   Total Odds: 3.40x  |  Avg Confidence: 79.4%  |  Legs: 6
+   Total Odds: 3.76x  |  Avg Confidence: 80.2%  |  Legs: 6
 --------------------------------------------------------------------------------------------
 Time   | Fixture                      | Market         | Selection                  | Odds  | Conf
 --------------------------------------------------------------------------------------------
-19:45  | Cardiff Metro vs Airbus UK Bro | Goals          | Over 2.5 Goals             | 1.21x | 80.2%
-       ↳ Justification: Over 2.5 Goals: High-tempo matchup (77% model) with 4.1 combined goals/game.
-18:30  | SC Kriens vs FC Aarau        | Goals          | Over 2.5 Goals             | 1.21x | 80.2%
+15:00  | Rangers vs Falkirk           | 1X2            | Rangers To Win             | 1.31x | 81.1%
+       ↳ Justification: Straight Home Win: 71% model prob + 100% crowd consensus + strong home form.
+12:15  | Al Hazem vs Al-Nassr Riya    | Goals          | Over 2.5 Goals             | 1.21x | 80.2%
        ↳ Justification: Over 2.5 Goals: High-tempo matchup (77% model) with 3.5 combined goals/game.
-19:30  | Llanelli Town vs Cardiff Draco | Goals          | Over 2.5 Goals             | 1.22x | 79.6%
-       ↳ Justification: Over 2.5 Goals: High-tempo matchup (76% model) with 4.0 combined goals/game.
-11:30  | Shams Azar Qa vs Kheybar Khorr | Half Time      | 1st Half Under 1.5 Goals   | 1.20x | 79.5%
-       ↳ Justification: First Half Under 1.5 Goals: 77% model rating, disciplined early match pace.
-17:30  | FC Heidenheim vs FC Nurnberg | BTS            | Both Teams To Score (Yes)  | 1.26x | 78.4%
-       ↳ Justification: Both Teams To Score (Yes): 74% model prob, verified dual scoring consistency in recent form.
-13:00  | Al-Sailiya vs Al-Gharafa     | BTS            | Both Teams To Score (Yes)  | 1.26x | 78.4%
-       ↳ Justification: Both Teams To Score (Yes): 74% model prob, verified dual scoring consistency in recent form.
+16:00  | Apoel vs Krasava Ypson       | Goals          | Over 2.5 Goals             | 1.21x | 80.2%
+       ↳ Justification: Over 2.5 Goals: High-tempo matchup (77% model) with 3.4 combined goals/game.
+15:00  | Leicester vs Mansfield       | Goals          | Over 2.5 Goals             | 1.21x | 80.2%
+       ↳ Justification: Over 2.5 Goals: High-tempo matchup (77% model) with 3.1 combined goals/game.
+18:00  | FCSB vs Csikszereda          | 1X2            | FCSB To Win                | 1.35x | 80.0%
+       ↳ Justification: Straight Home Win: 69% model prob + 100% crowd consensus + strong home form.
+12:30  | Exeter vs Crawley Town       | DNB            | Exeter (Draw No Bet)       | 1.20x | 79.8%
+       ↳ Justification: Home Draw No Bet (1 DNB): High win probability with draw refund protection (84% non-loss).
 
 --- [ 10-ODDS MULTIPLIER ] ---
 >> ONÍTẸ́TẸ́ 10-ODDS MULTIPLIER SLIP
    High-yield 5-8 leg accumulator across diversified high-confidence market selections.
-   Total Odds: 7.44x  |  Avg Confidence: 78.6%  |  Legs: 9
+   Total Odds: 6.66x  |  Avg Confidence: 79.7%  |  Legs: 8
 --------------------------------------------------------------------------------------------
 Time   | Fixture                      | Market         | Selection                  | Odds  | Conf
 --------------------------------------------------------------------------------------------
-19:30  | Llanelli Town vs Cardiff Draco | Goals          | Over 2.5 Goals             | 1.22x | 79.6%
-       ↳ Justification: Over 2.5 Goals: High-tempo matchup (76% model) with 4.0 combined goals/game.
-13:00  | Hapoel Kfar S vs Hapoel Kfar S | Goals          | Over 2.5 Goals             | 1.24x | 79.0%
-       ↳ Justification: Over 2.5 Goals: High-tempo matchup (75% model) with 4.3 combined goals/game.
-13:00  | Maccabi Ahi N vs Kiryat Yam  | Goals          | Over 2.5 Goals             | 1.24x | 79.0%
-       ↳ Justification: Over 2.5 Goals: High-tempo matchup (75% model) with 3.9 combined goals/game.
-23:35  | Deportivo Cal vs Bucaramanga | DNB            | Deportivo Cali (Draw No Be | 1.23x | 78.6%
-       ↳ Justification: Home Draw No Bet (1 DNB): High win probability with draw refund protection (84% non-loss).
-17:30  | FC Heidenheim vs FC Nurnberg | BTS            | Both Teams To Score (Yes)  | 1.26x | 78.4%
-       ↳ Justification: Both Teams To Score (Yes): 74% model prob, verified dual scoring consistency in recent form.
-13:00  | Al-Sailiya vs Al-Gharafa     | BTS            | Both Teams To Score (Yes)  | 1.26x | 78.4%
-       ↳ Justification: Both Teams To Score (Yes): 74% model prob, verified dual scoring consistency in recent form.
-19:30  | Bangor 1876 vs Mold Alexandr | Goals          | Over 2.5 Goals             | 1.26x | 78.4%
-       ↳ Justification: Over 2.5 Goals: High-tempo matchup (74% model) with 4.0 combined goals/game.
-17:00  | Usti Nad Labe vs Kromeriz    | Goals          | Over 2.5 Goals             | 1.27x | 77.8%
-       ↳ Justification: Over 2.5 Goals: High-tempo matchup (73% model) with 3.0 combined goals/game.
-18:00  | Hansa Rostock vs TSV Havelse | Goals          | Over 2.5 Goals             | 1.27x | 77.8%
-       ↳ Justification: Over 2.5 Goals: High-tempo matchup (73% model) with 3.9 combined goals/game.
+15:00  | Rangers vs Falkirk           | 1X2            | Rangers To Win             | 1.31x | 81.1%
+       ↳ Justification: Straight Home Win: 71% model prob + 100% crowd consensus + strong home form.
+18:00  | FCSB vs Csikszereda          | 1X2            | FCSB To Win                | 1.35x | 80.0%
+       ↳ Justification: Straight Home Win: 69% model prob + 100% crowd consensus + strong home form.
+17:30  | VfB Stuttgart vs Eintracht Fra | Goals          | Over 2.5 Goals             | 1.22x | 79.6%
+       ↳ Justification: Over 2.5 Goals: High-tempo matchup (76% model) with 2.8 combined goals/game.
+17:00  | Maccabi Tel A vs Hapoel Petah  | Goals          | Over 2.5 Goals             | 1.22x | 79.6%
+       ↳ Justification: Over 2.5 Goals: High-tempo matchup (76% model) with 3.0 combined goals/game.
+17:00  | FC Vaduz vs FC Zurich        | Goals          | Over 2.5 Goals             | 1.22x | 79.6%
+       ↳ Justification: Over 2.5 Goals: High-tempo matchup (76% model) with 3.6 combined goals/game.
+15:00  | Merthyr vs Worksop           | BTS            | Both Teams To Score (Yes)  | 1.22x | 79.6%
+       ↳ Justification: Both Teams To Score (Yes): 76% model prob, verified dual scoring consistency in recent form.
+19:45  | Inter vs Genoa               | 1X2            | Inter To Win               | 1.37x | 79.4%
+       ↳ Justification: Straight Home Win: 68% model prob + 100% crowd consensus + strong home form.
+11:00  | Gedania Gdans vs Elana Torun | BTS            | Both Teams To Score (Yes)  | 1.24x | 79.0%
+       ↳ Justification: Both Teams To Score (Yes): 75% model prob, verified dual scoring consistency in recent form.
 
 --------------------------------------------------------------------------------------------
 💡 Execution Strategy: Multi-market diversified selections across high-confidence ratings.
