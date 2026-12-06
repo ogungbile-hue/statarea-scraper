@@ -9,72 +9,70 @@
 --------------------------------------------------------------------------------------------
 Time   | Fixture                      | Market         | Selection                  | Odds  | Conf
 --------------------------------------------------------------------------------------------
-12:00  | Barcelona vs Celta Vigo      | Goals          | Over 1.5 Goals             | 1.12x | 95.3%
-       ↳ Justification: Over 1.5 Goals: 95% model rating + 3.6 avg recent match goals.
-09:00  | Frosinone vs Inter           | Goals          | Over 1.5 Goals             | 1.12x | 95.3%
-       ↳ Justification: Over 1.5 Goals: 95% model rating + 3.5 avg recent match goals.
+04:15  | Johor Darul T vs Kuala Lumpur | Goals          | Over 1.5 Goals             | 1.12x | 95.3%
+       ↳ Justification: Over 1.5 Goals: 95% model rating + 3.1 avg recent match goals.
+04:00  | BFC Preussen vs Chemnitzer FC | Goals          | Over 1.5 Goals             | 1.12x | 95.3%
+       ↳ Justification: Over 1.5 Goals: 95% model rating + 3.1 avg recent match goals.
 
 --- [ 3-ODDS BANKER ] ---
 >> ONÍTẸ́TẸ́ 3-ODDS BANKER SLIP
    High-probability 3-4 leg slip with balanced, multi-market safety picks.
-   Total Odds: 2.05x  |  Avg Confidence: 85.4%  |  Legs: 4
+   Total Odds: 2.11x  |  Avg Confidence: 83.7%  |  Legs: 4
 --------------------------------------------------------------------------------------------
 Time   | Fixture                      | Market         | Selection                  | Odds  | Conf
 --------------------------------------------------------------------------------------------
-06:00  | Spartak Subot vs Jedinstvo Ub | Double Chance  | Spartak Subotica or Draw ( | 1.18x | 87.4%
+06:30  | Brindisi vs Manfredonia      | Double Chance  | Brindisi or Draw (1X)      | 1.18x | 84.2%
        ↳ Justification: Double Chance 1X: 79% non-loss probability, Home won/drew 6/10 recent matches.
-09:30  | Eintracht Fra vs Werder Bremen | Double Chance  | Eintracht Frankfurt or Dra | 1.19x | 86.8%
-       ↳ Justification: Double Chance 1X: 78% non-loss probability, Home won/drew 9/10 recent matches.
-06:00  | Ynyshir Albio vs Afan Lido   | Double Chance  | Ynyshir Albions FC or Draw | 1.18x | 84.2%
-       ↳ Justification: Double Chance 1X: 79% non-loss probability, Home won/drew 8/10 recent matches.
-12:00  | Barcelona vs Celta Vigo      | 1X2            | Barcelona To Win           | 1.24x | 83.2%
+09:00  | NK Dinamo Zag vs NK Osijek   | 1X2            | NK Dinamo Zagreb To Win    | 1.22x | 83.8%
+       ↳ Justification: Straight Home Win: 76% model prob + 100% crowd consensus + strong home form.
+08:00  | Kristiansund  vs Lillestrom  | Double Chance  | Draw or Lillestrom (X2)    | 1.18x | 83.7%
+       ↳ Justification: Double Chance X2: 79% non-loss probability, Away side unbeaten in 5/10 recent outings.
+09:30  | PAOK vs Volos NPS            | 1X2            | PAOK To Win                | 1.24x | 83.2%
        ↳ Justification: Straight Home Win: 75% model prob + 100% crowd consensus + strong home form.
 
 --- [ 5-ODDS BANKER ] ---
 >> ONÍTẸ́TẸ́ 5-ODDS BANKER SLIP
    Classic Onítẹ́tẹ́ 5-odds multi-market accumulator with strict risk filters.
-   Total Odds: 3.51x  |  Avg Confidence: 81.5%  |  Legs: 6
+   Total Odds: 3.38x  |  Avg Confidence: 81.5%  |  Legs: 6
 --------------------------------------------------------------------------------------------
 Time   | Fixture                      | Market         | Selection                  | Odds  | Conf
 --------------------------------------------------------------------------------------------
-05:00  | Maccabi Tel A vs Ironi Tiberia | 1X2            | Maccabi Tel Aviv To Win    | 1.22x | 83.8%
+09:00  | NK Dinamo Zag vs NK Osijek   | 1X2            | NK Dinamo Zagreb To Win    | 1.22x | 83.8%
        ↳ Justification: Straight Home Win: 76% model prob + 100% crowd consensus + strong home form.
-12:00  | Barcelona vs Celta Vigo      | 1X2            | Barcelona To Win           | 1.24x | 83.2%
+09:30  | PAOK vs Volos NPS            | 1X2            | PAOK To Win                | 1.24x | 83.2%
        ↳ Justification: Straight Home Win: 75% model prob + 100% crowd consensus + strong home form.
-11:45  | Monaco vs Angers             | 1X2            | Monaco To Win              | 1.31x | 81.1%
-       ↳ Justification: Straight Home Win: 71% model prob + 100% crowd consensus + strong home form.
-09:00  | Valerenga vs Rosenborg       | Goals          | Over 2.5 Goals             | 1.21x | 80.2%
-       ↳ Justification: Over 2.5 Goals: High-tempo matchup (77% model) with 3.5 combined goals/game.
-08:30  | Motor Lublin vs Lech Poznan  | Goals          | Over 2.5 Goals             | 1.21x | 80.2%
-       ↳ Justification: Over 2.5 Goals: High-tempo matchup (77% model) with 3.2 combined goals/game.
-05:00  | SC Verl vs FC Ingolstadt     | Goals          | Over 2.5 Goals             | 1.21x | 80.2%
-       ↳ Justification: Over 2.5 Goals: High-tempo matchup (77% model) with 3.2 combined goals/game.
+05:00  | Besiktas vs Samsunspor       | 1X2            | Besiktas To Win            | 1.26x | 82.7%
+       ↳ Justification: Straight Home Win: 74% model prob + 100% crowd consensus + strong home form.
+04:30  | VfL Wolfsburg vs FC Magdeburg | Goals          | Over 2.5 Goals             | 1.21x | 80.2%
+       ↳ Justification: Over 2.5 Goals: High-tempo matchup (77% model) with 3.9 combined goals/game.
+10:30  | UD Ibiza vs Gimnastic Tar    | DNB            | UD Ibiza (Draw No Bet)     | 1.20x | 79.8%
+       ↳ Justification: Home Draw No Bet (1 DNB): High win probability with draw refund protection (84% non-loss).
+04:00  | Radnicki 1923 vs FK Partizan | Goals          | Over 2.5 Goals             | 1.22x | 79.6%
+       ↳ Justification: Over 2.5 Goals: High-tempo matchup (76% model) with 3.5 combined goals/game.
 
 --- [ 10-ODDS MULTIPLIER ] ---
 >> ONÍTẸ́TẸ́ 10-ODDS MULTIPLIER SLIP
    High-yield 5-8 leg accumulator across diversified high-confidence market selections.
-   Total Odds: 7.73x  |  Avg Confidence: 80.4%  |  Legs: 9
+   Total Odds: 6.39x  |  Avg Confidence: 79.8%  |  Legs: 8
 --------------------------------------------------------------------------------------------
 Time   | Fixture                      | Market         | Selection                  | Odds  | Conf
 --------------------------------------------------------------------------------------------
-05:00  | Maccabi Tel A vs Ironi Tiberia | 1X2            | Maccabi Tel Aviv To Win    | 1.22x | 83.8%
-       ↳ Justification: Straight Home Win: 76% model prob + 100% crowd consensus + strong home form.
-12:00  | Barcelona vs Celta Vigo      | 1X2            | Barcelona To Win           | 1.24x | 83.2%
+09:30  | PAOK vs Volos NPS            | 1X2            | PAOK To Win                | 1.24x | 83.2%
        ↳ Justification: Straight Home Win: 75% model prob + 100% crowd consensus + strong home form.
-11:45  | Monaco vs Angers             | 1X2            | Monaco To Win              | 1.31x | 81.1%
-       ↳ Justification: Straight Home Win: 71% model prob + 100% crowd consensus + strong home form.
-08:00  | Mamelodi Sund vs Polokwane Cit | 1X2            | Mamelodi Sundowns To Win   | 1.33x | 80.5%
-       ↳ Justification: Straight Home Win: 70% model prob + 100% crowd consensus + strong home form.
-04:15  | Rodina vs CSKA Moscow        | Goals          | Over 2.5 Goals             | 1.24x | 79.0%
-       ↳ Justification: Over 2.5 Goals: High-tempo matchup (75% model) with 3.0 combined goals/game.
-09:15  | The New Saint vs Penybont FC | Goals          | Over 2.5 Goals             | 1.24x | 79.0%
-       ↳ Justification: Over 2.5 Goals: High-tempo matchup (75% model) with 4.0 combined goals/game.
-05:00  | VfB Stuttgart vs SG Sonnenhof  | Goals          | Over 2.5 Goals             | 1.24x | 79.0%
-       ↳ Justification: Over 2.5 Goals: High-tempo matchup (75% model) with 4.0 combined goals/game.
-06:30  | Lechia Gdansk vs Chrobry Glogo | Goals          | Over 2.5 Goals             | 1.24x | 79.0%
-       ↳ Justification: Over 2.5 Goals: High-tempo matchup (75% model) with 3.0 combined goals/game.
-06:00  | Pontardawe To vs Trethomas Blu | BTS            | Both Teams To Score (Yes)  | 1.24x | 79.0%
-       ↳ Justification: Both Teams To Score (Yes): 75% model prob, verified dual scoring consistency in recent form.
+05:00  | FC Midtjyllan vs Silkeborg   | 1X2            | FC Midtjylland To Win      | 1.35x | 80.0%
+       ↳ Justification: Straight Home Win: 69% model prob + 100% crowd consensus + strong home form.
+04:00  | Radnicki 1923 vs FK Partizan | Goals          | Over 2.5 Goals             | 1.22x | 79.6%
+       ↳ Justification: Over 2.5 Goals: High-tempo matchup (76% model) with 3.5 combined goals/game.
+08:00  | Kongsvinger vs Stabaek       | Goals          | Over 2.5 Goals             | 1.22x | 79.6%
+       ↳ Justification: Over 2.5 Goals: High-tempo matchup (76% model) with 3.8 combined goals/game.
+04:00  | APS Bomett vs Posta Rangers  | DNB            | APS Bomett (Draw No Bet)   | 1.22x | 79.1%
+       ↳ Justification: Home Draw No Bet (1 DNB): High win probability with draw refund protection (84% non-loss).
+07:00  | Imortal vs Amora             | Half Time      | 1st Half Under 1.5 Goals   | 1.22x | 79.0%
+       ↳ Justification: First Half Under 1.5 Goals: 76% model rating, disciplined early match pace.
+06:00  | FC Monheim vs Ratingen SV    | Goals          | Over 2.5 Goals             | 1.24x | 79.0%
+       ↳ Justification: Over 2.5 Goals: High-tempo matchup (75% model) with 3.6 combined goals/game.
+07:00  | Tirsense vs Ponte Da Barc    | 1X2            | Tirsense To Win            | 1.39x | 78.8%
+       ↳ Justification: Straight Home Win: 67% model prob + 100% crowd consensus + strong home form.
 
 --------------------------------------------------------------------------------------------
 💡 Execution Strategy: Multi-market diversified selections across high-confidence ratings.
