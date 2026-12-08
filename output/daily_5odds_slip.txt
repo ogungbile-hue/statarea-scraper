@@ -5,76 +5,76 @@
 --- [ 1.5-ODDS ULTRA BANKER ] ---
 >> ONÍTẸ́TẸ́ 1.5-ODDS ULTRA BANKER SLIP
    Ultra-conservative 2-3 leg banker ticket with top-tier statistical safety.
-   Total Odds: 1.40x  |  Avg Confidence: 91.1%  |  Legs: 3
+   Total Odds: 1.40x  |  Avg Confidence: 93.4%  |  Legs: 3
 --------------------------------------------------------------------------------------------
 Time   | Fixture                      | Market         | Selection                  | Odds  | Conf
 --------------------------------------------------------------------------------------------
-12:00  | Bnei Yehuda T vs Maccabi Kabil | Goals          | Over 1.5 Goals             | 1.12x | 94.0%
-       ↳ Justification: Over 1.5 Goals: 93% model rating + 3.5 avg recent match goals.
-08:45  | Shenavarsazi  vs Havadar SC  | Double Chance  | Shenavarsazi Qeshm or Draw | 1.12x | 91.0%
-       ↳ Justification: Double Chance 1X: 88% non-loss probability, Home won/drew 8/10 recent matches.
-13:00  | Dinamo Bucure vs Otelul Galati | DNB            | Dinamo Bucuresti (Draw No  | 1.12x | 88.4%
-       ↳ Justification: Home Draw No Bet (1 DNB): High win probability with draw refund protection (90% non-loss).
+14:00  | Bayern Munich vs Slavia Praha | Goals          | Over 1.5 Goals             | 1.12x | 95.3%
+       ↳ Justification: Over 1.5 Goals: 95% model rating + 3.2 avg recent match goals.
+09:00  | Rivers United vs Doma United | Double Chance  | Rivers United or Draw (1X) | 1.12x | 92.8%
+       ↳ Justification: Double Chance 1X: 88% non-loss probability, Home won/drew 9/10 recent matches.
+13:45  | Ebbsfleet Uni vs Slough Town | DNB            | Ebbsfleet United (Draw No  | 1.12x | 92.1%
+       ↳ Justification: Home Draw No Bet (1 DNB): High win probability with draw refund protection (93% non-loss).
 
 --- [ 3-ODDS BANKER ] ---
 >> ONÍTẸ́TẸ́ 3-ODDS BANKER SLIP
    High-probability 3-4 leg slip with balanced, multi-market safety picks.
-   Total Odds: 2.71x  |  Avg Confidence: 78.2%  |  Legs: 4
+   Total Odds: 2.27x  |  Avg Confidence: 82.5%  |  Legs: 4
 --------------------------------------------------------------------------------------------
 Time   | Fixture                      | Market         | Selection                  | Odds  | Conf
 --------------------------------------------------------------------------------------------
-14:45  | Redditch vs Banbury Unite    | Double Chance  | Redditch or Draw (1X)      | 1.19x | 83.5%
-       ↳ Justification: Double Chance 1X: 78% non-loss probability, Home won/drew 7/10 recent matches.
-12:00  | Omonia Aradip vs Aris        | Goals          | Over 2.5 Goals             | 1.29x | 77.2%
-       ↳ Justification: Over 2.5 Goals: High-tempo matchup (72% model) with 3.1 combined goals/game.
-11:30  | Polonia Bytom vs Termalica Nie | BTS            | Both Teams To Score (Yes)  | 1.29x | 77.2%
-       ↳ Justification: Both Teams To Score (Yes): 72% model prob, verified dual scoring consistency in recent form.
-12:00  | Maccabi Herzl vs Hapoel Rishon | Goals          | Over 2.5 Goals             | 1.37x | 74.8%
-       ↳ Justification: Over 2.5 Goals: High-tempo matchup (68% model) with 3.2 combined goals/game.
+08:00  | L. R. Vicenza vs Mantova     | Double Chance  | Draw or Mantova (X2)       | 1.19x | 86.8%
+       ↳ Justification: Double Chance X2: 78% non-loss probability, Away side unbeaten in 5/10 recent outings.
+13:45  | Swansea vs Bolton            | Double Chance  | Swansea or Draw (1X)       | 1.18x | 82.2%
+       ↳ Justification: Double Chance 1X: 79% non-loss probability, Home won/drew 7/10 recent matches.
+11:45  | Viking vs Feyenoord          | Goals          | Over 2.5 Goals             | 1.18x | 81.4%
+       ↳ Justification: Over 2.5 Goals: High-tempo matchup (79% model) with 4.2 combined goals/game.
+14:00  | Bayern Munich vs Slavia Praha | 1X2            | Bayern Munich To Win       | 1.37x | 79.4%
+       ↳ Justification: Straight Home Win: 68% model prob + 100% crowd consensus + strong home form.
 
 --- [ 5-ODDS BANKER ] ---
 >> ONÍTẸ́TẸ́ 5-ODDS BANKER SLIP
    Classic Onítẹ́tẹ́ 5-odds multi-market accumulator with strict risk filters.
-   Total Odds: 4.50x  |  Avg Confidence: 77.1%  |  Legs: 6
+   Total Odds: 4.52x  |  Avg Confidence: 78.0%  |  Legs: 6
 --------------------------------------------------------------------------------------------
 Time   | Fixture                      | Market         | Selection                  | Odds  | Conf
 --------------------------------------------------------------------------------------------
-08:45  | Shenavarsazi  vs Havadar SC  | Half Time      | 1st Half Under 1.5 Goals   | 1.20x | 79.7%
+09:00  | El Geish vs Wadi Degla       | Half Time      | 1st Half Under 1.5 Goals   | 1.21x | 79.4%
        ↳ Justification: First Half Under 1.5 Goals: 77% model rating, disciplined early match pace.
-13:00  | Omonia 29th M vs Omonia      | Goals          | Over 2.5 Goals             | 1.24x | 79.0%
-       ↳ Justification: Over 2.5 Goals: High-tempo matchup (75% model) with 3.0 combined goals/game.
-11:30  | Polonia Bytom vs Termalica Nie | BTS            | Both Teams To Score (Yes)  | 1.29x | 77.2%
+14:00  | Bayern Munich vs Slavia Praha | 1X2            | Bayern Munich To Win       | 1.37x | 79.4%
+       ↳ Justification: Straight Home Win: 68% model prob + 100% crowd consensus + strong home form.
+14:00  | AEK Athens vs Galatasaray    | Goals          | Over 2.5 Goals             | 1.27x | 77.8%
+       ↳ Justification: Over 2.5 Goals: High-tempo matchup (73% model) with 3.3 combined goals/game.
+14:00  | Manchester Ut vs RB Leipzig  | BTS            | Both Teams To Score (Yes)  | 1.29x | 77.2%
        ↳ Justification: Both Teams To Score (Yes): 72% model prob, verified dual scoring consistency in recent form.
-15:00  | Hibernian vs Rangers         | DNB            | Rangers (Draw No Bet)      | 1.25x | 76.9%
-       ↳ Justification: Away Draw No Bet (2 DNB): High away edge with draw refund protection (81% non-loss).
-12:00  | Kasimpasa vs Goztepe         | Goals          | Over 2.5 Goals             | 1.35x | 75.4%
-       ↳ Justification: Over 2.5 Goals: High-tempo matchup (69% model) with 3.0 combined goals/game.
-12:00  | Napredak vs Javor            | BTS            | Both Teams To Score (Yes)  | 1.39x | 74.2%
-       ↳ Justification: Both Teams To Score (Yes): 67% model prob, verified dual scoring consistency in recent form.
+13:45  | Solihull Moor vs Worthing    | Goals          | Over 2.5 Goals             | 1.29x | 77.2%
+       ↳ Justification: Over 2.5 Goals: High-tempo matchup (72% model) with 3.1 combined goals/game.
+13:45  | Whitehawk vs Wingate and F   | BTS            | Both Teams To Score (Yes)  | 1.29x | 77.2%
+       ↳ Justification: Both Teams To Score (Yes): 72% model prob, verified dual scoring consistency in recent form.
 
 --- [ 10-ODDS MULTIPLIER ] ---
 >> ONÍTẸ́TẸ́ 10-ODDS MULTIPLIER SLIP
    High-yield 5-8 leg accumulator across diversified high-confidence market selections.
-   Total Odds: 6.44x  |  Avg Confidence: 77.2%  |  Legs: 8
+   Total Odds: 6.43x  |  Avg Confidence: 78.5%  |  Legs: 8
 --------------------------------------------------------------------------------------------
 Time   | Fixture                      | Market         | Selection                  | Odds  | Conf
 --------------------------------------------------------------------------------------------
-13:00  | Omonia 29th M vs Omonia      | Goals          | Over 2.5 Goals             | 1.24x | 79.0%
-       ↳ Justification: Over 2.5 Goals: High-tempo matchup (75% model) with 3.0 combined goals/game.
-12:00  | Bnei Yehuda T vs Maccabi Kabil | Goals          | Over 2.5 Goals             | 1.24x | 79.0%
+14:00  | Bayern Munich vs Slavia Praha | 1X2            | Bayern Munich To Win       | 1.37x | 79.4%
+       ↳ Justification: Straight Home Win: 68% model prob + 100% crowd consensus + strong home form.
+14:00  | Barcelona vs Manchester Ci   | BTS            | Both Teams To Score (Yes)  | 1.24x | 79.0%
+       ↳ Justification: Both Teams To Score (Yes): 75% model prob, verified dual scoring consistency in recent form.
+14:00  | Aston Villa vs Paris Saint G | Goals          | Over 2.5 Goals             | 1.24x | 79.0%
        ↳ Justification: Over 2.5 Goals: High-tempo matchup (75% model) with 3.5 combined goals/game.
-12:00  | Esenler Eroks vs Pendikspor  | DNB            | Esenler Erokspor (Draw No  | 1.23x | 77.3%
-       ↳ Justification: Home Draw No Bet (1 DNB): High win probability with draw refund protection (81% non-loss).
-12:00  | Omonia Aradip vs Aris        | Goals          | Over 2.5 Goals             | 1.29x | 77.2%
-       ↳ Justification: Over 2.5 Goals: High-tempo matchup (72% model) with 3.1 combined goals/game.
-11:30  | Polonia Bytom vs Termalica Nie | BTS            | Both Teams To Score (Yes)  | 1.29x | 77.2%
-       ↳ Justification: Both Teams To Score (Yes): 72% model prob, verified dual scoring consistency in recent form.
-15:00  | Hibernian vs Rangers         | DNB            | Rangers (Draw No Bet)      | 1.25x | 76.9%
-       ↳ Justification: Away Draw No Bet (2 DNB): High away edge with draw refund protection (81% non-loss).
-09:30  | Hajer vs Al-Wehda Club       | DNB            | Al-Wehda Club (Draw No Bet | 1.26x | 76.4%
-       ↳ Justification: Away Draw No Bet (2 DNB): High away edge with draw refund protection (81% non-loss).
-13:00  | Dinamo Bucure vs Otelul Galati | Team Goals     | Dinamo Bucuresti Over 1.5  | 1.30x | 74.9%
-       ↳ Justification: Dinamo Bucuresti Over 1.5 Team Goals: Strong home attack averaging 2.3 goals/game.
+11:45  | Viking vs Feyenoord          | BTS            | Both Teams To Score (Yes)  | 1.24x | 79.0%
+       ↳ Justification: Both Teams To Score (Yes): 75% model prob, verified dual scoring consistency in recent form.
+11:00  | Motril vs Arenas Armill      | Half Time      | 1st Half Under 1.5 Goals   | 1.23x | 78.3%
+       ↳ Justification: First Half Under 1.5 Goals: 75% model rating, disciplined early match pace.
+14:00  | AEK Athens vs Galatasaray    | Goals          | Over 2.5 Goals             | 1.27x | 77.8%
+       ↳ Justification: Over 2.5 Goals: High-tempo matchup (73% model) with 3.3 combined goals/game.
+13:45  | Harrogate Tow vs Woking      | Goals          | Over 2.5 Goals             | 1.27x | 77.8%
+       ↳ Justification: Over 2.5 Goals: High-tempo matchup (73% model) with 3.8 combined goals/game.
+11:00  | Nea Salamis vs Karmiotissa P | DNB            | Nea Salamis (Draw No Bet)  | 1.24x | 77.4%
+       ↳ Justification: Home Draw No Bet (1 DNB): High win probability with draw refund protection (82% non-loss).
 
 --------------------------------------------------------------------------------------------
 💡 Execution Strategy: Multi-market diversified selections across high-confidence ratings.
