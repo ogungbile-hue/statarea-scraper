@@ -5,74 +5,76 @@
 --- [ 1.5-ODDS ULTRA BANKER ] ---
 >> ONÍTẸ́TẸ́ 1.5-ODDS ULTRA BANKER SLIP
    Ultra-conservative 2-3 leg banker ticket with top-tier statistical safety.
-   Total Odds: 1.37x  |  Avg Confidence: 85.0%  |  Legs: 2
+   Total Odds: 1.40x  |  Avg Confidence: 93.7%  |  Legs: 3
 --------------------------------------------------------------------------------------------
 Time   | Fixture                      | Market         | Selection                  | Odds  | Conf
 --------------------------------------------------------------------------------------------
-10:00  | Atromitos Ath vs AEK Athens  | Goals          | Over 1.5 Goals             | 1.15x | 86.2%
-       ↳ Justification: Over 1.5 Goals: 81% model rating + 3.2 avg recent match goals.
-11:00  | ENPPI vs El Geish            | Double Chance  | ENPPI or Draw (1X)         | 1.19x | 83.7%
-       ↳ Justification: Double Chance 1X: 78% non-loss probability, Home won/drew 6/10 recent matches.
+15:45  | Benfica vs Tondela           | Double Chance  | Benfica or Draw (1X)       | 1.12x | 97.0%
+       ↳ Justification: Double Chance 1X: 95% non-loss probability, Home won/drew 7/10 recent matches.
+15:00  | Monaco vs Lincoln Red I      | Goals          | Over 1.5 Goals             | 1.12x | 94.7%
+       ↳ Justification: Over 1.5 Goals: 94% model rating + 3.1 avg recent match goals.
+15:00  | FC Nordsjaell vs KuPS        | DNB            | FC Nordsjaelland (Draw No  | 1.12x | 89.3%
+       ↳ Justification: Home Draw No Bet (1 DNB): High win probability with draw refund protection (91% non-loss).
 
 --- [ 3-ODDS BANKER ] ---
 >> ONÍTẸ́TẸ́ 3-ODDS BANKER SLIP
    High-probability 3-4 leg slip with balanced, multi-market safety picks.
-   Total Odds: 2.73x  |  Avg Confidence: 79.4%  |  Legs: 4
+   Total Odds: 2.77x  |  Avg Confidence: 79.6%  |  Legs: 4
 --------------------------------------------------------------------------------------------
 Time   | Fixture                      | Market         | Selection                  | Odds  | Conf
 --------------------------------------------------------------------------------------------
-11:00  | ENPPI vs El Geish            | Double Chance  | ENPPI or Draw (1X)         | 1.19x | 83.7%
-       ↳ Justification: Double Chance 1X: 78% non-loss probability, Home won/drew 6/10 recent matches.
-13:00  | Lyon (w) vs Hacken (w)       | Goals          | Over 2.5 Goals             | 1.19x | 80.8%
-       ↳ Justification: Over 2.5 Goals: High-tempo matchup (78% model) with 4.2 combined goals/game.
-01:30  | Persija Jakar vs Madura United | 1X2            | Persija Jakarta To Win     | 1.43x | 77.8%
-       ↳ Justification: Straight Home Win: 65% model prob + 100% crowd consensus + strong home form.
-07:30  | Al-Fateh vs Al Kholood       | Goals          | Over 2.5 Goals             | 1.35x | 75.4%
-       ↳ Justification: Over 2.5 Goals: High-tempo matchup (69% model) with 3.3 combined goals/game.
+15:00  | SC Braga vs FK Egnatia       | 1X2            | SC Braga To Win            | 1.33x | 80.5%
+       ↳ Justification: Straight Home Win: 70% model prob + 100% crowd consensus + strong home form.
+12:00  | Kongsvinger vs Ham-Kam       | Goals          | Over 2.5 Goals             | 1.21x | 80.2%
+       ↳ Justification: Over 2.5 Goals: High-tempo matchup (77% model) with 3.8 combined goals/game.
+15:00  | Monaco vs Lincoln Red I      | Goals          | Over 2.5 Goals             | 1.22x | 79.6%
+       ↳ Justification: Over 2.5 Goals: High-tempo matchup (76% model) with 3.1 combined goals/game.
+14:00  | Leiria vs FC Porto           | 1X2            | FC Porto To Win            | 1.41x | 78.3%
+       ↳ Justification: Straight Away Win: 66% model prob + 100% crowd consensus + away form.
 
 --- [ 5-ODDS BANKER ] ---
 >> ONÍTẸ́TẸ́ 5-ODDS BANKER SLIP
    Classic Onítẹ́tẹ́ 5-odds multi-market accumulator with strict risk filters.
-   Total Odds: 4.51x  |  Avg Confidence: 77.7%  |  Legs: 6
+   Total Odds: 4.61x  |  Avg Confidence: 78.6%  |  Legs: 6
 --------------------------------------------------------------------------------------------
 Time   | Fixture                      | Market         | Selection                  | Odds  | Conf
 --------------------------------------------------------------------------------------------
-09:00  | Al-Feiha vs Al-Nassr Riya    | Goals          | Over 2.5 Goals             | 1.21x | 80.2%
-       ↳ Justification: Over 2.5 Goals: High-tempo matchup (77% model) with 3.3 combined goals/game.
-09:00  | Polokwane Cit vs Golden Arrows | Half Time      | 1st Half Under 1.5 Goals   | 1.20x | 79.5%
-       ↳ Justification: First Half Under 1.5 Goals: 77% model rating, disciplined early match pace.
-03:30  | Havadar SC vs Naft Gachsara  | Half Time      | 1st Half Under 1.5 Goals   | 1.21x | 79.1%
-       ↳ Justification: First Half Under 1.5 Goals: 77% model rating, disciplined early match pace.
-01:30  | Persija Jakar vs Madura United | 1X2            | Persija Jakarta To Win     | 1.43x | 77.8%
-       ↳ Justification: Straight Home Win: 65% model prob + 100% crowd consensus + strong home form.
-07:30  | Al-Fateh vs Al Kholood       | Goals          | Over 2.5 Goals             | 1.35x | 75.4%
-       ↳ Justification: Over 2.5 Goals: High-tempo matchup (69% model) with 3.3 combined goals/game.
-13:45  | Sporting CP vs Atletico CP   | 1X2            | Sporting CP To Win         | 1.33x | 74.2%
-       ↳ Justification: Straight Home Win: 70% model prob + 75% crowd consensus + strong home form.
+15:00  | SC Braga vs FK Egnatia       | 1X2            | SC Braga To Win            | 1.33x | 80.5%
+       ↳ Justification: Straight Home Win: 70% model prob + 100% crowd consensus + strong home form.
+12:00  | Kongsvinger vs Ham-Kam       | Goals          | Over 2.5 Goals             | 1.21x | 80.2%
+       ↳ Justification: Over 2.5 Goals: High-tempo matchup (77% model) with 3.8 combined goals/game.
+14:00  | Leiria vs FC Porto           | 1X2            | FC Porto To Win            | 1.41x | 78.3%
+       ↳ Justification: Straight Away Win: 66% model prob + 100% crowd consensus + away form.
+09:00  | Mardinspor vs Sariyer        | DNB            | Mardinspor (Draw No Bet)   | 1.24x | 77.8%
+       ↳ Justification: Home Draw No Bet (1 DNB): High win probability with draw refund protection (83% non-loss).
+15:00  | CSKA Sofia vs FC Thun        | Goals          | Over 2.5 Goals             | 1.27x | 77.8%
+       ↳ Justification: Over 2.5 Goals: High-tempo matchup (73% model) with 3.8 combined goals/game.
+15:00  | Crewe vs Salford City        | BTS            | Both Teams To Score (Yes)  | 1.29x | 77.2%
+       ↳ Justification: Both Teams To Score (Yes): 72% model prob, verified dual scoring consistency in recent form.
 
 --- [ 10-ODDS MULTIPLIER ] ---
 >> ONÍTẸ́TẸ́ 10-ODDS MULTIPLIER SLIP
    High-yield 5-8 leg accumulator across diversified high-confidence market selections.
-   Total Odds: 9.98x  |  Avg Confidence: 75.5%  |  Legs: 8
+   Total Odds: 8.64x  |  Avg Confidence: 77.4%  |  Legs: 8
 --------------------------------------------------------------------------------------------
 Time   | Fixture                      | Market         | Selection                  | Odds  | Conf
 --------------------------------------------------------------------------------------------
-13:00  | Bayern Munich vs Barcelona (w) | Goals          | Over 2.5 Goals             | 1.24x | 79.0%
-       ↳ Justification: Over 2.5 Goals: High-tempo matchup (75% model) with 4.2 combined goals/game.
-10:00  | Atromitos Ath vs AEK Athens  | DNB            | AEK Athens (Draw No Bet)   | 1.22x | 78.3%
-       ↳ Justification: Away Draw No Bet (2 DNB): High away edge with draw refund protection (82% non-loss).
-06:45  | Naft Bandar A vs Shenavarsazi  | Goals          | Under 2.5 Goals            | 1.24x | 78.0%
-       ↳ Justification: Under 2.5 Solid Lock: 75% probability, defensive average <= 2.0 goals/match.
-01:30  | Persija Jakar vs Madura United | 1X2            | Persija Jakarta To Win     | 1.43x | 77.8%
-       ↳ Justification: Straight Home Win: 65% model prob + 100% crowd consensus + strong home form.
-13:45  | Sporting CP vs Atletico CP   | 1X2            | Sporting CP To Win         | 1.33x | 74.2%
-       ↳ Justification: Straight Home Win: 70% model prob + 75% crowd consensus + strong home form.
-04:30  | Chennaiyin FC vs Inter Kashi | Team Goals     | Chennaiyin FC Over 1.5 Goa | 1.36x | 73.1%
-       ↳ Justification: Chennaiyin FC Over 1.5 Team Goals: Strong home attack averaging 1.8 goals/game.
-09:00  | Al-Feiha vs Al-Nassr Riya    | BTS            | Both Teams To Score (Yes)  | 1.48x | 71.8%
-       ↳ Justification: Both Teams To Score (Yes): 63% model prob, verified dual scoring consistency in recent form.
-09:00  | Polokwane Cit vs Golden Arrows | BTS            | Both Teams To Score (No)   | 1.39x | 71.6%
-       ↳ Justification: Both Teams To Score (No) / OTS: 67% clean sheet / one team score probability.
+15:00  | SC Braga vs FK Egnatia       | 1X2            | SC Braga To Win            | 1.33x | 80.5%
+       ↳ Justification: Straight Home Win: 70% model prob + 100% crowd consensus + strong home form.
+15:00  | Monaco vs Lincoln Red I      | Goals          | Over 2.5 Goals             | 1.22x | 79.6%
+       ↳ Justification: Over 2.5 Goals: High-tempo matchup (76% model) with 3.1 combined goals/game.
+14:00  | Leiria vs FC Porto           | 1X2            | FC Porto To Win            | 1.41x | 78.3%
+       ↳ Justification: Straight Away Win: 66% model prob + 100% crowd consensus + away form.
+09:00  | Mardinspor vs Sariyer        | DNB            | Mardinspor (Draw No Bet)   | 1.24x | 77.8%
+       ↳ Justification: Home Draw No Bet (1 DNB): High win probability with draw refund protection (83% non-loss).
+15:00  | Crewe vs Salford City        | BTS            | Both Teams To Score (Yes)  | 1.29x | 77.2%
+       ↳ Justification: Both Teams To Score (Yes): 72% model prob, verified dual scoring consistency in recent form.
+15:00  | Crvena Zvezda vs Trabzonspor | Goals          | Over 2.5 Goals             | 1.31x | 76.6%
+       ↳ Justification: Over 2.5 Goals: High-tempo matchup (71% model) with 2.9 combined goals/game.
+15:00  | FC Midtjyllan vs HNK Hajduk Sp | DNB            | FC Midtjylland (Draw No Be | 1.26x | 76.1%
+       ↳ Justification: Home Draw No Bet (1 DNB): High win probability with draw refund protection (80% non-loss).
+12:00  | Kongsvinger vs Ham-Kam       | BTS            | Both Teams To Score (Yes)  | 1.43x | 73.0%
+       ↳ Justification: Both Teams To Score (Yes): 65% model prob, verified dual scoring consistency in recent form.
 
 --------------------------------------------------------------------------------------------
 💡 Execution Strategy: Multi-market diversified selections across high-confidence ratings.
