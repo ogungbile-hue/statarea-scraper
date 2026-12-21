@@ -5,76 +5,76 @@
 --- [ 1.5-ODDS ULTRA BANKER ] ---
 >> ONÍTẸ́TẸ́ 1.5-ODDS ULTRA BANKER SLIP
    Ultra-conservative 2-3 leg banker ticket with top-tier statistical safety.
-   Total Odds: 1.40x  |  Avg Confidence: 94.7%  |  Legs: 3
+   Total Odds: 1.49x  |  Avg Confidence: 89.7%  |  Legs: 3
 --------------------------------------------------------------------------------------------
 Time   | Fixture                      | Market         | Selection                  | Odds  | Conf
 --------------------------------------------------------------------------------------------
-09:30  | Panathinaikos vs Iraklis 1908  | Double Chance  | Panathinaikos or Draw (1X) | 1.12x | 95.8%
-       ↳ Justification: Double Chance 1X: 95% non-loss probability, Home won/drew 7/10 recent matches.
-07:00  | FC Vaduz vs FC Lugano        | Goals          | Over 1.5 Goals             | 1.12x | 95.3%
-       ↳ Justification: Over 1.5 Goals: 95% model rating + 3.2 avg recent match goals.
-09:00  | Olympiakos Pi vs Panaitolikos | DNB            | Olympiakos Piraeus (Draw N | 1.12x | 93.1%
-       ↳ Justification: Home Draw No Bet (1 DNB): High win probability with draw refund protection (95% non-loss).
+18:45  | Rio Ave vs Benfica           | Goals          | Over 1.5 Goals             | 1.12x | 94.7%
+       ↳ Justification: Over 1.5 Goals: 94% model rating + 3.2 avg recent match goals.
+18:00  | CS Universita vs Otelul Galati | DNB            | CS Universitatea Craiova ( | 1.12x | 92.7%
+       ↳ Justification: Home Draw No Bet (1 DNB): High win probability with draw refund protection (94% non-loss).
+14:00  | Mardinspor vs Pendikspor     | Double Chance  | Mardinspor or Draw (1X)    | 1.19x | 81.8%
+       ↳ Justification: Double Chance 1X: 78% non-loss probability, Home won/drew 8/10 recent matches.
 
 --- [ 3-ODDS BANKER ] ---
 >> ONÍTẸ́TẸ́ 3-ODDS BANKER SLIP
    High-probability 3-4 leg slip with balanced, multi-market safety picks.
-   Total Odds: 2.12x  |  Avg Confidence: 84.9%  |  Legs: 4
+   Total Odds: 2.75x  |  Avg Confidence: 77.8%  |  Legs: 4
 --------------------------------------------------------------------------------------------
 Time   | Fixture                      | Market         | Selection                  | Odds  | Conf
 --------------------------------------------------------------------------------------------
-09:30  | SC Verl vs TSV Havelse       | Double Chance  | SC Verl or Draw (1X)       | 1.18x | 87.4%
-       ↳ Justification: Double Chance 1X: 79% non-loss probability, Home won/drew 8/10 recent matches.
-11:00  | Ce Europa vs Gimnastic Tar   | Double Chance  | Ce Europa or Draw (1X)     | 1.19x | 86.8%
-       ↳ Justification: Double Chance 1X: 78% non-loss probability, Home won/drew 4/10 recent matches.
-09:15  | Celta Vigo vs Atletico Madr  | Double Chance  | Draw or Atletico Madrid (X | 1.19x | 83.2%
-       ↳ Justification: Double Chance X2: 78% non-loss probability, Away side unbeaten in 4/10 recent outings.
-09:30  | Panathinaikos vs Iraklis 1908  | 1X2            | Panathinaikos To Win       | 1.27x | 82.2%
-       ↳ Justification: Straight Home Win: 73% model prob + 100% crowd consensus + strong home form.
+14:00  | Mardinspor vs Pendikspor     | Double Chance  | Mardinspor or Draw (1X)    | 1.19x | 81.8%
+       ↳ Justification: Double Chance 1X: 78% non-loss probability, Home won/drew 8/10 recent matches.
+18:30  | Maccabi Haifa vs Maccabi Tel A | Goals          | Over 2.5 Goals             | 1.27x | 77.8%
+       ↳ Justification: Over 2.5 Goals: High-tempo matchup (73% model) with 3.4 combined goals/game.
+17:00  | Ham-Kam vs Kongsvinger       | Goals          | Over 2.5 Goals             | 1.33x | 76.0%
+       ↳ Justification: Over 2.5 Goals: High-tempo matchup (70% model) with 3.4 combined goals/game.
+18:45  | Rio Ave vs Benfica           | 1X2            | Benfica To Win             | 1.37x | 75.8%
+       ↳ Justification: Straight Away Win: 68% model prob + 86% crowd consensus + away form.
 
 --- [ 5-ODDS BANKER ] ---
 >> ONÍTẸ́TẸ́ 5-ODDS BANKER SLIP
    Classic Onítẹ́tẹ́ 5-odds multi-market accumulator with strict risk filters.
-   Total Odds: 3.77x  |  Avg Confidence: 80.8%  |  Legs: 6
+   Total Odds: 5.18x  |  Avg Confidence: 75.9%  |  Legs: 6
 --------------------------------------------------------------------------------------------
 Time   | Fixture                      | Market         | Selection                  | Odds  | Conf
 --------------------------------------------------------------------------------------------
-09:30  | Panathinaikos vs Iraklis 1908  | 1X2            | Panathinaikos To Win       | 1.27x | 82.2%
-       ↳ Justification: Straight Home Win: 73% model prob + 100% crowd consensus + strong home form.
-07:30  | Teramo vs Recanatese         | 1X2            | Teramo To Win              | 1.27x | 82.2%
-       ↳ Justification: Straight Home Win: 73% model prob + 100% crowd consensus + strong home form.
-10:00  | Besiktas vs Rizespor         | 1X2            | Besiktas To Win            | 1.33x | 80.5%
-       ↳ Justification: Straight Home Win: 70% model prob + 100% crowd consensus + strong home form.
-07:00  | CS Hammam-Lif vs US Monastirie | Half Time      | 1st Half Under 1.5 Goals   | 1.20x | 80.0%
-       ↳ Justification: First Half Under 1.5 Goals: 78% model rating, disciplined early match pace.
-09:00  | Ovarense vs Machico          | Half Time      | 1st Half Under 1.5 Goals   | 1.20x | 80.0%
-       ↳ Justification: First Half Under 1.5 Goals: 78% model rating, disciplined early match pace.
-04:00  | Ankaraspor vs Elazigspor     | Goals          | Over 2.5 Goals             | 1.22x | 79.6%
-       ↳ Justification: Over 2.5 Goals: High-tempo matchup (76% model) with 3.5 combined goals/game.
+17:00  | Manisa FK vs Sariyer         | Half Time      | 1st Half Under 1.5 Goals   | 1.22x | 78.7%
+       ↳ Justification: First Half Under 1.5 Goals: 76% model rating, disciplined early match pace.
+18:30  | Maccabi Haifa vs Maccabi Tel A | Goals          | Over 2.5 Goals             | 1.27x | 77.8%
+       ↳ Justification: Over 2.5 Goals: High-tempo matchup (73% model) with 3.4 combined goals/game.
+17:00  | Ham-Kam vs Kongsvinger       | Goals          | Over 2.5 Goals             | 1.33x | 76.0%
+       ↳ Justification: Over 2.5 Goals: High-tempo matchup (70% model) with 3.4 combined goals/game.
+18:45  | Rio Ave vs Benfica           | 1X2            | Benfica To Win             | 1.37x | 75.8%
+       ↳ Justification: Straight Away Win: 68% model prob + 86% crowd consensus + away form.
+12:15  | Hanoi FC vs Nam Dinh         | BTS            | Both Teams To Score (Yes)  | 1.37x | 74.8%
+       ↳ Justification: Both Teams To Score (Yes): 68% model prob, verified dual scoring consistency in recent form.
+14:00  | Mardinspor vs Pendikspor     | DNB            | Mardinspor (Draw No Bet)   | 1.34x | 72.4%
+       ↳ Justification: Home Draw No Bet (1 DNB): High win probability with draw refund protection (78% non-loss).
 
 --- [ 10-ODDS MULTIPLIER ] ---
 >> ONÍTẸ́TẸ́ 10-ODDS MULTIPLIER SLIP
    High-yield 5-8 leg accumulator across diversified high-confidence market selections.
-   Total Odds: 6.41x  |  Avg Confidence: 79.5%  |  Legs: 8
+   Total Odds: 10.76x  |  Avg Confidence: 74.4%  |  Legs: 8
 --------------------------------------------------------------------------------------------
 Time   | Fixture                      | Market         | Selection                  | Odds  | Conf
 --------------------------------------------------------------------------------------------
-09:30  | Panathinaikos vs Iraklis 1908  | 1X2            | Panathinaikos To Win       | 1.27x | 82.2%
-       ↳ Justification: Straight Home Win: 73% model prob + 100% crowd consensus + strong home form.
-10:00  | Besiktas vs Rizespor         | 1X2            | Besiktas To Win            | 1.33x | 80.5%
-       ↳ Justification: Straight Home Win: 70% model prob + 100% crowd consensus + strong home form.
-04:00  | Ankaraspor vs Elazigspor     | Goals          | Over 2.5 Goals             | 1.22x | 79.6%
-       ↳ Justification: Over 2.5 Goals: High-tempo matchup (76% model) with 3.5 combined goals/game.
-10:15  | SSD Palermo vs Virtus Entell | 1X2            | SSD Palermo To Win         | 1.37x | 79.4%
-       ↳ Justification: Straight Home Win: 68% model prob + 100% crowd consensus + strong home form.
-09:00  | Naval vs Sertanense          | Half Time      | 1st Half Under 1.5 Goals   | 1.22x | 78.8%
+17:00  | Manisa FK vs Sariyer         | Half Time      | 1st Half Under 1.5 Goals   | 1.22x | 78.7%
        ↳ Justification: First Half Under 1.5 Goals: 76% model rating, disciplined early match pace.
-07:00  | Colchester vs Fleetwood Tow  | Half Time      | 1st Half Under 1.5 Goals   | 1.22x | 78.8%
-       ↳ Justification: First Half Under 1.5 Goals: 76% model rating, disciplined early match pace.
-07:30  | TS Galaxy FC vs Milford FC   | Half Time      | 1st Half Under 1.5 Goals   | 1.23x | 78.4%
-       ↳ Justification: First Half Under 1.5 Goals: 76% model rating, disciplined early match pace.
-07:30  | Borgosesia vs Celle Varazze  | Goals          | Under 3.5 Goals            | 1.24x | 78.0%
-       ↳ Justification: Defensive Lock: 75% Under 3.5 model + disciplined low scoring pace.
+18:30  | Maccabi Haifa vs Maccabi Tel A | Goals          | Over 2.5 Goals             | 1.27x | 77.8%
+       ↳ Justification: Over 2.5 Goals: High-tempo matchup (73% model) with 3.4 combined goals/game.
+17:00  | Ham-Kam vs Kongsvinger       | Goals          | Over 2.5 Goals             | 1.33x | 76.0%
+       ↳ Justification: Over 2.5 Goals: High-tempo matchup (70% model) with 3.4 combined goals/game.
+18:45  | Rio Ave vs Benfica           | 1X2            | Benfica To Win             | 1.37x | 75.8%
+       ↳ Justification: Straight Away Win: 68% model prob + 86% crowd consensus + away form.
+12:15  | Hanoi FC vs Nam Dinh         | BTS            | Both Teams To Score (Yes)  | 1.37x | 74.8%
+       ↳ Justification: Both Teams To Score (Yes): 68% model prob, verified dual scoring consistency in recent form.
+14:00  | Mardinspor vs Pendikspor     | DNB            | Mardinspor (Draw No Bet)   | 1.34x | 72.4%
+       ↳ Justification: Home Draw No Bet (1 DNB): High win probability with draw refund protection (78% non-loss).
+20:00  | Chelsea vs Aston Villa       | DNB            | Chelsea (Draw No Bet)      | 1.34x | 72.0%
+       ↳ Justification: Home Draw No Bet (1 DNB): High win probability with draw refund protection (77% non-loss).
+20:45  | Famalicao vs FC Porto        | 1X2            | FC Porto To Win            | 1.55x | 67.9%
+       ↳ Justification: Straight Away Win: 60% model prob + 71% crowd consensus + away form.
 
 --------------------------------------------------------------------------------------------
 💡 Execution Strategy: Multi-market diversified selections across high-confidence ratings.
