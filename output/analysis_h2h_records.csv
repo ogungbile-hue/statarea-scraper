@@ -1,294 +1,629 @@
 ﻿fixture_id,parent_match_date,parent_competition,h2h_date,h2h_competition,h2h_home_team,h2h_away_team,home_goals,away_goals,score_ft,score_ht,total_goals,bts_result,outcome,events_count
-1782246,2026-12-22,SUPER CUP,2026-05-13,Italy - Coppa Italia 2025/2026,Lazio,Inter,0,2,0-2,2-0,2,0,2,9
-1782246,2026-12-22,SUPER CUP,2026-05-09,Italy - Serie A 2025/2026,Lazio,Inter,0,3,0-3,2-0,3,0,2,3
-1782246,2026-12-22,SUPER CUP,2025-11-09,Italy - Serie A 2025/2026,Inter,Lazio,2,0,2-0,1-1,2,0,1,7
-1782246,2026-12-22,SUPER CUP,2025-05-18,Italy - Serie A 2024/2025,Inter,Lazio,2,2,2-2,0-1,4,1,X,9
-1782246,2026-12-22,SUPER CUP,2025-02-25,Italy - Fa Cup 2024/2025,Lazio,Inter,0,3,0-3,1-0,3,0,2,10
-1782246,2026-12-22,SUPER CUP,2024-12-16,Italy - Serie A 2024/2025,Lazio,Inter,0,6,0-6,2-0,6,0,2,12
-1782246,2026-12-22,SUPER CUP,2024-05-19,Italy - Campionato Primavera 2023/2024,Inter,Lazio,1,1,1-1,1-0,2,1,X,3
-1782246,2026-12-22,SUPER CUP,2024-01-19,Italy - Super Cup 2023/2024,Inter,Lazio,3,0,3-0,0-1,3,0,1,6
-1782246,2026-12-22,SUPER CUP,2023-12-17,Italy - Campionato Primavera 2023/2024,Lazio,Inter,0,2,0-2,1-0,2,0,2,6
-1782246,2026-12-22,SUPER CUP,2023-04-30,Italy - Campionato Primavera 2022/2023,Inter,Lazio,3,1,3-1,1-0,4,1,1,9
-1782246,2026-12-22,SUPER CUP,2022-08-26,Italy - Campionato Primavera 2022/2023,Lazio,Inter,3,1,3-1,0-1,4,1,1,7
-1782246,2026-12-22,SUPER CUP,2022-01-09,Italy - Campionato Primavera 2021/2022,Inter,Lazio,2,1,2-1,1-1,3,1,1,8
-1782246,2026-12-22,SUPER CUP,2021-10-16,Italy - Campionato Primavera 2021/2022,Lazio,Inter,3,1,3-1,1-0,4,1,1,14
-1782246,2026-12-22,SUPER CUP,2021-02-14,Italy - Serie C 2020/2021,Inter,Lazio,3,1,3-1,0-2,4,1,1,7
-1782246,2026-12-22,SUPER CUP,2020-10-04,Italy - Serie C 2020/2021,Lazio,Inter,1,1,1-1,1-0,2,1,X,11
-1782246,2026-12-22,SUPER CUP,2020-02-16,Italy - Serie A 2019/2020,Lazio,Inter,2,1,2-1,1-0,3,1,1,9
-1782246,2026-12-22,SUPER CUP,2019-09-25,Italy - Serie A 2019/2020,Inter,Lazio,1,0,1-0,0-1,1,0,1,6
-1782246,2026-12-22,SUPER CUP,2019-03-31,Italy - Serie A 2018/2019,Inter,Lazio,0,1,0-1,1-0,1,0,2,1
-1782246,2026-12-22,SUPER CUP,2019-01-31,Italy - FA Cup 2018/2019,Inter,Lazio,3,4,3-4,0-0,7,1,2,20
-1782246,2026-12-22,SUPER CUP,2018-10-29,Italy - Serie A 2018/2019,Lazio,Inter,0,3,0-3,2-0,3,0,2,9
-1782246,2026-12-22,SUPER CUP,2018-05-20,Italy - C2 Relegation P.Off Final 2017/2018,Lazio,Inter,2,3,2-3,1-2,5,1,2,15
-1782246,2026-12-22,SUPER CUP,2017-12-30,Italy - C2 Relegation P.Off Final 2017/2018,Inter,Lazio,0,0,0-0,0-0,0,0,X,3
-1782246,2026-12-22,SUPER CUP,2017-05-21,Italy - Serie A 2016/2017,Lazio,Inter,1,3,1-3,2-1,4,1,2,12
-1782246,2026-12-22,SUPER CUP,2017-01-31,Italy - FA Cup 2016/2017,Inter,Lazio,1,2,1-2,1-0,3,1,2,12
-1782246,2026-12-22,SUPER CUP,2016-12-21,Italy - Serie A 2016/2017,Inter,Lazio,3,0,3-0,0-0,3,0,1,7
-1782246,2026-12-22,SUPER CUP,2016-05-01,Italy - Serie A 2015/2016,Lazio,Inter,2,0,2-0,0-1,2,0,1,9
-1782246,2026-12-22,SUPER CUP,2015-12-20,Italy - Serie A 2015/2016,Inter,Lazio,1,2,1-2,1-0,3,1,2,9
-1782246,2026-12-22,SUPER CUP,2015-05-10,Italy - Serie A 2014/2015,Lazio,Inter,1,2,1-2,1-1,3,1,2,11
-1782246,2026-12-22,SUPER CUP,2014-12-21,Italy - Serie A 2014/2015,Inter,Lazio,2,2,2-2,2-0,4,1,X,9
-1782246,2026-12-22,SUPER CUP,2014-05-10,Italy - Serie A 2013/2014,Inter,Lazio,4,1,4-1,1-3,5,1,1,7
-1782246,2026-12-22,SUPER CUP,2014-01-06,Italy - Serie A 2013/2014,Lazio,Inter,1,0,1-0,0-0,1,0,1,6
-1782246,2026-12-22,SUPER CUP,2013-05-08,Italy - Serie A 2012/2013,Inter,Lazio,1,3,1-3,2-1,4,1,2,8
-1782246,2026-12-22,SUPER CUP,2012-12-15,Italy - Serie A 2012/2013,Lazio,Inter,1,0,1-0,0-0,1,0,1,5
-1782246,2026-12-22,SUPER CUP,2012-05-13,Italy - Serie A 2011/2012,Lazio,Inter,3,1,3-1,1-0,4,1,1,8
-1782246,2026-12-22,SUPER CUP,2012-01-22,Italy - Serie A 2011/2012,Inter,Lazio,2,1,2-1,1-1,3,1,1,4
-1782246,2026-12-22,SUPER CUP,2011-04-23,Italy - Serie A 2010/2011,Inter,Lazio,2,1,2-1,1-1,3,1,1,9
-1782246,2026-12-22,SUPER CUP,2010-12-03,Italy - Serie A 2010/2011,Lazio,Inter,3,1,3-1,0-1,4,1,1,7
-1782246,2026-12-22,SUPER CUP,2010-05-02,Italy - Division 1 2009/2010,Lazio,Inter,0,2,0-2,1-0,2,0,2,4
-1782246,2026-12-22,SUPER CUP,2009-12-20,Italy - Division 1 2009/2010,Inter,Lazio,1,0,1-0,0-1,1,0,1,7
-1782246,2026-12-22,SUPER CUP,2009-08-08,Italy - Super Cup 2009/2010,Inter,Lazio,1,2,1-2,0-0,3,1,2,3
-1782246,2026-12-22,SUPER CUP,2009-05-02,Italy - Division 1 2008/2009,Inter,Lazio,2,0,2-0,0-0,2,0,1,2
-1782246,2026-12-22,SUPER CUP,2008-12-06,Italy - Division 1 2008/2009,Lazio,Inter,0,3,0-3,2-0,3,0,2,3
-1782246,2026-12-22,SUPER CUP,2008-05-07,Italy - FA Cup 2007/2008,Lazio,Inter,0,2,0-2,0-0,2,0,2,3
-1782246,2026-12-22,SUPER CUP,2008-04-16,Italy - FA Cup 2007/2008,Inter,Lazio,0,0,0-0,0-0,0,0,X,0
-1782246,2026-12-22,SUPER CUP,2008-03-29,Italy - Division 1 2007/2008,Lazio,Inter,1,1,1-1,1-0,2,1,X,2
-1782246,2026-12-22,SUPER CUP,2007-12-05,Italy - Division 1 2007/2008,Inter,Lazio,3,0,3-0,0-2,3,0,1,3
-1782246,2026-12-22,SUPER CUP,2007-05-13,Italy - Division 1 2006/2007,Inter,Lazio,4,3,4-3,3-2,7,1,1,8
-1782246,2026-12-22,SUPER CUP,2006-12-20,Italy - Division 1 2006/2007,Lazio,Inter,0,2,0-2,1-0,2,0,2,3
-1782246,2026-12-22,SUPER CUP,2006-03-19,Italy - Division 1 2005/2006,Inter,Lazio,3,1,3-1,0-1,4,1,1,4
-1782246,2026-12-22,SUPER CUP,2006-02-02,Italy - FA Cup 2005/2006,Inter,Lazio,1,0,1-0,0-1,1,0,1,1
-1782246,2026-12-22,SUPER CUP,2006-01-24,Italy - FA Cup 2005/2006,Lazio,Inter,1,1,1-1,1-1,2,1,X,4
-1782246,2026-12-22,SUPER CUP,2005-11-05,Italy - Division 1 2005/2006,Lazio,Inter,0,0,0-0,0-0,0,0,X,0
-1782246,2026-12-22,SUPER CUP,2005-03-12,Italy - Division 1 2004/2005,Lazio,Inter,1,1,1-1,0-1,2,1,X,3
-1782246,2026-12-22,SUPER CUP,2004-10-30,Italy - Division 1 2004/2005,Inter,Lazio,1,1,1-1,0-0,2,1,X,2
-1782246,2026-12-22,SUPER CUP,2004-04-25,Italy - Division 1 2003/2004,Inter,Lazio,0,0,0-0,0-0,0,0,X,0
-1782246,2026-12-22,SUPER CUP,2003-12-21,Italy - Division 1 2003/2004,Lazio,Inter,2,1,2-1,1-1,3,1,1,4
-1782246,2026-12-22,SUPER CUP,2003-04-27,Italy - Division 1 2002/2003,Inter,Lazio,1,1,1-1,0-1,2,1,X,2
-1782246,2026-12-22,SUPER CUP,2002-12-07,Italy - Division 1 2002/2003,Lazio,Inter,3,3,3-3,1-3,6,1,X,6
-1782246,2026-12-22,SUPER CUP,2002-05-05,Italy - Division 1 2001/2002,Lazio,Inter,4,2,4-2,2-2,6,1,1,6
-1782246,2026-12-22,SUPER CUP,2002-01-06,Italy - Division 1 2001/2002,Inter,Lazio,0,0,0-0,0-0,0,0,X,0
-1782246,2026-12-22,SUPER CUP,2001-05-27,Italy - Division 1 2000/2001,Inter,Lazio,1,1,1-1,1-0,2,1,X,2
-1782246,2026-12-22,SUPER CUP,2001-01-20,Italy - Division 1 2000/2001,Lazio,Inter,2,0,2-0,0-1,2,0,1,2
-1782246,2026-12-22,SUPER CUP,2000-03-11,Italy - Division 1 1999/2000,Lazio,Inter,2,2,2-2,2-2,4,1,X,4
-1782246,2026-12-22,SUPER CUP,1999-10-30,Italy - Division 1 1999/2000,Inter,Lazio,1,1,1-1,1-1,2,1,X,2
-1782246,2026-12-22,SUPER CUP,1999-02-21,Italy - Division 1 1998/1999,Lazio,Inter,1,0,1-0,0-1,1,0,1,1
-1782246,2026-12-22,SUPER CUP,1998-10-18,Italy - Division 1 1998/1999,Inter,Lazio,3,5,3-5,3-1,8,1,2,8
-1782246,2026-12-22,SUPER CUP,1998-05-06,Europe (UEFA) - UEFA Cup 1997/1998,Inter,Lazio,3,0,3-0,0-1,3,0,1,3
-1782246,2026-12-22,SUPER CUP,1998-02-22,Italy - Division 1 1997/1998,Lazio,Inter,3,0,3-0,0-2,3,0,1,3
-1782246,2026-12-22,SUPER CUP,1997-10-05,Italy - Division 1 1997/1998,Inter,Lazio,1,1,1-1,1-1,2,1,X,2
-1782246,2026-12-22,SUPER CUP,1997-02-16,Italy - Division 1 1996/1997,Lazio,Inter,2,2,2-2,1-1,4,1,X,4
-1782246,2026-12-22,SUPER CUP,1996-09-21,Italy - Division 1 1996/1997,Inter,Lazio,1,1,1-1,1-1,2,1,X,2
-1782246,2026-12-22,SUPER CUP,1996-03-03,Italy - Division 1 1995/1996,Lazio,Inter,0,1,0-1,0-0,1,0,2,1
-1782246,2026-12-22,SUPER CUP,1995-10-22,Italy - Division 1 1995/1996,Inter,Lazio,0,0,0-0,0-0,0,0,X,0
-1782246,2026-12-22,SUPER CUP,1995-05-14,Italy - Division 1 1994/1995,Lazio,Inter,4,1,4-1,1-2,5,1,1,5
-1782246,2026-12-22,SUPER CUP,1994-12-18,Italy - Division 1 1994/1995,Inter,Lazio,0,2,0-2,2-0,2,0,2,2
-1782246,2026-12-22,SUPER CUP,1994-02-06,Italy - Division 1 1993/1994,Inter,Lazio,1,2,1-2,0-1,3,1,2,3
-1782246,2026-12-22,SUPER CUP,1993-09-19,Italy - Division 1 1993/1994,Lazio,Inter,0,0,0-0,0-0,0,0,X,0
-1782260,2026-12-22,LIGA PORTUGAL,2026-02-27,Portugal - Liga Portugal 2025/2026,Sporting CP,Estoril,3,0,3-0,0-2,3,0,1,7
-1782260,2026-12-22,LIGA PORTUGAL,2025-09-27,Portugal - Liga Portugal 2025/2026,Estoril,Sporting CP,0,1,0-1,0-0,1,0,2,7
-1782260,2026-12-22,LIGA PORTUGAL,2025-03-03,Portugal - Liga Portugal 2024/2025,Sporting CP,Estoril,3,1,3-1,0-2,4,1,1,7
-1782260,2026-12-22,LIGA PORTUGAL,2024-09-27,Portugal - Liga Portugal 2024/2025,Estoril,Sporting CP,0,3,0-3,2-0,3,0,2,5
-1782260,2026-12-22,LIGA PORTUGAL,2024-05-11,Portugal - Liga Portugal 2023/2024,Estoril,Sporting CP,0,1,0-1,0-0,1,0,2,4
-1782260,2026-12-22,LIGA PORTUGAL,2024-01-05,Portugal - Liga Portugal 2023/2024,Sporting CP,Estoril,5,1,5-1,0-2,6,1,1,10
-1782260,2026-12-22,LIGA PORTUGAL,2023-02-27,Portugal - Liga Portugal 2022/2023,Sporting CP,Estoril,2,0,2-0,0-1,2,0,1,2
-1782260,2026-12-22,LIGA PORTUGAL,2022-09-02,Portugal - Liga Portugal 2022/2023,Estoril,Sporting CP,0,2,0-2,2-0,2,0,2,14
-1782260,2026-12-22,LIGA PORTUGAL,2022-02-20,Portugal - Liga Portugal 2021/2022,Sporting CP,Estoril,3,0,3-0,0-1,3,0,1,10
-1782260,2026-12-22,LIGA PORTUGAL,2021-09-19,Portugal - Liga Portugal 2021/2022,Estoril,Sporting CP,0,1,0-1,0-0,1,0,2,6
-1782260,2026-12-22,LIGA PORTUGAL,2018-10-31,Portugal - League Cup 2018/2019,Sporting CP,Estoril,1,2,1-2,0-1,3,1,2,3
-1782260,2026-12-22,LIGA PORTUGAL,2018-02-04,Portugal - Primeira Liga 2017/2018,Estoril,Sporting CP,2,0,2-0,0-2,2,0,1,5
-1782260,2026-12-22,LIGA PORTUGAL,2017-08-27,Portugal - Primeira Liga 2017/2018,Sporting CP,Estoril,2,1,2-1,0-2,3,1,1,12
-1782260,2026-12-22,LIGA PORTUGAL,2017-02-25,Portugal - Primeira Liga 2016/2017,Estoril,Sporting CP,0,2,0-2,1-0,2,0,2,3
-1782260,2026-12-22,LIGA PORTUGAL,2016-09-23,Portugal - Primeira Liga 2016/2017,Sporting CP,Estoril,4,2,4-2,0-1,6,1,1,6
-1782260,2026-12-22,LIGA PORTUGAL,2016-03-12,Portugal - Primeira Liga 2015/2016,Estoril,Sporting CP,1,2,1-2,2-0,3,1,2,6
-1782260,2026-12-22,LIGA PORTUGAL,2015-10-31,Portugal - Primeira Liga 2015/2016,Sporting CP,Estoril,1,0,1-0,0-0,1,0,1,3
-1782260,2026-12-22,LIGA PORTUGAL,2015-05-10,Portugal - Primeira Liga 2014/2015,Estoril,Sporting CP,1,1,1-1,0-1,2,1,X,7
-1782260,2026-12-22,LIGA PORTUGAL,2015-01-03,Portugal - Primeira Liga 2014/2015,Sporting CP,Estoril,3,0,3-0,0-1,3,0,1,8
-1782260,2026-12-22,LIGA PORTUGAL,2014-05-11,Portugal - Primeira Liga 2013/2014,Sporting CP,Estoril,0,1,0-1,1-0,1,0,2,7
-1782260,2026-12-22,LIGA PORTUGAL,2014-01-11,Portugal - Primeira Liga 2013/2014,Estoril,Sporting CP,0,0,0-0,0-0,0,0,X,4
-1782260,2026-12-22,LIGA PORTUGAL,2013-02-22,Portugal - Portuguese Liga 2012/2013,Estoril,Sporting CP,3,1,3-1,1-2,4,1,1,9
-1782260,2026-12-22,LIGA PORTUGAL,2012-09-29,Portugal - Portuguese Liga 2012/2013,Sporting CP,Estoril,2,2,2-2,1-0,4,1,X,11
-1782260,2026-12-22,LIGA PORTUGAL,2011-01-29,Portugal - League Cup 2010/2011,Estoril,Sporting CP,2,1,2-1,1-1,3,1,1,4
-1782260,2026-12-22,LIGA PORTUGAL,2010-10-16,Portugal - FA Cup 2010/2011,Estoril,Sporting CP,1,2,1-2,0-1,3,1,2,3
-1782260,2026-12-22,LIGA PORTUGAL,2005-02-28,Portugal - Division 1 2004/2005,Sporting CP,Estoril,4,0,4-0,0-1,4,0,1,4
-1782260,2026-12-22,LIGA PORTUGAL,2004-10-16,Portugal - Division 1 2004/2005,Estoril,Sporting CP,1,4,1-4,2-0,5,1,2,5
-1782260,2026-12-22,LIGA PORTUGAL,1993-01-01,Portugal - Division 1 1993/1994,Sporting CP,Estoril,3,1,3-1,1-3,4,1,1,4
-1782260,2026-12-22,LIGA PORTUGAL,1993-01-01,Portugal - Division 1 1993/1994,Estoril,Sporting CP,0,2,0-2,2-0,2,0,2,2
-1782259,2026-12-22,LIGA PORTUGAL,2015-10-17,Portugal - FA Cup 2015/2016,Academico Viseu,SC Braga,0,3,0-3,2-0,3,0,2,3
-1782259,2026-12-22,LIGA PORTUGAL,2014-07-19,Friendly Games - Friendly 2014/2015,SC Braga,Academico Viseu,1,2,1-2,0-0,3,1,2,3
-1782416,2026-12-22,LIGUE I,2026-05-31,Tunisia - Tunisian Cup 2026/2026,Esperance ST,ES Zarzis,1,0,1-0,0-0,1,0,1,0
-1782416,2026-12-22,LIGUE I,2026-04-23,Tunisia - 1. Division 2025/2026,Esperance ST,ES Zarzis,2,2,2-2,2-2,4,1,X,9
-1782416,2026-12-22,LIGUE I,2025-10-22,Tunisia - 1. Division 2025/2026,ES Zarzis,Esperance ST,0,0,0-0,0-0,0,0,X,0
-1782416,2026-12-22,LIGUE I,2025-02-19,Tunisia - Ligue I 2024/2025,Esperance ST,ES Zarzis,4,2,4-2,2-1,6,1,1,7
-1782416,2026-12-22,LIGUE I,2024-10-20,Tunisia - Ligue I 2024/2025,ES Zarzis,Esperance ST,1,0,1-0,0-1,1,0,1,1
-1782416,2026-12-22,LIGUE I,2018-04-27,Tunisia - Ligue 1 2017/2018,ES Zarzis,Esperance ST,1,0,1-0,0-0,1,0,1,1
-1782416,2026-12-22,LIGUE I,2017-11-29,Tunisia - Ligue 1 2017/2018,Esperance ST,ES Zarzis,2,0,2-0,0-1,2,0,1,2
-1782416,2026-12-22,LIGUE I,2017-02-19,Tunisia - FA Cup 2016/2017,Esperance ST,ES Zarzis,2,0,2-0,0-0,2,0,1,2
-1782416,2026-12-22,LIGUE I,2016-05-29,Tunisia - Ligue 1 2015/2016,ES Zarzis,Esperance ST,1,2,1-2,1-0,3,1,2,3
-1782416,2026-12-22,LIGUE I,2015-12-30,Tunisia - Ligue 1 2015/2016,Esperance ST,ES Zarzis,1,2,1-2,1-0,3,1,2,3
-1782416,2026-12-22,LIGUE I,2015-03-22,Tunisia - Ligue 1 2014/2015,Esperance ST,ES Zarzis,2,1,2-1,1-1,3,1,1,3
-1782416,2026-12-22,LIGUE I,2014-10-03,Tunisia - Ligue 1 2014/2015,ES Zarzis,Esperance ST,0,0,0-0,0-0,0,0,X,0
-1782263,2026-12-22,THAI LEAGUE,2026-04-25,Thailand - Thai League 2025/2026,Chiangrai United,Bangkok United,2,0,2-0,0-2,2,0,1,7
-1782263,2026-12-22,THAI LEAGUE,2025-12-07,Thailand - Thai League 2025/2026,Bangkok United,Chiangrai United,1,1,1-1,0-0,2,1,X,2
-1782263,2026-12-22,THAI LEAGUE,2025-03-08,Thailand - Thai League 2024/2025,Bangkok United,Chiangrai United,3,2,3-2,2-2,5,1,1,5
-1782263,2026-12-22,THAI LEAGUE,2024-10-27,Thailand - Thai League 2024/2025,Chiangrai United,Bangkok United,1,2,1-2,2-1,3,1,2,3
-1782263,2026-12-22,THAI LEAGUE,2024-03-09,Thailand - Thai League 2023/2024,Chiangrai United,Bangkok United,0,1,0-1,1-0,1,0,2,1
-1782263,2026-12-22,THAI LEAGUE,2023-10-08,Thailand - Thai League 2023/2024,Bangkok United,Chiangrai United,2,1,2-1,1-0,3,1,1,4
-1782263,2026-12-22,THAI LEAGUE,2023-03-04,Thailand - Thai League 2022/2023,Chiangrai United,Bangkok United,1,2,1-2,0-1,3,1,2,4
-1782263,2026-12-22,THAI LEAGUE,2022-10-09,Thailand - Thai League 2022/2023,Bangkok United,Chiangrai United,4,2,4-2,1-1,6,1,1,6
-1782263,2026-12-22,THAI LEAGUE,2022-03-19,Thailand - Thai League 2 Promotion PlayOff Final 2021/2022,Bangkok United,Chiangrai United,3,0,3-0,0-1,3,0,1,3
-1782263,2026-12-22,THAI LEAGUE,2021-11-06,Thailand - Thai League 2 Promotion PlayOff Final 2021/2022,Chiangrai United,Bangkok United,0,4,0-4,1-0,4,0,2,5
-1782263,2026-12-22,THAI LEAGUE,2021-02-10,Thailand - Tl2 Promotion P.Off Final 2019/2020,Chiangrai United,Bangkok United,1,1,1-1,0-0,2,1,X,2
-1782263,2026-12-22,THAI LEAGUE,2020-02-29,Thailand - Tl2 Promotion P.Off Final 2019/2020,Bangkok United,Chiangrai United,4,1,4-1,1-1,5,1,1,5
-1782263,2026-12-22,THAI LEAGUE,2019-09-21,Thailand - Premier League 2018/2019,Bangkok United,Chiangrai United,1,1,1-1,1-0,2,1,X,2
-1782263,2026-12-22,THAI LEAGUE,2019-05-29,Thailand - Premier League 2018/2019,Chiangrai United,Bangkok United,1,3,1-3,0-0,4,1,2,5
-1782263,2026-12-22,THAI LEAGUE,2018-07-21,Thailand - Premier League 2017/2018,Chiangrai United,Bangkok United,1,2,1-2,1-1,3,1,2,3
-1782263,2026-12-22,THAI LEAGUE,2018-04-01,Thailand - Premier League 2017/2018,Bangkok United,Chiangrai United,0,1,0-1,0-0,1,0,2,2
-1782263,2026-12-22,THAI LEAGUE,2017-11-25,Thailand - FA Cup 2016/2017,Chiangrai United,Bangkok United,4,2,4-2,1-1,6,1,1,10
-1782263,2026-12-22,THAI LEAGUE,2017-07-01,Thailand - Premier League 2016/2017,Chiangrai United,Bangkok United,0,2,0-2,0-0,2,0,2,2
-1782263,2026-12-22,THAI LEAGUE,2017-03-08,Thailand - Premier League 2016/2017,Bangkok United,Chiangrai United,0,3,0-3,0-0,3,0,2,3
-1782263,2026-12-22,THAI LEAGUE,2016-09-24,Thailand - Premier League 2015/2016,Chiangrai United,Bangkok United,0,3,0-3,0-0,3,0,2,3
-1782263,2026-12-22,THAI LEAGUE,2016-06-12,Thailand - Premier League 2015/2016,Bangkok United,Chiangrai United,2,0,2-0,0-1,2,0,1,2
-1782263,2026-12-22,THAI LEAGUE,2015-11-01,Thailand - Premier League 2014/2015,Bangkok United,Chiangrai United,0,1,0-1,0-0,1,0,2,1
-1782263,2026-12-22,THAI LEAGUE,2015-07-05,Thailand - Premier League 2014/2015,Chiangrai United,Bangkok United,2,2,2-2,1-1,4,1,X,5
-1782263,2026-12-22,THAI LEAGUE,2014-08-23,Thailand - Premier League 2013/2014,Chiangrai United,Bangkok United,3,0,3-0,0-2,3,0,1,3
-1782263,2026-12-22,THAI LEAGUE,2014-05-17,Thailand - Premier League 2013/2014,Bangkok United,Chiangrai United,0,0,0-0,0-0,0,0,X,0
-1782285,2026-12-22,CUP KNOCKOUT STAGE,2019-02-24,Turkey - Super Lig 2018/2019,Istanbul Basaksehir,Bursaspor,3,0,3-0,0-2,3,0,1,5
-1782285,2026-12-22,CUP KNOCKOUT STAGE,2018-09-21,Turkey - Super Lig 2018/2019,Bursaspor,Istanbul Basaksehir,0,0,0-0,0-0,0,0,X,5
-1782285,2026-12-22,CUP KNOCKOUT STAGE,2018-01-21,Turkey - Super Lig 2017/2018,Bursaspor,Istanbul Basaksehir,0,3,0-3,1-0,3,0,2,8
-1782285,2026-12-22,CUP KNOCKOUT STAGE,2017-08-11,Turkey - Super Lig 2017/2018,Istanbul Basaksehir,Bursaspor,1,0,1-0,0-1,1,0,1,3
-1782285,2026-12-22,CUP KNOCKOUT STAGE,2017-01-29,Turkey - Super Lig 2016/2017,Istanbul Basaksehir,Bursaspor,1,0,1-0,0-0,1,0,1,4
-1782285,2026-12-22,CUP KNOCKOUT STAGE,2016-08-28,Turkey - Super Lig 2016/2017,Bursaspor,Istanbul Basaksehir,0,2,0-2,1-0,2,0,2,3
-1782285,2026-12-22,CUP KNOCKOUT STAGE,2016-02-06,Turkey - Super Lig 2015/2016,Bursaspor,Istanbul Basaksehir,3,3,3-3,0-1,6,1,X,14
-1782285,2026-12-22,CUP KNOCKOUT STAGE,2015-08-29,Turkey - Super Lig 2015/2016,Istanbul Basaksehir,Bursaspor,2,1,2-1,1-1,3,1,1,9
-1782285,2026-12-22,CUP KNOCKOUT STAGE,2015-04-25,Turkey - Super Lig 2014/2015,Bursaspor,Istanbul Basaksehir,4,1,4-1,1-0,5,1,1,8
-1782285,2026-12-22,CUP KNOCKOUT STAGE,2015-02-11,Turkey - FA Cup 2014/2015,Bursaspor,Istanbul Basaksehir,3,2,3-2,0-0,5,1,1,13
-1782285,2026-12-22,CUP KNOCKOUT STAGE,2014-11-28,Turkey - Super Lig 2014/2015,Istanbul Basaksehir,Bursaspor,0,0,0-0,0-0,0,0,X,5
-1782285,2026-12-22,CUP KNOCKOUT STAGE,2013-01-26,Turkey - Super Lig 2012/2013,Istanbul Basaksehir,Bursaspor,4,1,4-1,0-2,5,1,1,9
-1782285,2026-12-22,CUP KNOCKOUT STAGE,2012-08-26,Turkey - Super Lig 2012/2013,Bursaspor,Istanbul Basaksehir,0,1,0-1,0-0,1,0,2,6
-1782285,2026-12-22,CUP KNOCKOUT STAGE,2012-05-12,Turkey - Super Lig Play Off (super Final) 2011/2012,Istanbul Basaksehir,Bursaspor,0,4,0-4,2-0,4,0,2,6
-1782285,2026-12-22,CUP KNOCKOUT STAGE,2012-04-21,Turkey - Super Lig Play Off (super Final) 2011/2012,Bursaspor,Istanbul Basaksehir,3,2,3-2,1-2,5,1,1,13
-1782285,2026-12-22,CUP KNOCKOUT STAGE,2012-02-20,Turkey - Super Lig 2011/2012,Bursaspor,Istanbul Basaksehir,2,1,2-1,0-1,3,1,1,11
-1782285,2026-12-22,CUP KNOCKOUT STAGE,2011-11-06,Turkey - Super Lig 2011/2012,Istanbul Basaksehir,Bursaspor,0,0,0-0,0-0,0,0,X,4
-1782285,2026-12-22,CUP KNOCKOUT STAGE,2011-03-06,Turkey - Super Lig 2010/2011,Bursaspor,Istanbul Basaksehir,1,1,1-1,0-1,2,1,X,6
-1782285,2026-12-22,CUP KNOCKOUT STAGE,2011-01-15,Turkey - FA Cup 2010/2011,Bursaspor,Istanbul Basaksehir,0,1,0-1,0-0,1,0,2,1
-1782285,2026-12-22,CUP KNOCKOUT STAGE,2010-10-03,Turkey - Super Lig 2010/2011,Istanbul Basaksehir,Bursaspor,0,0,0-0,0-0,0,0,X,6
-1782285,2026-12-22,CUP KNOCKOUT STAGE,2010-03-26,Turkey - Division 1 2009/2010,Istanbul Basaksehir,Bursaspor,2,1,2-1,0-2,3,1,1,9
-1782285,2026-12-22,CUP KNOCKOUT STAGE,2009-10-24,Turkey - Division 1 2009/2010,Bursaspor,Istanbul Basaksehir,6,0,6-0,0-3,6,0,1,9
-1782285,2026-12-22,CUP KNOCKOUT STAGE,2009-05-30,Turkey - Division 1 2008/2009,Istanbul Basaksehir,Bursaspor,0,1,0-1,1-0,1,0,2,1
-1782285,2026-12-22,CUP KNOCKOUT STAGE,2009-01-25,Turkey - Division 1 2008/2009,Bursaspor,Istanbul Basaksehir,2,0,2-0,0-1,2,0,1,2
-1782285,2026-12-22,CUP KNOCKOUT STAGE,2008-02-16,Turkey - Division 1 2007/2008,Bursaspor,Istanbul Basaksehir,2,2,2-2,2-2,4,1,X,4
-1782285,2026-12-22,CUP KNOCKOUT STAGE,2007-09-16,Turkey - Division 1 2007/2008,Istanbul Basaksehir,Bursaspor,1,0,1-0,0-1,1,0,1,1
-1782285,2026-12-22,CUP KNOCKOUT STAGE,2006-04-02,Turkey - Division 2 2005/2006,Istanbul Basaksehir,Bursaspor,1,1,1-1,0-1,2,1,X,2
-1782285,2026-12-22,CUP KNOCKOUT STAGE,2006-03-25,Turkey - Division 2 2005/2006,Bursaspor,Istanbul Basaksehir,2,1,2-1,0-1,3,1,1,3
-1782285,2026-12-22,CUP KNOCKOUT STAGE,2005-11-06,Turkey - Division 2 2005/2006,Bursaspor,Istanbul Basaksehir,2,0,2-0,0-1,2,0,1,0
-1782285,2026-12-22,CUP KNOCKOUT STAGE,2005-10-30,Turkey - Division 2 2005/2006,Istanbul Basaksehir,Bursaspor,1,2,1-2,1-0,3,1,2,0
-1782285,2026-12-22,CUP KNOCKOUT STAGE,2005-05-01,Turkey - Division 2 2004/2005,Istanbul Basaksehir,Bursaspor,0,2,0-2,1-0,2,0,2,0
-1782285,2026-12-22,CUP KNOCKOUT STAGE,2004-11-28,Turkey - Division 2 2004/2005,Bursaspor,Istanbul Basaksehir,2,0,2-0,0-0,2,0,1,0
-1782286,2026-12-22,CUP KNOCKOUT STAGE,2026-12-18,Turkiye - Super Lig 2026/2027,Kasimpasa,Fenerbahce,0,0,0-0,0-0,0,0,X,1
-1782286,2026-12-22,CUP KNOCKOUT STAGE,2026-12-13,Turkiye - Super Lig 2026/2027,Fenerbahce,Trabzonspor,3,1,3-1,1-1,4,1,1,3
-1782286,2026-12-22,CUP KNOCKOUT STAGE,2026-12-09,International - Champions League 2026/2027,Lask Linz,Fenerbahce,2,2,2-2,1-0,4,1,X,2
-1782286,2026-12-22,CUP KNOCKOUT STAGE,2026-12-05,Turkiye - Super Lig 2026/2027,Istanbul Basaksehir,Fenerbahce,2,2,2-2,0-1,4,1,X,8
-1782286,2026-12-22,CUP KNOCKOUT STAGE,2026-11-29,Turkiye - Super Lig 2026/2027,Fenerbahce,Erzurum BB,3,0,3-0,0-0,3,0,1,4
-1782286,2026-12-22,CUP KNOCKOUT STAGE,2026-11-25,International - Champions League 2026/2027,Shakhter Donetsk,Fenerbahce,0,1,0-1,0-0,1,0,2,2
-1782286,2026-12-22,CUP KNOCKOUT STAGE,2026-11-21,Turkiye - Super Lig 2026/2027,Kocaelispor,Fenerbahce,2,2,2-2,0-0,4,1,X,14
-1782286,2026-12-22,CUP KNOCKOUT STAGE,2026-11-08,Turkiye - Super Lig 2026/2027,Corumspor,Fenerbahce,0,5,0-5,2-0,5,0,2,7
-1782286,2026-12-22,CUP KNOCKOUT STAGE,2026-11-04,International - Champions League 2026/2027,Fenerbahce,Liverpool,3,2,3-2,1-1,5,1,1,7
-1782286,2026-12-22,CUP KNOCKOUT STAGE,2026-10-31,Turkiye - Super Lig 2026/2027,Fenerbahce,Goztepe,1,2,1-2,0-1,3,1,2,4
-1782277,2026-12-22,CUP KNOCKOUT STAGE,2023-04-02,Turkey - Super Lig 2022/2023,Umraniyespor,Konyaspor,2,2,2-2,0-0,4,1,X,7
-1782277,2026-12-22,CUP KNOCKOUT STAGE,2022-10-02,Turkey - Super Lig 2022/2023,Konyaspor,Umraniyespor,1,0,1-0,0-1,1,0,1,5
-1782277,2026-12-22,CUP KNOCKOUT STAGE,2021-12-30,Turkey - FA Cup 2021/2022,Konyaspor,Umraniyespor,2,0,2-0,0-0,2,0,1,2
-1782277,2026-12-22,CUP KNOCKOUT STAGE,2020-01-09,Friendly Games - Friendly Clubs 2019/2020,Konyaspor,Umraniyespor,0,0,0-0,0-0,0,0,X,0
-1782277,2026-12-22,CUP KNOCKOUT STAGE,2017-02-05,Turkey - FA Cup 2016/2017,Konyaspor,Umraniyespor,2,1,2-1,0-0,3,1,1,10
-1782284,2026-12-22,CUP KNOCKOUT STAGE,2024-12-04,Turkey - Fa Cup 2024/2025,Amedspor,Adana 1954,1,0,1-0,0-0,1,0,1,1
-1775264,2026-12-22,PREMIER LEAGUE,2026-10-09,Wales - Premier League 2026/2027,Haverfordwest County,Caernarfon Town,1,2,1-2,1-0,3,1,2,1
-1775264,2026-12-22,PREMIER LEAGUE,2025-11-08,Wales - Premier League 2025/2026,Caernarfon Town,Haverfordwest County,2,2,2-2,0-0,4,1,X,4
-1775264,2026-12-22,PREMIER LEAGUE,2025-08-30,Wales - Premier League 2025/2026,Haverfordwest County,Caernarfon Town,1,1,1-1,1-1,2,1,X,2
-1775264,2026-12-22,PREMIER LEAGUE,2025-05-18,Wales - Premier League Cl Playoff 2024/2025,Haverfordwest County,Caernarfon Town,3,1,3-1,0-2,4,1,1,4
-1775264,2026-12-22,PREMIER LEAGUE,2025-03-29,Wales - Premier League Championship Group 2024/2025,Haverfordwest County,Caernarfon Town,1,1,1-1,0-0,2,1,X,2
-1775264,2026-12-22,PREMIER LEAGUE,2025-02-08,Wales - Premier League Championship Group 2024/2025,Caernarfon Town,Haverfordwest County,1,1,1-1,1-1,2,1,X,2
-1775264,2026-12-22,PREMIER LEAGUE,2024-10-26,Wales - Faw Championship 2024/2025,Haverfordwest County,Caernarfon Town,0,0,0-0,0-0,0,0,X,0
-1775264,2026-12-22,PREMIER LEAGUE,2024-08-17,Wales - Faw Championship 2024/2025,Caernarfon Town,Haverfordwest County,1,2,1-2,0-0,3,1,2,3
-1775264,2026-12-22,PREMIER LEAGUE,2023-12-16,Wales - Premier League 2023/2024,Caernarfon Town,Haverfordwest County,0,1,0-1,0-0,1,0,2,2
-1775264,2026-12-22,PREMIER LEAGUE,2023-08-26,Wales - Premier League 2023/2024,Haverfordwest County,Caernarfon Town,1,1,1-1,0-0,2,1,X,2
-1775264,2026-12-22,PREMIER LEAGUE,2023-03-25,Wales - Premier League Relegation Group 2022/2023,Haverfordwest County,Caernarfon Town,2,2,2-2,1-1,4,1,X,5
-1775264,2026-12-22,PREMIER LEAGUE,2023-02-11,Wales - Premier League Relegation Group 2022/2023,Caernarfon Town,Haverfordwest County,2,0,2-0,0-0,2,0,1,2
-1775264,2026-12-22,PREMIER LEAGUE,2022-09-17,Wales - Premier League 2022/2023,Caernarfon Town,Haverfordwest County,2,1,2-1,0-1,3,1,1,3
-1775264,2026-12-22,PREMIER LEAGUE,2022-08-13,Wales - Premier League 2022/2023,Haverfordwest County,Caernarfon Town,1,0,1-0,0-0,1,0,1,1
-1775264,2026-12-22,PREMIER LEAGUE,2021-11-20,Wales - Faw Championship 2021/2022,Haverfordwest County,Caernarfon Town,1,2,1-2,1-0,3,1,2,3
-1775264,2026-12-22,PREMIER LEAGUE,2021-08-14,Wales - Faw Championship 2021/2022,Caernarfon Town,Haverfordwest County,2,0,2-0,0-0,2,0,1,2
-1775264,2026-12-22,PREMIER LEAGUE,2020-11-28,Wales - Premier League 2020/2021,Caernarfon Town,Haverfordwest County,1,4,1-4,2-1,5,1,2,6
-1775264,2026-12-22,PREMIER LEAGUE,2020-10-17,Wales - Premier League 2020/2021,Haverfordwest County,Caernarfon Town,1,1,1-1,0-0,2,1,X,2
-1775264,2026-12-22,PREMIER LEAGUE,2009-03-29,Wales - Premier 2008/2009,Caernarfon Town,Haverfordwest County,0,1,0-1,0-0,1,0,2,1
-1775264,2026-12-22,PREMIER LEAGUE,2008-11-15,Wales - Premier 2008/2009,Haverfordwest County,Caernarfon Town,1,1,1-1,1-0,2,1,X,2
-1775264,2026-12-22,PREMIER LEAGUE,2008-02-23,Wales - Premier 2007/2008,Haverfordwest County,Caernarfon Town,1,1,1-1,1-0,2,1,X,2
-1775264,2026-12-22,PREMIER LEAGUE,2007-10-20,Wales - Premier 2007/2008,Caernarfon Town,Haverfordwest County,1,2,1-2,1-1,3,1,2,3
-1775264,2026-12-22,PREMIER LEAGUE,2007-03-31,Wales - Premier 2006/2007,Haverfordwest County,Caernarfon Town,2,1,2-1,0-0,3,1,1,3
-1775264,2026-12-22,PREMIER LEAGUE,2006-11-18,Wales - Premier 2006/2007,Caernarfon Town,Haverfordwest County,1,4,1-4,3-0,5,1,2,5
-1782275,2026-12-22,LIGA PORTUGAL 2,2026-04-25,Portugal - Liga Portugal 2 2025/2026,Felgueiras,Leiria,2,1,2-1,1-1,3,1,1,8
-1782275,2026-12-22,LIGA PORTUGAL 2,2025-12-13,Portugal - Liga Portugal 2 2025/2026,Leiria,Felgueiras,2,3,2-3,1-2,5,1,2,5
-1782275,2026-12-22,LIGA PORTUGAL 2,2025-03-08,Portugal - Liga Portugal 2 2024/2025,Felgueiras,Leiria,2,2,2-2,1-0,4,1,X,4
-1782275,2026-12-22,LIGA PORTUGAL 2,2024-10-11,Portugal - Liga Portugal 2 2024/2025,Leiria,Felgueiras,1,3,1-3,2-1,4,1,2,4
-1782275,2026-12-22,LIGA PORTUGAL 2,2023-05-06,Portugal - Liga 3 Promotion Group A 2022/2023,Felgueiras,Leiria,0,2,0-2,0-0,2,0,2,2
-1782275,2026-12-22,LIGA PORTUGAL 2,2023-04-16,Portugal - Liga 3 Promotion Group A 2022/2023,Leiria,Felgueiras,4,1,4-1,0-2,5,1,1,5
-1782275,2026-12-22,LIGA PORTUGAL 2,1998-05-17,Portugal - Division 2 1997/1998,Felgueiras,Leiria,0,5,0-5,5-0,5,0,2,5
-1782275,2026-12-22,LIGA PORTUGAL 2,1998-01-18,Portugal - Division 2 1997/1998,Leiria,Felgueiras,4,0,4-0,0-4,4,0,1,4
-1782275,2026-12-22,LIGA PORTUGAL 2,1996-05-12,Portugal - Division 1 1995/1996,Felgueiras,Leiria,3,1,3-1,1-3,4,1,1,4
-1782275,2026-12-22,LIGA PORTUGAL 2,1996-01-07,Portugal - Division 1 1995/1996,Leiria,Felgueiras,0,0,0-0,0-0,0,0,X,0
-1782274,2026-12-22,LIGA PORTUGAL 2,2026-05-09,Portugal - Liga Portugal 2 2025/2026,Sporting CP B,FC Porto B,0,1,0-1,1-0,1,0,2,8
-1782274,2026-12-22,LIGA PORTUGAL 2,2026-01-11,Portugal - Liga Portugal 2 2025/2026,FC Porto B,Sporting CP B,2,1,2-1,1-0,3,1,1,3
-1782274,2026-12-22,LIGA PORTUGAL 2,2018-04-16,Portugal - Ligapro 2017/2018,FC Porto B,Sporting CP B,0,2,0-2,0-0,2,0,2,3
-1782274,2026-12-22,LIGA PORTUGAL 2,2017-12-02,Portugal - Ligapro 2017/2018,Sporting CP B,FC Porto B,3,0,3-0,0-1,3,0,1,3
-1782274,2026-12-22,LIGA PORTUGAL 2,2017-04-30,Portugal - Segunda Liga 2016/2017,FC Porto B,Sporting CP B,3,2,3-2,2-2,5,1,1,6
-1782274,2026-12-22,LIGA PORTUGAL 2,2016-12-10,Portugal - Segunda Liga 2016/2017,Sporting CP B,FC Porto B,1,2,1-2,1-0,3,1,2,4
-1782274,2026-12-22,LIGA PORTUGAL 2,2016-05-01,Portugal - Segunda Liga 2015/2016,Sporting CP B,FC Porto B,1,1,1-1,0-0,2,1,X,2
-1782274,2026-12-22,LIGA PORTUGAL 2,2015-12-14,Portugal - Segunda Liga 2015/2016,FC Porto B,Sporting CP B,4,0,4-0,0-2,4,0,1,4
-1782274,2026-12-22,LIGA PORTUGAL 2,2015-05-02,Portugal - Segunda Liga 2014/2015,FC Porto B,Sporting CP B,0,1,0-1,0-0,1,0,2,1
-1782274,2026-12-22,LIGA PORTUGAL 2,2014-12-13,Portugal - Segunda Liga 2014/2015,Sporting CP B,FC Porto B,2,1,2-1,0-2,3,1,1,4
-1782274,2026-12-22,LIGA PORTUGAL 2,2014-04-27,Portugal - Segunda Liga 2013/2014,Sporting CP B,FC Porto B,3,3,3-3,0-1,6,1,X,7
-1782274,2026-12-22,LIGA PORTUGAL 2,2013-12-08,Portugal - Segunda Liga 2013/2014,FC Porto B,Sporting CP B,2,1,2-1,0-1,3,1,1,3
-1782274,2026-12-22,LIGA PORTUGAL 2,2013-03-02,Portugal - Liga de Honra 2012/2013,FC Porto B,Sporting CP B,1,0,1-0,0-1,1,0,1,1
-1782274,2026-12-22,LIGA PORTUGAL 2,2012-10-06,Portugal - Liga de Honra 2012/2013,Sporting CP B,FC Porto B,2,0,2-0,0-1,2,0,1,3
-1782268,2026-12-22,V-LEAGUE,2026-06-11,Vietnam - Cup 2025/2026,The Vissai Ninh Binh,Viettel,4,1,4-1,0-2,5,1,1,0
-1782268,2026-12-22,V-LEAGUE,2026-05-03,Vietnam - V-league 2025/2026,Viettel,The Vissai Ninh Binh,1,1,1-1,0-1,2,1,X,7
-1782268,2026-12-22,V-LEAGUE,2025-10-02,Vietnam - V-league 2025/2026,The Vissai Ninh Binh,Viettel,1,1,1-1,1-1,2,1,X,4
-1782267,2026-12-22,V-LEAGUE,2026-05-17,Vietnam - V-league 2025/2026,Hoang Anh Gia Lai,Hong Linh Ha Tinh,0,2,0-2,1-0,2,0,2,2
-1782267,2026-12-22,V-LEAGUE,2025-11-04,Vietnam - V-league 2025/2026,Hong Linh Ha Tinh,Hoang Anh Gia Lai,1,0,1-0,0-0,1,0,1,1
-1782267,2026-12-22,V-LEAGUE,2025-04-18,Vietnam - V-league 2024/2025,Hoang Anh Gia Lai,Hong Linh Ha Tinh,0,1,0-1,1-0,1,0,2,1
-1782267,2026-12-22,V-LEAGUE,2024-11-15,Vietnam - V-league 2024/2025,Hong Linh Ha Tinh,Hoang Anh Gia Lai,1,0,1-0,0-0,1,0,1,1
-1782267,2026-12-22,V-LEAGUE,2024-05-21,Vietnam - V-league Relegation Group 2023/2024,Hoang Anh Gia Lai,Hong Linh Ha Tinh,2,1,2-1,1-0,3,1,1,4
-1782267,2026-12-22,V-LEAGUE,2024-02-18,Vietnam - V-league Relegation Group 2023/2024,Hong Linh Ha Tinh,Hoang Anh Gia Lai,1,0,1-0,0-0,1,0,1,1
-1782267,2026-12-22,V-LEAGUE,2023-02-04,Vietnam - V-league 2022/2023,Hoang Anh Gia Lai,Hong Linh Ha Tinh,0,0,0-0,0-0,0,0,X,0
-1782267,2026-12-22,V-LEAGUE,2022-11-08,Vietnam - V-league 2021/2022,Hong Linh Ha Tinh,Hoang Anh Gia Lai,1,1,1-1,1-1,2,1,X,2
-1782267,2026-12-22,V-LEAGUE,2022-04-09,Vietnam - FA Cup 2021/2022,Hoang Anh Gia Lai,Hong Linh Ha Tinh,5,3,5-3,0-0,8,1,1,8
-1782267,2026-12-22,V-LEAGUE,2022-03-02,Vietnam - V-league 2021/2022,Hoang Anh Gia Lai,Hong Linh Ha Tinh,0,0,0-0,0-0,0,0,X,0
-1782267,2026-12-22,V-LEAGUE,2021-03-20,Vietnam - V-league 2020/2021,Hong Linh Ha Tinh,Hoang Anh Gia Lai,0,0,0-0,0-0,0,0,X,0
-1782267,2026-12-22,V-LEAGUE,2020-11-07,Vietnam - V.League 1 2019/2020,Hoang Anh Gia Lai,Hong Linh Ha Tinh,3,0,3-0,0-3,3,0,1,4
-1782267,2026-12-22,V-LEAGUE,2020-07-06,Vietnam - V.League 1 2019/2020,Hoang Anh Gia Lai,Hong Linh Ha Tinh,1,0,1-0,0-1,1,0,1,1
-1734411,2026-12-22,LEAGUE ONE,2026-04-14,England - League One 2025/2026,Leyton Orient,Mansfield,0,0,0-0,0-0,0,0,X,0
-1734411,2026-12-22,LEAGUE ONE,2025-08-23,England - League One 2025/2026,Mansfield,Leyton Orient,4,1,4-1,2-2,5,1,1,9
-1734411,2026-12-22,LEAGUE ONE,2025-04-08,England - League One 2024/2025,Mansfield,Leyton Orient,2,3,2-3,1-1,5,1,2,12
-1734411,2026-12-22,LEAGUE ONE,2025-02-11,England - League One 2024/2025,Leyton Orient,Mansfield,3,0,3-0,0-3,3,0,1,11
-1734411,2026-12-22,LEAGUE ONE,2023-04-25,England - League Two 2022/2023,Mansfield,Leyton Orient,1,2,1-2,2-1,3,1,2,9
-1734411,2026-12-22,LEAGUE ONE,2022-08-13,England - League Two 2022/2023,Leyton Orient,Mansfield,1,0,1-0,0-0,1,0,1,7
-1734411,2026-12-22,LEAGUE ONE,2022-01-29,England - League Two 2021/2022,Mansfield,Leyton Orient,2,0,2-0,0-1,2,0,1,6
-1734411,2026-12-22,LEAGUE ONE,2021-09-25,England - League Two 2021/2022,Leyton Orient,Mansfield,0,0,0-0,0-0,0,0,X,6
-1734411,2026-12-22,LEAGUE ONE,2021-04-02,England - League Two 2020/2021,Mansfield,Leyton Orient,0,2,0-2,1-0,2,0,2,4
-1734411,2026-12-22,LEAGUE ONE,2020-09-19,England - League Two 2020/2021,Leyton Orient,Mansfield,2,2,2-2,0-0,4,1,X,8
-1734411,2026-12-22,LEAGUE ONE,2020-02-11,England - League Two 2019/2020,Leyton Orient,Mansfield,2,1,2-1,0-1,3,1,1,3
-1734411,2026-12-22,LEAGUE ONE,2019-08-20,England - League Two 2019/2020,Mansfield,Leyton Orient,2,3,2-3,0-2,5,1,2,5
-1734411,2026-12-22,LEAGUE ONE,2017-01-28,England - League Two 2016/2017,Mansfield,Leyton Orient,2,0,2-0,0-0,2,0,1,2
-1734411,2026-12-22,LEAGUE ONE,2016-08-27,England - League Two 2016/2017,Leyton Orient,Mansfield,1,2,1-2,0-0,3,1,2,3
-1734411,2026-12-22,LEAGUE ONE,2016-04-30,England - League Two 2015/2016,Leyton Orient,Mansfield,1,0,1-0,0-0,1,0,1,1
-1734411,2026-12-22,LEAGUE ONE,2015-12-12,England - League Two 2015/2016,Mansfield,Leyton Orient,1,1,1-1,1-1,2,1,X,2
-1734411,2026-12-22,LEAGUE ONE,2006-04-15,England - League Two 2005/2006,Mansfield,Leyton Orient,0,1,0-1,0-0,1,0,2,1
-1734411,2026-12-22,LEAGUE ONE,2005-10-01,England - League Two 2005/2006,Leyton Orient,Mansfield,3,1,3-1,0-1,4,1,1,4
-1734411,2026-12-22,LEAGUE ONE,2005-05-07,England - League Two 2004/2005,Leyton Orient,Mansfield,2,1,2-1,0-2,3,1,1,3
-1734411,2026-12-22,LEAGUE ONE,2004-11-27,England - League Two 2004/2005,Mansfield,Leyton Orient,0,1,0-1,0-0,1,0,2,1
-1734411,2026-12-22,LEAGUE ONE,2004-01-17,England - League Two 2003/2004,Leyton Orient,Mansfield,3,1,3-1,1-1,4,1,1,4
-1734411,2026-12-22,LEAGUE ONE,2003-08-16,England - League Two 2003/2004,Mansfield,Leyton Orient,1,1,1-1,0-1,2,1,X,2
-1734411,2026-12-22,LEAGUE ONE,2002-03-19,England - League Two 2001/2002,Leyton Orient,Mansfield,2,0,2-0,0-0,2,0,1,2
-1734411,2026-12-22,LEAGUE ONE,2001-10-05,England - League Two 2001/2002,Mansfield,Leyton Orient,3,2,3-2,1-3,5,1,1,5
-1734411,2026-12-22,LEAGUE ONE,2001-04-21,England - League Two 2000/2001,Mansfield,Leyton Orient,2,0,2-0,0-0,2,0,1,2
-1734411,2026-12-22,LEAGUE ONE,2000-11-04,England - League Two 2000/2001,Leyton Orient,Mansfield,2,1,2-1,0-1,3,1,1,3
-1734411,2026-12-22,LEAGUE ONE,2000-03-04,England - League Two 1999/2000,Leyton Orient,Mansfield,1,3,1-3,1-0,4,1,2,4
-1734411,2026-12-22,LEAGUE ONE,1999-09-11,England - League Two 1999/2000,Mansfield,Leyton Orient,1,1,1-1,1-0,2,1,X,2
-1734411,2026-12-22,LEAGUE ONE,1999-02-13,England - League Two 1998/1999,Mansfield,Leyton Orient,1,2,1-2,2-1,3,1,2,3
-1734411,2026-12-22,LEAGUE ONE,1998-09-08,England - League Two 1998/1999,Leyton Orient,Mansfield,1,1,1-1,1-1,2,1,X,2
-1734411,2026-12-22,LEAGUE ONE,1998-04-04,England - League Two 1997/1998,Leyton Orient,Mansfield,2,2,2-2,2-2,4,1,X,4
-1734411,2026-12-22,LEAGUE ONE,1997-11-29,England - League Two 1997/1998,Mansfield,Leyton Orient,0,0,0-0,0-0,0,0,X,0
-1734411,2026-12-22,LEAGUE ONE,1997-01-04,England - League Two 1996/1997,Leyton Orient,Mansfield,2,1,2-1,1-2,3,1,1,3
-1734411,2026-12-22,LEAGUE ONE,1996-09-14,England - League Two 1996/1997,Mansfield,Leyton Orient,0,2,0-2,2-0,2,0,2,2
-1734411,2026-12-22,LEAGUE ONE,1996-01-13,England - League Two 1995/1996,Leyton Orient,Mansfield,1,0,1-0,0-1,1,0,1,1
-1734411,2026-12-22,LEAGUE ONE,1995-08-19,England - League Two 1995/1996,Mansfield,Leyton Orient,0,0,0-0,0-0,0,0,X,0
+1775077,2026-12-23,SUPER LEAGUE,2026-05-17,Greece - Super League Championship Group 2025/2026,AEK Athens,Olympiakos Piraeus,1,1,1-1,1-0,2,1,X,8
+1775077,2026-12-23,SUPER LEAGUE,2026-04-05,Greece - Super League Championship Group 2025/2026,Olympiakos Piraeus,AEK Athens,0,1,0-1,1-0,1,0,2,4
+1775077,2026-12-23,SUPER LEAGUE,2026-02-01,Greece - Super League 2025/2026,AEK Athens,Olympiakos Piraeus,1,1,1-1,0-0,2,1,X,10
+1775077,2026-12-23,SUPER LEAGUE,2025-10-26,Greece - Super League 2025/2026,Olympiakos Piraeus,AEK Athens,2,0,2-0,1-1,2,0,1,7
+1775077,2026-12-23,SUPER LEAGUE,2025-04-27,Greece - Super League Championship Group 2024/2025,AEK Athens,Olympiakos Piraeus,0,2,0-2,1-0,2,0,2,8
+1775077,2026-12-23,SUPER LEAGUE,2025-04-13,Greece - Super League Championship Group 2024/2025,Olympiakos Piraeus,AEK Athens,1,0,1-0,0-0,1,0,1,9
+1775077,2026-12-23,SUPER LEAGUE,2025-04-02,Greece - Fa Cup 2024/2025,AEK Athens,Olympiakos Piraeus,2,0,2-0,0-1,2,0,1,9
+1775077,2026-12-23,SUPER LEAGUE,2025-03-02,Greece - Super League 2024/2025,AEK Athens,Olympiakos Piraeus,0,1,0-1,0-0,1,0,2,7
+1775077,2026-12-23,SUPER LEAGUE,2025-02-26,Greece - Fa Cup 2024/2025,Olympiakos Piraeus,AEK Athens,6,0,6-0,0-3,6,0,1,11
+1775077,2026-12-23,SUPER LEAGUE,2024-11-24,Greece - Super League 2024/2025,Olympiakos Piraeus,AEK Athens,4,1,4-1,1-1,5,1,1,10
+1775077,2026-12-23,SUPER LEAGUE,2024-05-15,Greece - Super League Championship Group 2023/2024,Olympiakos Piraeus,AEK Athens,2,0,2-0,0-0,2,0,1,4
+1775077,2026-12-23,SUPER LEAGUE,2024-03-31,Greece - Super League Championship Group 2023/2024,AEK Athens,Olympiakos Piraeus,1,0,1-0,0-0,1,0,1,9
+1775077,2026-12-23,SUPER LEAGUE,2024-01-07,Greece - Super League 2023/2024,Olympiakos Piraeus,AEK Athens,1,2,1-2,2-1,3,1,2,9
+1775077,2026-12-23,SUPER LEAGUE,2023-09-17,Greece - Super League 2023/2024,AEK Athens,Olympiakos Piraeus,1,1,1-1,1-1,2,1,X,9
+1775077,2026-12-23,SUPER LEAGUE,2023-05-03,Greece - Super League Championship Group 2022/2023,AEK Athens,Olympiakos Piraeus,0,0,0-0,0-0,0,0,X,4
+1775077,2026-12-23,SUPER LEAGUE,2023-04-23,Greece - Super League Championship Group 2022/2023,Olympiakos Piraeus,AEK Athens,1,3,1-3,1-0,4,1,2,8
+1775077,2026-12-23,SUPER LEAGUE,2023-04-12,Greece - FA Cup 2022/2023,Olympiakos Piraeus,AEK Athens,2,1,2-1,0-1,3,1,1,14
+1775077,2026-12-23,SUPER LEAGUE,2023-03-12,Greece - Super League 2022/2023,AEK Athens,Olympiakos Piraeus,1,3,1-3,0-0,4,1,2,13
+1775077,2026-12-23,SUPER LEAGUE,2023-02-09,Greece - FA Cup 2022/2023,AEK Athens,Olympiakos Piraeus,3,0,3-0,0-2,3,0,1,6
+1775077,2026-12-23,SUPER LEAGUE,2022-11-13,Greece - Super League 2022/2023,Olympiakos Piraeus,AEK Athens,0,0,0-0,0-0,0,0,X,6
+1775077,2026-12-23,SUPER LEAGUE,2022-05-17,Greece - Super League Championship Group 2021/2022,AEK Athens,Olympiakos Piraeus,2,3,2-3,1-1,5,1,2,8
+1775077,2026-12-23,SUPER LEAGUE,2022-04-03,Greece - Super League Championship Group 2021/2022,Olympiakos Piraeus,AEK Athens,1,1,1-1,1-1,2,1,X,4
+1775077,2026-12-23,SUPER LEAGUE,2022-02-13,Greece - Division C 2021/2022,Olympiakos Piraeus,AEK Athens,1,0,1-0,0-0,1,0,1,4
+1775077,2026-12-23,SUPER LEAGUE,2021-11-21,Greece - Division C 2021/2022,AEK Athens,Olympiakos Piraeus,2,3,2-3,2-1,5,1,2,7
+1775077,2026-12-23,SUPER LEAGUE,2021-04-25,Greece - Division C 2020/2021,Olympiakos Piraeus,AEK Athens,2,0,2-0,0-0,2,0,1,7
+1775077,2026-12-23,SUPER LEAGUE,2021-04-04,Greece - Division C 2020/2021,AEK Athens,Olympiakos Piraeus,1,5,1-5,4-0,6,1,2,8
+1775077,2026-12-23,SUPER LEAGUE,2021-01-03,Greece - Division C 2020/2021,Olympiakos Piraeus,AEK Athens,3,0,3-0,0-1,3,0,1,8
+1775077,2026-12-23,SUPER LEAGUE,2020-12-16,Greece - Division C 2020/2021,AEK Athens,Olympiakos Piraeus,1,1,1-1,0-0,2,1,X,4
+1775077,2026-12-23,SUPER LEAGUE,2020-09-12,Greece - FA Cup 2019/2020,AEK Athens,Olympiakos Piraeus,0,1,0-1,1-0,1,0,2,9
+1775077,2026-12-23,SUPER LEAGUE,2020-07-19,Greece - Super League 1 2019/2020,Olympiakos Piraeus,AEK Athens,3,0,3-0,0-2,3,0,1,3
+1775077,2026-12-23,SUPER LEAGUE,2020-06-28,Greece - Super League 1 2019/2020,AEK Athens,Olympiakos Piraeus,1,2,1-2,2-0,3,1,2,6
+1775077,2026-12-23,SUPER LEAGUE,2020-01-26,Greece - Super League 1 2019/2020,AEK Athens,Olympiakos Piraeus,0,0,0-0,0-0,0,0,X,3
+1775077,2026-12-23,SUPER LEAGUE,2019-10-27,Greece - Super League 1 2019/2020,Olympiakos Piraeus,AEK Athens,2,0,2-0,0-1,2,0,1,7
+1775077,2026-12-23,SUPER LEAGUE,2019-02-17,Greece - Super League 2018/2019,Olympiakos Piraeus,AEK Athens,4,1,4-1,1-0,5,1,1,9
+1775077,2026-12-23,SUPER LEAGUE,2018-10-07,Greece - Super League 2018/2019,AEK Athens,Olympiakos Piraeus,1,1,1-1,0-0,2,1,X,5
+1775077,2026-12-23,SUPER LEAGUE,2018-02-07,Greece - FA Cup 2017/2018,AEK Athens,Olympiakos Piraeus,2,1,2-1,0-0,3,1,1,9
+1775077,2026-12-23,SUPER LEAGUE,2018-02-04,Greece - Super League 2017/2018,Olympiakos Piraeus,AEK Athens,1,2,1-2,0-0,3,1,2,11
+1775077,2026-12-23,SUPER LEAGUE,2018-01-24,Greece - FA Cup 2017/2018,Olympiakos Piraeus,AEK Athens,0,0,0-0,0-0,0,0,X,8
+1775077,2026-12-23,SUPER LEAGUE,2017-09-24,Greece - Super League 2017/2018,AEK Athens,Olympiakos Piraeus,3,2,3-2,1-0,5,1,1,15
+1775077,2026-12-23,SUPER LEAGUE,2017-04-26,Greece - FA Cup 2016/2017,AEK Athens,Olympiakos Piraeus,0,1,0-1,0-0,1,0,2,14
+1775077,2026-12-23,SUPER LEAGUE,2017-04-13,Greece - FA Cup 2016/2017,Olympiakos Piraeus,AEK Athens,1,2,1-2,1-1,3,1,2,7
+1775077,2026-12-23,SUPER LEAGUE,2017-02-19,Greece - Super League 2016/2017,AEK Athens,Olympiakos Piraeus,1,0,1-0,0-1,1,0,1,12
+1775077,2026-12-23,SUPER LEAGUE,2016-10-02,Greece - Super League 2016/2017,Olympiakos Piraeus,AEK Athens,3,0,3-0,0-1,3,0,1,7
+1775077,2026-12-23,SUPER LEAGUE,2016-05-17,Greece - FA Cup 2015/2016,Olympiakos Piraeus,AEK Athens,1,2,1-2,1-0,3,1,2,9
+1775077,2026-12-23,SUPER LEAGUE,2016-02-13,Greece - Super League 2015/2016,AEK Athens,Olympiakos Piraeus,1,0,1-0,0-0,1,0,1,10
+1775077,2026-12-23,SUPER LEAGUE,2015-10-17,Greece - Super League 2015/2016,Olympiakos Piraeus,AEK Athens,4,0,4-0,0-1,4,0,1,12
+1775077,2026-12-23,SUPER LEAGUE,2015-02-11,Greece - FA Cup 2014/2015,Olympiakos Piraeus,AEK Athens,1,1,1-1,1-0,2,1,X,7
+1775077,2026-12-23,SUPER LEAGUE,2013-03-10,Greece - Super League 2012/2013,Olympiakos Piraeus,AEK Athens,3,0,3-0,0-1,3,0,1,8
+1775077,2026-12-23,SUPER LEAGUE,2012-11-11,Greece - Super League 2012/2013,AEK Athens,Olympiakos Piraeus,0,4,0-4,1-0,4,0,2,9
+1775077,2026-12-23,SUPER LEAGUE,2012-02-10,Greece - Super League 2011/2012,Olympiakos Piraeus,AEK Athens,2,0,2-0,0-2,2,0,1,9
+1775077,2026-12-23,SUPER LEAGUE,2011-10-15,Greece - Super League 2011/2012,AEK Athens,Olympiakos Piraeus,1,1,1-1,1-1,2,1,X,12
+1775077,2026-12-23,SUPER LEAGUE,2011-03-20,Greece - Super League 2010/2011,Olympiakos Piraeus,AEK Athens,6,0,6-0,0-3,6,0,1,10
+1775077,2026-12-23,SUPER LEAGUE,2010-11-27,Greece - Super League 2010/2011,AEK Athens,Olympiakos Piraeus,1,0,1-0,0-0,1,0,1,8
+1775077,2026-12-23,SUPER LEAGUE,2010-01-06,Greece - Super League 2009/2010,Olympiakos Piraeus,AEK Athens,1,2,1-2,2-1,3,1,2,9
+1775077,2026-12-23,SUPER LEAGUE,2009-09-23,Greece - Super League 2009/2010,AEK Athens,Olympiakos Piraeus,1,2,1-2,1-0,3,1,2,3
+1775077,2026-12-23,SUPER LEAGUE,2009-05-02,Greece - FA Cup 2008/2009,AEK Athens,Olympiakos Piraeus,14,15,14-15,0-2,29,1,2,10
+1775077,2026-12-23,SUPER LEAGUE,2009-02-01,Greece - Super League 2008/2009,AEK Athens,Olympiakos Piraeus,0,1,0-1,1-0,1,0,2,1
+1775077,2026-12-23,SUPER LEAGUE,2008-10-05,Greece - Super League 2008/2009,Olympiakos Piraeus,AEK Athens,2,0,2-0,0-0,2,0,1,3
+1775077,2026-12-23,SUPER LEAGUE,2008-03-30,Greece - Super League 2007/2008,AEK Athens,Olympiakos Piraeus,4,0,4-0,0-3,4,0,1,4
+1775077,2026-12-23,SUPER LEAGUE,2007-12-16,Greece - Super League 2007/2008,Olympiakos Piraeus,AEK Athens,1,0,1-0,0-0,1,0,1,2
+1775077,2026-12-23,SUPER LEAGUE,2007-02-04,Greece - Super League 2006/2007,AEK Athens,Olympiakos Piraeus,3,3,3-3,2-1,6,1,X,7
+1775077,2026-12-23,SUPER LEAGUE,2006-09-23,Greece - Super League 2006/2007,Olympiakos Piraeus,AEK Athens,1,0,1-0,0-1,1,0,1,2
+1775077,2026-12-23,SUPER LEAGUE,2006-05-10,Greece - FA Cup 2005/2006,Olympiakos Piraeus,AEK Athens,3,0,3-0,0-0,3,0,1,3
+1775077,2026-12-23,SUPER LEAGUE,2006-02-19,Greece - Super League 2005/2006,Olympiakos Piraeus,AEK Athens,3,0,3-0,0-1,3,0,1,4
+1775077,2026-12-23,SUPER LEAGUE,2005-10-02,Greece - Super League 2005/2006,AEK Athens,Olympiakos Piraeus,1,3,1-3,0-1,4,1,2,4
+1775077,2026-12-23,SUPER LEAGUE,2005-04-27,Greece - FA Cup 2004/2005,Olympiakos Piraeus,AEK Athens,2,1,2-1,1-0,3,1,1,4
+1775077,2026-12-23,SUPER LEAGUE,2005-04-20,Greece - FA Cup 2004/2005,AEK Athens,Olympiakos Piraeus,0,1,0-1,1-0,1,0,2,1
+1775077,2026-12-23,SUPER LEAGUE,2005-03-13,Greece - Super League 2004/2005,Olympiakos Piraeus,AEK Athens,1,1,1-1,0-1,2,1,X,2
+1775077,2026-12-23,SUPER LEAGUE,2004-11-07,Greece - Super League 2004/2005,AEK Athens,Olympiakos Piraeus,0,0,0-0,0-0,0,0,X,0
+1775077,2026-12-23,SUPER LEAGUE,2004-03-14,Greece - Super League 2003/2004,Olympiakos Piraeus,AEK Athens,0,1,0-1,0-0,1,0,2,1
+1775077,2026-12-23,SUPER LEAGUE,2003-10-26,Greece - Super League 2003/2004,AEK Athens,Olympiakos Piraeus,0,1,0-1,0-0,1,0,2,1
+1775077,2026-12-23,SUPER LEAGUE,2003-03-09,Greece - Super League 2002/2003,Olympiakos Piraeus,AEK Athens,1,2,1-2,1-0,3,1,2,3
+1775077,2026-12-23,SUPER LEAGUE,2002-11-09,Greece - Super League 2002/2003,AEK Athens,Olympiakos Piraeus,1,1,1-1,1-1,2,1,X,2
+1775077,2026-12-23,SUPER LEAGUE,2002-04-27,Greece - FA Cup 2001/2002,Olympiakos Piraeus,AEK Athens,1,2,1-2,0-0,3,1,2,4
+1775077,2026-12-23,SUPER LEAGUE,2002-04-20,Greece - Super League 2001/2002,Olympiakos Piraeus,AEK Athens,4,3,4-3,1-1,7,1,1,7
+1775077,2026-12-23,SUPER LEAGUE,2002-01-20,Greece - Super League 2001/2002,AEK Athens,Olympiakos Piraeus,2,3,2-3,1-2,5,1,2,5
+1775077,2026-12-23,SUPER LEAGUE,2001-02-26,Greece - Super League 2000/2001,AEK Athens,Olympiakos Piraeus,1,2,1-2,2-1,3,1,2,17
+1775077,2026-12-23,SUPER LEAGUE,2001-01-24,Greece - FA Cup 2000/2001,Olympiakos Piraeus,AEK Athens,6,1,6-1,1-3,7,1,1,7
+1775077,2026-12-23,SUPER LEAGUE,2001-01-10,Greece - FA Cup 2000/2001,AEK Athens,Olympiakos Piraeus,0,2,0-2,2-0,2,0,2,2
+1775077,2026-12-23,SUPER LEAGUE,2000-11-04,Greece - Super League 2000/2001,Olympiakos Piraeus,AEK Athens,4,1,4-1,1-1,5,1,1,5
+1775077,2026-12-23,SUPER LEAGUE,2000-03-12,Greece - Super League 1999/2000,Olympiakos Piraeus,AEK Athens,3,0,3-0,0-1,3,0,1,3
+1775077,2026-12-23,SUPER LEAGUE,1999-11-15,Greece - Super League 1999/2000,AEK Athens,Olympiakos Piraeus,0,2,0-2,0-0,2,0,2,2
+1775077,2026-12-23,SUPER LEAGUE,1999-05-30,Greece - Super League 1998/1999,Olympiakos Piraeus,AEK Athens,0,0,0-0,0-0,0,0,X,0
+1775077,2026-12-23,SUPER LEAGUE,1999-01-30,Greece - Super League 1998/1999,AEK Athens,Olympiakos Piraeus,2,0,2-0,0-2,2,0,1,2
+1775077,2026-12-23,SUPER LEAGUE,1998-02-02,Greece - Super League 1997/1998,AEK Athens,Olympiakos Piraeus,1,0,1-0,0-0,1,0,1,1
+1775077,2026-12-23,SUPER LEAGUE,1997-09-20,Greece - Super League 1997/1998,Olympiakos Piraeus,AEK Athens,0,1,0-1,0-0,1,0,2,1
+1775077,2026-12-23,SUPER LEAGUE,1997-05-11,Greece - Super League 1996/1997,Olympiakos Piraeus,AEK Athens,2,0,2-0,0-2,2,0,1,2
+1775077,2026-12-23,SUPER LEAGUE,1997-01-11,Greece - Super League 1996/1997,AEK Athens,Olympiakos Piraeus,2,0,2-0,0-1,2,0,1,2
+1775077,2026-12-23,SUPER LEAGUE,1996-03-17,Greece - Super League 1995/1996,Olympiakos Piraeus,AEK Athens,1,1,1-1,1-1,2,1,X,2
+1775077,2026-12-23,SUPER LEAGUE,1995-10-28,Greece - Super League 1995/1996,AEK Athens,Olympiakos Piraeus,1,1,1-1,1-1,2,1,X,2
+1775077,2026-12-23,SUPER LEAGUE,1995-04-01,Greece - Super League 1994/1995,AEK Athens,Olympiakos Piraeus,2,2,2-2,2-2,4,1,X,4
+1775077,2026-12-23,SUPER LEAGUE,1994-11-19,Greece - Super League 1994/1995,Olympiakos Piraeus,AEK Athens,0,1,0-1,1-0,1,0,2,1
+1783435,2026-12-23,SUPER CUP,2026-11-20,Saudi Arabia - Saudi Pro League 2026/2027,Al-Ahli Jeddah,Al-Nassr Riyadh,3,1,3-1,1-1,4,1,1,4
+1783435,2026-12-23,SUPER CUP,2026-04-29,Saudi Arabia - Saudi Pro League 2025/2026,Al-Nassr Riyadh,Al-Ahli Jeddah,2,0,2-0,0-0,2,0,1,9
+1783435,2026-12-23,SUPER CUP,2026-01-02,Saudi Arabia - Saudi Pro League 2025/2026,Al-Ahli Jeddah,Al-Nassr Riyadh,3,2,3-2,2-2,5,1,1,14
+1783435,2026-12-23,SUPER CUP,2025-02-13,Saudi Arabia - Saudi Pro League 2024/2025,Al-Ahli Jeddah,Al-Nassr Riyadh,2,3,2-3,1-0,5,1,2,11
+1783435,2026-12-23,SUPER CUP,2024-09-13,Saudi Arabia - Saudi Pro League 2024/2025,Al-Nassr Riyadh,Al-Ahli Jeddah,1,1,1-1,0-0,2,1,X,6
+1783435,2026-12-23,SUPER CUP,2024-03-15,Saudi Arabia - Premier League 2023/2024,Al-Ahli Jeddah,Al-Nassr Riyadh,0,1,0-1,0-0,1,0,2,5
+1783435,2026-12-23,SUPER CUP,2023-09-22,Saudi Arabia - Premier League 2023/2024,Al-Nassr Riyadh,Al-Ahli Jeddah,4,3,4-3,1-3,7,1,1,11
+1783435,2026-12-23,SUPER CUP,2022-05-28,Saudi Arabia - Premier League 2021/2022,Al-Nassr Riyadh,Al-Ahli Jeddah,1,1,1-1,0-0,2,1,X,7
+1783435,2026-12-23,SUPER CUP,2021-11-26,Saudi Arabia - Premier League 2021/2022,Al-Ahli Jeddah,Al-Nassr Riyadh,1,2,1-2,0-0,3,1,2,10
+1783435,2026-12-23,SUPER CUP,2021-03-11,Saudi Arabia - Premier League 2020/2021,Al-Ahli Jeddah,Al-Nassr Riyadh,1,2,1-2,1-0,3,1,2,7
+1783435,2026-12-23,SUPER CUP,2020-12-12,Saudi Arabia - Premier League 2020/2021,Al-Nassr Riyadh,Al-Ahli Jeddah,1,2,1-2,1-1,3,1,2,7
+1783435,2026-12-23,SUPER CUP,2020-10-27,Saudi Arabia - Kings Cup 2019/2020,Al-Ahli Jeddah,Al-Nassr Riyadh,1,2,1-2,1-1,3,1,2,3
+1783435,2026-12-23,SUPER CUP,2020-09-30,Asia (AFC) - AFC Champions League 2019/2020,Al-Nassr Riyadh,Al-Ahli Jeddah,2,0,2-0,0-1,2,0,1,5
+1783435,2026-12-23,SUPER CUP,2020-02-27,Saudi Arabia - Pro League 2019/2020,Al-Nassr Riyadh,Al-Ahli Jeddah,2,2,2-2,2-0,4,1,X,4
+1783435,2026-12-23,SUPER CUP,2019-09-27,Saudi Arabia - Pro League 2019/2020,Al-Ahli Jeddah,Al-Nassr Riyadh,0,0,0-0,0-0,0,0,X,0
+1783435,2026-12-23,SUPER CUP,2019-02-12,Saudi Arabia - Pro League 2018/2019,Al-Ahli Jeddah,Al-Nassr Riyadh,1,2,1-2,1-0,3,1,2,3
+1783435,2026-12-23,SUPER CUP,2018-11-03,Saudi Arabia - Pro League 2018/2019,Al-Nassr Riyadh,Al-Ahli Jeddah,0,2,0-2,0-0,2,0,2,2
+1783435,2026-12-23,SUPER CUP,2017-12-29,Saudi Arabia - D2 Relegation P.Off 2017/2018,Al-Nassr Riyadh,Al-Ahli Jeddah,3,1,3-1,0-1,4,1,1,4
+1783435,2026-12-23,SUPER CUP,2017-09-17,Saudi Arabia - D2 Relegation P.Off 2017/2018,Al-Ahli Jeddah,Al-Nassr Riyadh,1,1,1-1,0-1,2,1,X,2
+1783435,2026-12-23,SUPER CUP,2017-02-17,Saudi Arabia - Pro League 2016/2017,Al-Ahli Jeddah,Al-Nassr Riyadh,0,2,0-2,1-0,2,0,2,3
+1783435,2026-12-23,SUPER CUP,2016-10-21,Saudi Arabia - Pro League 2016/2017,Al-Nassr Riyadh,Al-Ahli Jeddah,1,0,1-0,0-0,1,0,1,1
+1783435,2026-12-23,SUPER CUP,2016-05-29,Saudi Arabia - Champions Cup 2015/2016,Al-Ahli Jeddah,Al-Nassr Riyadh,2,1,2-1,0-1,3,1,1,4
+1783435,2026-12-23,SUPER CUP,2016-02-15,Saudi Arabia - Pro League 2015/2016,Al-Nassr Riyadh,Al-Ahli Jeddah,1,1,1-1,1-1,2,1,X,2
+1783435,2026-12-23,SUPER CUP,2015-10-18,Saudi Arabia - Pro League 2015/2016,Al-Ahli Jeddah,Al-Nassr Riyadh,4,2,4-2,0-3,6,1,1,6
+1783435,2026-12-23,SUPER CUP,2015-03-22,Saudi Arabia - Pro League 2014/2015,Al-Nassr Riyadh,Al-Ahli Jeddah,3,4,3-4,1-2,7,1,2,7
+1783435,2026-12-23,SUPER CUP,2015-02-09,Saudi Arabia - Crown Prince Cup 2014/2015,Al-Ahli Jeddah,Al-Nassr Riyadh,2,1,2-1,1-1,3,1,1,3
+1783435,2026-12-23,SUPER CUP,2014-10-18,Saudi Arabia - Pro League 2014/2015,Al-Ahli Jeddah,Al-Nassr Riyadh,2,1,2-1,0-1,3,1,1,3
+1783435,2026-12-23,SUPER CUP,2013-12-29,Saudi Arabia - Pro League 2013/2014,Al-Nassr Riyadh,Al-Ahli Jeddah,3,1,3-1,1-1,4,1,1,7
+1783435,2026-12-23,SUPER CUP,2013-08-31,Saudi Arabia - Pro League 2013/2014,Al-Ahli Jeddah,Al-Nassr Riyadh,0,0,0-0,0-0,0,0,X,0
+1782325,2026-12-23,SUPERBET GREEK CUP PLAYOFFS,2026-02-22,Greece - Super League 2025/2026,Larisa,PAOK,1,1,1-1,1-0,2,1,X,7
+1782325,2026-12-23,SUPERBET GREEK CUP PLAYOFFS,2025-10-29,Greece - Cup 2025/2026,PAOK,Larisa,4,1,4-1,4-4,5,1,1,9
+1782325,2026-12-23,SUPERBET GREEK CUP PLAYOFFS,2025-08-24,Greece - Super League 2025/2026,PAOK,Larisa,1,0,1-0,0-0,1,0,1,4
+1782325,2026-12-23,SUPERBET GREEK CUP PLAYOFFS,2021-12-22,Greece - FA Cup 2021/2022,PAOK,Larisa,3,1,3-1,0-1,4,1,1,8
+1782325,2026-12-23,SUPERBET GREEK CUP PLAYOFFS,2021-12-01,Greece - FA Cup 2021/2022,Larisa,PAOK,1,1,1-1,0-0,2,1,X,7
+1782325,2026-12-23,SUPERBET GREEK CUP PLAYOFFS,2021-02-03,Greece - FA Cup 2020/2021,Larisa,PAOK,1,2,1-2,2-1,3,1,2,6
+1782325,2026-12-23,SUPERBET GREEK CUP PLAYOFFS,2021-01-20,Greece - FA Cup 2020/2021,PAOK,Larisa,5,0,5-0,0-2,5,0,1,7
+1782325,2026-12-23,SUPERBET GREEK CUP PLAYOFFS,2021-01-03,Greece - Division C 2020/2021,Larisa,PAOK,1,1,1-1,0-0,2,1,X,7
+1782325,2026-12-23,SUPERBET GREEK CUP PLAYOFFS,2020-09-11,Greece - Division C 2020/2021,PAOK,Larisa,1,0,1-0,0-1,1,0,1,9
+1782325,2026-12-23,SUPERBET GREEK CUP PLAYOFFS,2020-02-15,Greece - Super League 1 2019/2020,Larisa,PAOK,1,2,1-2,2-0,3,1,2,6
+1782325,2026-12-23,SUPERBET GREEK CUP PLAYOFFS,2019-11-24,Greece - Super League 1 2019/2020,PAOK,Larisa,1,0,1-0,0-1,1,0,1,7
+1782325,2026-12-23,SUPERBET GREEK CUP PLAYOFFS,2019-04-14,Greece - Super League 2018/2019,Larisa,PAOK,1,1,1-1,0-0,2,1,X,5
+1782325,2026-12-23,SUPERBET GREEK CUP PLAYOFFS,2018-12-09,Greece - Super League 2018/2019,PAOK,Larisa,2,1,2-1,1-1,3,1,1,6
+1782325,2026-12-23,SUPERBET GREEK CUP PLAYOFFS,2018-02-12,Greece - Super League 2017/2018,PAOK,Larisa,3,0,3-0,0-2,3,0,1,6
+1782325,2026-12-23,SUPERBET GREEK CUP PLAYOFFS,2017-09-30,Greece - Super League 2017/2018,Larisa,PAOK,1,1,1-1,1-0,2,1,X,12
+1782325,2026-12-23,SUPERBET GREEK CUP PLAYOFFS,2017-04-02,Greece - Super League 2016/2017,PAOK,Larisa,2,0,2-0,0-1,2,0,1,6
+1782325,2026-12-23,SUPERBET GREEK CUP PLAYOFFS,2017-02-01,Greece - Super League 2016/2017,Larisa,PAOK,0,2,0-2,1-0,2,0,2,4
+1782325,2026-12-23,SUPERBET GREEK CUP PLAYOFFS,2016-10-26,Greece - FA Cup 2016/2017,PAOK,Larisa,2,0,2-0,0-2,2,0,1,2
+1782325,2026-12-23,SUPERBET GREEK CUP PLAYOFFS,2011-04-03,Greece - Super League 2010/2011,PAOK,Larisa,1,0,1-0,0-0,1,0,1,10
+1782325,2026-12-23,SUPERBET GREEK CUP PLAYOFFS,2010-12-05,Greece - Super League 2010/2011,Larisa,PAOK,1,2,1-2,1-1,3,1,2,8
+1782325,2026-12-23,SUPERBET GREEK CUP PLAYOFFS,2010-03-28,Greece - Super League 2009/2010,Larisa,PAOK,2,1,2-1,0-1,3,1,1,11
+1782325,2026-12-23,SUPERBET GREEK CUP PLAYOFFS,2009-12-05,Greece - Super League 2009/2010,PAOK,Larisa,1,0,1-0,0-1,1,0,1,10
+1782325,2026-12-23,SUPERBET GREEK CUP PLAYOFFS,2009-05-31,Greece - Super League Play Offs 2008/2009,PAOK,Larisa,1,0,1-0,0-1,1,0,1,1
+1782325,2026-12-23,SUPERBET GREEK CUP PLAYOFFS,2009-05-13,Greece - Super League Play Offs 2008/2009,Larisa,PAOK,0,2,0-2,1-0,2,0,2,2
+1782325,2026-12-23,SUPERBET GREEK CUP PLAYOFFS,2009-03-14,Greece - Super League 2008/2009,Larisa,PAOK,0,0,0-0,0-0,0,0,X,0
+1782325,2026-12-23,SUPERBET GREEK CUP PLAYOFFS,2008-11-23,Greece - Super League 2008/2009,PAOK,Larisa,1,0,1-0,0-0,1,0,1,1
+1782325,2026-12-23,SUPERBET GREEK CUP PLAYOFFS,2008-04-20,Greece - Super League 2007/2008,Larisa,PAOK,4,3,4-3,3-1,7,1,1,7
+1782325,2026-12-23,SUPERBET GREEK CUP PLAYOFFS,2008-01-06,Greece - Super League 2007/2008,PAOK,Larisa,1,0,1-0,0-1,1,0,1,2
+1782325,2026-12-23,SUPERBET GREEK CUP PLAYOFFS,2007-02-24,Greece - Super League 2006/2007,PAOK,Larisa,1,3,1-3,0-1,4,1,2,4
+1782325,2026-12-23,SUPERBET GREEK CUP PLAYOFFS,2006-10-29,Greece - Super League 2006/2007,Larisa,PAOK,1,2,1-2,0-1,3,1,2,3
+1782325,2026-12-23,SUPERBET GREEK CUP PLAYOFFS,2006-02-18,Greece - Super League 2005/2006,Larisa,PAOK,2,1,2-1,0-1,3,1,1,3
+1782325,2026-12-23,SUPERBET GREEK CUP PLAYOFFS,2005-10-02,Greece - Super League 2005/2006,PAOK,Larisa,2,2,2-2,1-0,4,1,X,5
+1782325,2026-12-23,SUPERBET GREEK CUP PLAYOFFS,1996-05-29,Greece - Super League 1995/1996,PAOK,Larisa,2,3,2-3,3-2,5,1,2,5
+1782325,2026-12-23,SUPERBET GREEK CUP PLAYOFFS,1996-01-21,Greece - Super League 1995/1996,Larisa,PAOK,2,1,2-1,1-2,3,1,1,3
+1782325,2026-12-23,SUPERBET GREEK CUP PLAYOFFS,1995-04-16,Greece - Super League 1994/1995,Larisa,PAOK,0,2,0-2,2-0,2,0,2,2
+1782325,2026-12-23,SUPERBET GREEK CUP PLAYOFFS,1994-12-04,Greece - Super League 1994/1995,PAOK,Larisa,5,0,5-0,0-5,5,0,1,5
+1782324,2026-12-23,SUPERBET GREEK CUP PLAYOFFS,2026-09-20,Greece - Super League 2026/2027,OFI,Asteras Tripolis,2,2,2-2,1-1,4,1,X,9
+1782324,2026-12-23,SUPERBET GREEK CUP PLAYOFFS,2026-01-11,Greece - Super League 2025/2026,OFI,Asteras Tripolis,4,0,4-0,0-2,4,0,1,9
+1782324,2026-12-23,SUPERBET GREEK CUP PLAYOFFS,2026-01-07,Greece - Cup Final Stage 2025/2026,OFI,Asteras Tripolis,2,0,2-0,0-1,2,0,1,8
+1782324,2026-12-23,SUPERBET GREEK CUP PLAYOFFS,2025-11-03,Greece - Super League 2025/2026,Asteras Tripolis,OFI,3,0,3-0,1-1,3,0,1,9
+1782324,2026-12-23,SUPERBET GREEK CUP PLAYOFFS,2025-04-26,Greece - Super League Conference League Group 2024/2025,OFI,Asteras Tripolis,0,2,0-2,0-0,2,0,2,7
+1782324,2026-12-23,SUPERBET GREEK CUP PLAYOFFS,2025-04-13,Greece - Super League Conference League Group 2024/2025,Asteras Tripolis,OFI,2,1,2-1,1-1,3,1,1,9
+1782324,2026-12-23,SUPERBET GREEK CUP PLAYOFFS,2025-04-02,Greece - Fa Cup 2024/2025,OFI,Asteras Tripolis,1,1,1-1,1-0,2,1,X,8
+1782324,2026-12-23,SUPERBET GREEK CUP PLAYOFFS,2025-02-26,Greece - Fa Cup 2024/2025,Asteras Tripolis,OFI,0,1,0-1,1-0,1,0,2,7
+1782324,2026-12-23,SUPERBET GREEK CUP PLAYOFFS,2025-02-15,Greece - Super League 2024/2025,OFI,Asteras Tripolis,2,1,2-1,0-0,3,1,1,13
+1782324,2026-12-23,SUPERBET GREEK CUP PLAYOFFS,2024-11-04,Greece - Super League 2024/2025,Asteras Tripolis,OFI,3,0,3-0,0-0,3,0,1,10
+1782324,2026-12-23,SUPERBET GREEK CUP PLAYOFFS,2024-04-27,Greece - Super League Relegation Group 2023/2024,Asteras Tripolis,OFI,1,1,1-1,0-1,2,1,X,3
+1782324,2026-12-23,SUPERBET GREEK CUP PLAYOFFS,2023-12-21,Greece - Super League 2023/2024,OFI,Asteras Tripolis,0,2,0-2,1-0,2,0,2,6
+1782324,2026-12-23,SUPERBET GREEK CUP PLAYOFFS,2023-08-26,Greece - Super League 2023/2024,Asteras Tripolis,OFI,3,0,3-0,0-2,3,0,1,7
+1782324,2026-12-23,SUPERBET GREEK CUP PLAYOFFS,2023-04-22,Greece - Super League Relegation Group 2022/2023,OFI,Asteras Tripolis,1,1,1-1,1-1,2,1,X,9
+1782324,2026-12-23,SUPERBET GREEK CUP PLAYOFFS,2023-01-21,Greece - Super League 2022/2023,OFI,Asteras Tripolis,1,0,1-0,0-0,1,0,1,7
+1782324,2026-12-23,SUPERBET GREEK CUP PLAYOFFS,2022-10-02,Greece - Super League 2022/2023,Asteras Tripolis,OFI,2,0,2-0,0-2,2,0,1,4
+1782324,2026-12-23,SUPERBET GREEK CUP PLAYOFFS,2022-08-07,Friendly Games - Club Friendlies 2022/2023,OFI,Asteras Tripolis,1,0,1-0,0-1,1,0,1,1
+1782324,2026-12-23,SUPERBET GREEK CUP PLAYOFFS,2022-05-08,Greece - Super League Relegation Group 2021/2022,OFI,Asteras Tripolis,1,0,1-0,0-0,1,0,1,3
+1782324,2026-12-23,SUPERBET GREEK CUP PLAYOFFS,2022-01-04,Greece - Division C 2021/2022,Asteras Tripolis,OFI,1,0,1-0,0-1,1,0,1,9
+1782324,2026-12-23,SUPERBET GREEK CUP PLAYOFFS,2021-09-22,Greece - Division C 2021/2022,OFI,Asteras Tripolis,0,0,0-0,0-0,0,0,X,4
+1782324,2026-12-23,SUPERBET GREEK CUP PLAYOFFS,2021-01-26,Greece - Division C 2020/2021,OFI,Asteras Tripolis,0,1,0-1,1-0,1,0,2,5
+1782324,2026-12-23,SUPERBET GREEK CUP PLAYOFFS,2020-10-25,Greece - Division C 2020/2021,Asteras Tripolis,OFI,1,0,1-0,0-0,1,0,1,10
+1782324,2026-12-23,SUPERBET GREEK CUP PLAYOFFS,2020-01-12,Greece - Super League 1 2019/2020,Asteras Tripolis,OFI,2,0,2-0,0-1,2,0,1,7
+1782324,2026-12-23,SUPERBET GREEK CUP PLAYOFFS,2019-09-29,Greece - Super League 1 2019/2020,OFI,Asteras Tripolis,3,1,3-1,0-0,4,1,1,11
+1782324,2026-12-23,SUPERBET GREEK CUP PLAYOFFS,2019-04-21,Greece - Super League 2018/2019,OFI,Asteras Tripolis,1,1,1-1,0-1,2,1,X,11
+1782324,2026-12-23,SUPERBET GREEK CUP PLAYOFFS,2018-12-15,Greece - Super League 2018/2019,Asteras Tripolis,OFI,2,1,2-1,1-0,3,1,1,7
+1782324,2026-12-23,SUPERBET GREEK CUP PLAYOFFS,2015-02-22,Greece - Super League 2014/2015,Asteras Tripolis,OFI,6,1,6-1,0-3,7,1,1,10
+1782324,2026-12-23,SUPERBET GREEK CUP PLAYOFFS,2014-10-26,Greece - Super League 2014/2015,OFI,Asteras Tripolis,2,3,2-3,1-0,5,1,2,14
+1782324,2026-12-23,SUPERBET GREEK CUP PLAYOFFS,2014-01-26,Greece - Super League 2013/2014,Asteras Tripolis,OFI,0,0,0-0,0-0,0,0,X,0
+1782324,2026-12-23,SUPERBET GREEK CUP PLAYOFFS,2013-09-15,Greece - Super League 2013/2014,OFI,Asteras Tripolis,1,1,1-1,1-0,2,1,X,6
+1782324,2026-12-23,SUPERBET GREEK CUP PLAYOFFS,2013-04-21,Greece - Super League 2012/2013,Asteras Tripolis,OFI,2,1,2-1,1-0,3,1,1,4
+1782324,2026-12-23,SUPERBET GREEK CUP PLAYOFFS,2012-12-15,Greece - Super League 2012/2013,OFI,Asteras Tripolis,2,0,2-0,0-1,2,0,1,7
+1782324,2026-12-23,SUPERBET GREEK CUP PLAYOFFS,2012-04-01,Greece - Super League 2011/2012,Asteras Tripolis,OFI,2,2,2-2,1-2,4,1,X,7
+1782324,2026-12-23,SUPERBET GREEK CUP PLAYOFFS,2011-12-03,Greece - Super League 2011/2012,OFI,Asteras Tripolis,3,0,3-0,0-0,3,0,1,9
+1782324,2026-12-23,SUPERBET GREEK CUP PLAYOFFS,2009-02-15,Greece - Super League 2008/2009,OFI,Asteras Tripolis,1,1,1-1,0-1,2,1,X,3
+1782324,2026-12-23,SUPERBET GREEK CUP PLAYOFFS,2008-10-25,Greece - Super League 2008/2009,Asteras Tripolis,OFI,2,2,2-2,1-2,4,1,X,4
+1782324,2026-12-23,SUPERBET GREEK CUP PLAYOFFS,2008-02-10,Greece - Super League 2007/2008,Asteras Tripolis,OFI,1,1,1-1,0-0,2,1,X,3
+1782324,2026-12-23,SUPERBET GREEK CUP PLAYOFFS,2007-10-21,Greece - Super League 2007/2008,OFI,Asteras Tripolis,0,3,0-3,1-0,3,0,2,4
+1782322,2026-12-23,SUPERBET GREEK CUP PLAYOFFS,2024-01-30,Greece - Fa Cup 2023/2024,Niki Volou,Aris Thessalonikis,2,2,2-2,1-1,4,1,X,6
+1782322,2026-12-23,SUPERBET GREEK CUP PLAYOFFS,2024-01-24,Greece - Fa Cup 2023/2024,Aris Thessalonikis,Niki Volou,3,0,3-0,0-0,3,0,1,10
+1782322,2026-12-23,SUPERBET GREEK CUP PLAYOFFS,2006-11-15,Greece - FA Cup 2006/2007,Niki Volou,Aris Thessalonikis,2,0,2-0,0-0,2,0,1,3
+1782322,2026-12-23,SUPERBET GREEK CUP PLAYOFFS,2006-02-04,Greece - Division 2 2005/2006,Aris Thessalonikis,Niki Volou,0,0,0-0,0-0,0,0,X,2
+1782322,2026-12-23,SUPERBET GREEK CUP PLAYOFFS,2005-10-09,Greece - Division 2 2005/2006,Niki Volou,Aris Thessalonikis,2,1,2-1,1-2,3,1,1,0
+1782322,2026-12-23,SUPERBET GREEK CUP PLAYOFFS,1998-04-19,Greece - Division 2 1997/1998,Aris Thessalonikis,Niki Volou,1,0,1-0,0-1,1,0,1,1
+1782322,2026-12-23,SUPERBET GREEK CUP PLAYOFFS,1997-12-06,Greece - Division 2 1997/1998,Niki Volou,Aris Thessalonikis,0,1,0-1,1-0,1,0,2,1
+1782323,2026-12-23,SUPERBET GREEK CUP PLAYOFFS,2026-11-28,Greece - Super League 2026/2027,Kifisia,Kalamata,2,2,2-2,1-1,4,1,X,4
+1782323,2026-12-23,SUPERBET GREEK CUP PLAYOFFS,2025-04-13,Greece - Super League 2 Group B Promotion Group 2024/2025,Kalamata,Kifisia,0,1,0-1,0-0,1,0,2,1
+1782323,2026-12-23,SUPERBET GREEK CUP PLAYOFFS,2025-03-08,Greece - Super League 2 Group B Promotion Group 2024/2025,Kifisia,Kalamata,0,0,0-0,0-0,0,0,X,0
+1782323,2026-12-23,SUPERBET GREEK CUP PLAYOFFS,2025-01-19,Greece - Super League 2 Group B 2024/2025,Kifisia,Kalamata,1,0,1-0,0-0,1,0,1,1
+1782323,2026-12-23,SUPERBET GREEK CUP PLAYOFFS,2024-11-04,Greece - Super League 2 Group B 2024/2025,Kalamata,Kifisia,1,1,1-1,1-1,2,1,X,4
+1782323,2026-12-23,SUPERBET GREEK CUP PLAYOFFS,2023-06-11,Greece - Super League 2 South 2022/2023,Kifisia,Kalamata,1,1,1-1,0-0,2,1,X,2
+1782323,2026-12-23,SUPERBET GREEK CUP PLAYOFFS,2023-03-10,Greece - Super League 2 South 2022/2023,Kalamata,Kifisia,1,2,1-2,1-1,3,1,2,4
+1782323,2026-12-23,SUPERBET GREEK CUP PLAYOFFS,2022-05-01,Greece - Super League 2 South 2021/2022,Kifisia,Kalamata,1,2,1-2,0-1,3,1,2,3
+1782323,2026-12-23,SUPERBET GREEK CUP PLAYOFFS,2022-02-06,Greece - Super League 2 South 2021/2022,Kalamata,Kifisia,0,1,0-1,0-0,1,0,2,1
+1782388,2026-12-23,CUP KNOCKOUT STAGE,2025-05-18,Turkey - Super Lig 2024/2025,Samsunspor,Sivasspor,1,0,1-0,0-1,1,0,1,6
+1782388,2026-12-23,CUP KNOCKOUT STAGE,2024-12-21,Turkey - Super Lig 2024/2025,Sivasspor,Samsunspor,0,0,0-0,0-0,0,0,X,7
+1782388,2026-12-23,CUP KNOCKOUT STAGE,2024-01-14,Turkey - Super Lig 2023/2024,Samsunspor,Sivasspor,2,0,2-0,0-2,2,0,1,8
+1782388,2026-12-23,CUP KNOCKOUT STAGE,2023-08-13,Turkey - Super Lig 2023/2024,Sivasspor,Samsunspor,1,1,1-1,0-1,2,1,X,5
+1782388,2026-12-23,CUP KNOCKOUT STAGE,2017-02-12,Turkey - TFF 1. Lig 2016/2017,Sivasspor,Samsunspor,2,1,2-1,0-0,3,1,1,3
+1782388,2026-12-23,CUP KNOCKOUT STAGE,2016-09-10,Turkey - TFF 1. Lig 2016/2017,Samsunspor,Sivasspor,0,0,0-0,0-0,0,0,X,1
+1782388,2026-12-23,CUP KNOCKOUT STAGE,2012-04-07,Turkey - Super Lig 2011/2012,Samsunspor,Sivasspor,1,2,1-2,1-1,3,1,2,12
+1782388,2026-12-23,CUP KNOCKOUT STAGE,2011-12-21,Turkey - Super Lig 2011/2012,Sivasspor,Samsunspor,3,2,3-2,1-2,5,1,1,12
+1782388,2026-12-23,CUP KNOCKOUT STAGE,2006-02-05,Turkey - Division 1 2005/2006,Sivasspor,Samsunspor,0,3,0-3,2-0,3,0,2,3
+1782388,2026-12-23,CUP KNOCKOUT STAGE,2005-08-20,Turkey - Division 1 2005/2006,Samsunspor,Sivasspor,1,2,1-2,0-1,3,1,2,4
+1782392,2026-12-23,CUP KNOCKOUT STAGE,2026-12-19,Turkiye - Super Lig 2026/2027,Galatasaray,Alanyaspor,1,1,1-1,0-1,2,1,X,3
+1782392,2026-12-23,CUP KNOCKOUT STAGE,2026-12-12,Turkiye - Super Lig 2026/2027,Eyupspor,Galatasaray,0,4,0-4,3-0,4,0,2,1
+1782392,2026-12-23,CUP KNOCKOUT STAGE,2026-12-08,International - Champions League 2026/2027,AEK Athens,Galatasaray,3,3,3-3,1-1,6,1,X,3
+1782392,2026-12-23,CUP KNOCKOUT STAGE,2026-12-04,Turkiye - Super Lig 2026/2027,Galatasaray,Rizespor,3,2,3-2,0-2,5,1,1,2
+1782392,2026-12-23,CUP KNOCKOUT STAGE,2026-11-30,Turkiye - Super Lig 2026/2027,Besiktas,Galatasaray,1,1,1-1,1-1,2,1,X,7
+1782392,2026-12-23,CUP KNOCKOUT STAGE,2026-11-24,International - Champions League 2026/2027,Galatasaray,Aston Villa,1,0,1-0,0-0,1,0,1,7
+1782392,2026-12-23,CUP KNOCKOUT STAGE,2026-11-21,Turkiye - Super Lig 2026/2027,Galatasaray,Samsunspor,2,1,2-1,0-1,3,1,1,3
+1782392,2026-12-23,CUP KNOCKOUT STAGE,2026-11-07,Turkiye - Super Lig 2026/2027,Galatasaray,Amedspor,4,3,4-3,0-2,7,1,1,10
+1782392,2026-12-23,CUP KNOCKOUT STAGE,2026-11-03,International - Champions League 2026/2027,Galatasaray,VfB Stuttgart,2,0,2-0,0-2,2,0,1,8
+1782392,2026-12-23,CUP KNOCKOUT STAGE,2026-10-30,Turkiye - Super Lig 2026/2027,Konyaspor,Galatasaray,0,4,0-4,2-0,4,0,2,6
+1782389,2026-12-23,CUP KNOCKOUT STAGE,2021-03-21,Turkey - Tff 3. Lig 2020/2021,Antalyaspor,Erzurum BB,3,1,3-1,1-0,4,1,1,9
+1782389,2026-12-23,CUP KNOCKOUT STAGE,2020-11-29,Turkey - Tff 3. Lig 2020/2021,Erzurum BB,Antalyaspor,2,2,2-2,0-1,4,1,X,10
+1782389,2026-12-23,CUP KNOCKOUT STAGE,2019-04-27,Turkey - Super Lig 2018/2019,Antalyaspor,Erzurum BB,1,1,1-1,0-1,2,1,X,4
+1782389,2026-12-23,CUP KNOCKOUT STAGE,2018-11-24,Turkey - Super Lig 2018/2019,Erzurum BB,Antalyaspor,1,0,1-0,0-0,1,0,1,4
+1782389,2026-12-23,CUP KNOCKOUT STAGE,2014-09-25,Turkey - FA Cup 2014/2015,Antalyaspor,Erzurum BB,1,3,1-3,0-0,4,1,2,4
+1782387,2026-12-23,CUP KNOCKOUT STAGE,2025-04-20,Turkey - 1. Lig 2024/2025,Genclerbirligi,Bandirmaspor,1,1,1-1,1-1,2,1,X,2
+1782387,2026-12-23,CUP KNOCKOUT STAGE,2024-12-15,Turkey - 1. Lig 2024/2025,Bandirmaspor,Genclerbirligi,2,2,2-2,1-1,4,1,X,4
+1782387,2026-12-23,CUP KNOCKOUT STAGE,2024-02-19,Turkey - 1. Lig 2023/2024,Genclerbirligi,Bandirmaspor,0,1,0-1,1-0,1,0,2,1
+1782387,2026-12-23,CUP KNOCKOUT STAGE,2023-09-24,Turkey - 1. Lig 2023/2024,Bandirmaspor,Genclerbirligi,4,1,4-1,0-2,5,1,1,7
+1782387,2026-12-23,CUP KNOCKOUT STAGE,2023-05-21,Turkey - 1. Lig 2022/2023,Bandirmaspor,Genclerbirligi,1,1,1-1,0-1,2,1,X,2
+1782387,2026-12-23,CUP KNOCKOUT STAGE,2022-12-25,Turkey - 1. Lig 2022/2023,Genclerbirligi,Bandirmaspor,2,5,2-5,2-0,7,1,2,7
+1782387,2026-12-23,CUP KNOCKOUT STAGE,2022-04-23,Turkey - 1. Lig 2021/2022,Genclerbirligi,Bandirmaspor,2,0,2-0,0-1,2,0,1,2
+1782387,2026-12-23,CUP KNOCKOUT STAGE,2021-12-04,Turkey - 1. Lig 2021/2022,Bandirmaspor,Genclerbirligi,1,2,1-2,0-0,3,1,2,3
+1782387,2026-12-23,CUP KNOCKOUT STAGE,2012-11-29,Turkey - FA Cup 2012/2013,Genclerbirligi,Bandirmaspor,5,1,5-1,0-4,6,1,1,6
+1782390,2026-12-23,CUP KNOCKOUT STAGE,2026-04-05,Turkey - Super Lig 2025/2026,Fatih Karagumruk AS,Rizespor,2,1,2-1,0-1,3,1,1,6
+1782390,2026-12-23,CUP KNOCKOUT STAGE,2025-11-03,Turkey - Super Lig 2025/2026,Rizespor,Fatih Karagumruk AS,1,0,1-0,0-0,1,0,1,7
+1782390,2026-12-23,CUP KNOCKOUT STAGE,2025-01-07,Turkey - Group Stage 2024/2025,Fatih Karagumruk AS,Rizespor,1,0,1-0,0-0,1,0,1,1
+1782390,2026-12-23,CUP KNOCKOUT STAGE,2024-01-28,Turkey - Super Lig 2023/2024,Fatih Karagumruk AS,Rizespor,4,0,4-0,0-1,4,0,1,8
+1782390,2026-12-23,CUP KNOCKOUT STAGE,2023-09-01,Turkey - Super Lig 2023/2024,Rizespor,Fatih Karagumruk AS,1,0,1-0,0-1,1,0,1,6
+1782390,2026-12-23,CUP KNOCKOUT STAGE,2022-01-15,Turkey - Tff 3. Lig 2021/2022,Fatih Karagumruk AS,Rizespor,2,0,2-0,0-1,2,0,1,8
+1782390,2026-12-23,CUP KNOCKOUT STAGE,2021-08-21,Turkey - Tff 3. Lig 2021/2022,Rizespor,Fatih Karagumruk AS,0,0,0-0,0-0,0,0,X,2
+1782390,2026-12-23,CUP KNOCKOUT STAGE,2021-04-03,Turkey - Tff 3. Lig 2020/2021,Rizespor,Fatih Karagumruk AS,0,0,0-0,0-0,0,0,X,5
+1782390,2026-12-23,CUP KNOCKOUT STAGE,2020-12-06,Turkey - Tff 3. Lig 2020/2021,Fatih Karagumruk AS,Rizespor,2,1,2-1,1-2,3,1,1,8
+1782417,2026-12-23,LIGUE I,2026-01-17,Tunisia - 1. Division 2025/2026,Avenir De La Marsa,Club Africain,0,1,0-1,0-0,1,0,2,1
+1782417,2026-12-23,LIGUE I,2025-08-09,Tunisia - 1. Division 2025/2026,Club Africain,Avenir De La Marsa,1,0,1-0,0-0,1,0,1,1
+1782417,2026-12-23,LIGUE I,2017-02-15,Tunisia - Ligue 1 Group B 2016/2017,Avenir De La Marsa,Club Africain,1,0,1-0,0-0,1,0,1,1
+1782417,2026-12-23,LIGUE I,2016-11-19,Tunisia - Ligue 1 Group B 2016/2017,Club Africain,Avenir De La Marsa,2,1,2-1,0-1,3,1,1,4
+1782417,2026-12-23,LIGUE I,2016-08-20,Tunisia - FA Cup 2015/2016,Avenir De La Marsa,Club Africain,5,6,5-6,0-1,11,1,2,13
+1782417,2026-12-23,LIGUE I,2016-05-01,Tunisia - Ligue 1 2015/2016,Avenir De La Marsa,Club Africain,2,3,2-3,2-1,5,1,2,5
+1782417,2026-12-23,LIGUE I,2015-12-17,Tunisia - Ligue 1 2015/2016,Club Africain,Avenir De La Marsa,1,0,1-0,0-0,1,0,1,1
+1782417,2026-12-23,LIGUE I,2015-03-22,Tunisia - Ligue 1 2014/2015,Avenir De La Marsa,Club Africain,1,0,1-0,0-1,1,0,1,1
+1782417,2026-12-23,LIGUE I,2014-10-03,Tunisia - Ligue 1 2014/2015,Club Africain,Avenir De La Marsa,3,0,3-0,0-2,3,0,1,3
+1782417,2026-12-23,LIGUE I,2014-03-22,Tunisia - Ligue 1 2013/2014,Club Africain,Avenir De La Marsa,0,2,0-2,0-0,2,0,2,2
+1782417,2026-12-23,LIGUE I,2013-12-07,Tunisia - Ligue 1 2013/2014,Avenir De La Marsa,Club Africain,0,0,0-0,0-0,0,0,X,0
+1782341,2026-12-23,THAI LEAGUE,2026-03-01,Thailand - Thai League 2025/2026,BG Pathum United,Sukhothai FC,2,1,2-1,1-2,3,1,1,7
+1782341,2026-12-23,THAI LEAGUE,2025-10-26,Thailand - Thai League 2025/2026,Sukhothai FC,BG Pathum United,3,1,3-1,1-1,4,1,1,5
+1782341,2026-12-23,THAI LEAGUE,2025-04-27,Thailand - Thai League 2024/2025,BG Pathum United,Sukhothai FC,4,4,4-4,1-4,8,1,X,8
+1782341,2026-12-23,THAI LEAGUE,2024-08-10,Thailand - Thai League 2024/2025,Sukhothai FC,BG Pathum United,1,3,1-3,2-1,4,1,2,4
+1782341,2026-12-23,THAI LEAGUE,2024-03-09,Thailand - Thai League 2023/2024,BG Pathum United,Sukhothai FC,7,1,7-1,0-4,8,1,1,9
+1782341,2026-12-23,THAI LEAGUE,2023-10-07,Thailand - Thai League 2023/2024,Sukhothai FC,BG Pathum United,1,2,1-2,0-0,3,1,2,4
+1782341,2026-12-23,THAI LEAGUE,2023-04-22,Thailand - Thai League 2022/2023,Sukhothai FC,BG Pathum United,2,0,2-0,0-2,2,0,1,2
+1782341,2026-12-23,THAI LEAGUE,2022-11-09,Thailand - Thai League 2022/2023,BG Pathum United,Sukhothai FC,0,1,0-1,0-0,1,0,2,1
+1782341,2026-12-23,THAI LEAGUE,2021-03-04,Thailand - Tl2 Promotion P.Off Final 2019/2020,BG Pathum United,Sukhothai FC,2,0,2-0,0-1,2,0,1,2
+1782341,2026-12-23,THAI LEAGUE,2020-10-25,Thailand - Tl2 Promotion P.Off Final 2019/2020,Sukhothai FC,BG Pathum United,2,3,2-3,2-1,5,1,2,5
+1782342,2026-12-23,THAI LEAGUE,2026-01-09,Thailand - Thai League 2025/2026,Uthai Thani,Buriram United,0,1,0-1,1-0,1,0,2,1
+1782342,2026-12-23,THAI LEAGUE,2025-08-24,Thailand - Thai League 2025/2026,Buriram United,Uthai Thani,5,1,5-1,1-1,6,1,1,6
+1782342,2026-12-23,THAI LEAGUE,2025-03-01,Thailand - Thai League 2024/2025,Uthai Thani,Buriram United,0,0,0-0,0-0,0,0,X,0
+1782342,2026-12-23,THAI LEAGUE,2024-10-17,Thailand - Thai League 2024/2025,Buriram United,Uthai Thani,1,0,1-0,0-1,1,0,1,1
+1782342,2026-12-23,THAI LEAGUE,2024-05-18,Thailand - Thai League 2023/2024,Uthai Thani,Buriram United,0,2,0-2,0-0,2,0,2,2
+1782342,2026-12-23,THAI LEAGUE,2023-12-23,Thailand - Thai League 2023/2024,Buriram United,Uthai Thani,4,0,4-0,0-1,4,0,1,4
+1782984,2026-12-23,BOTOLA PRO,2025-01-12,Morocco - Botola Pro 2024/2025,Maghreb Fes,Moghreb Tetouan,2,1,2-1,1-2,3,1,1,3
+1782984,2026-12-23,BOTOLA PRO,2024-09-20,Morocco - Botola Pro 2024/2025,Moghreb Tetouan,Maghreb Fes,1,1,1-1,0-0,2,1,X,2
+1782984,2026-12-23,BOTOLA PRO,2024-02-07,Morocco - Botola Pro 2023/2024,Moghreb Tetouan,Maghreb Fes,0,2,0-2,0-0,2,0,2,2
+1782984,2026-12-23,BOTOLA PRO,2023-08-25,Morocco - Botola Pro 2023/2024,Maghreb Fes,Moghreb Tetouan,2,1,2-1,1-1,3,1,1,3
+1782984,2026-12-23,BOTOLA PRO,2023-01-28,Morocco - Botola Pro 2022/2023,Moghreb Tetouan,Maghreb Fes,1,1,1-1,0-0,2,1,X,4
+1782984,2026-12-23,BOTOLA PRO,2022-09-03,Morocco - Botola Pro 2022/2023,Maghreb Fes,Moghreb Tetouan,0,0,0-0,0-0,0,0,X,0
+1782984,2026-12-23,BOTOLA PRO,2021-06-26,Morocco - Botola Pro 2020/2021,Moghreb Tetouan,Maghreb Fes,0,0,0-0,0-0,0,0,X,1
+1782984,2026-12-23,BOTOLA PRO,2021-05-06,Morocco - FA Cup 2020/2021,Moghreb Tetouan,Maghreb Fes,7,6,7-6,0-0,13,1,1,14
+1782984,2026-12-23,BOTOLA PRO,2021-02-26,Morocco - Botola Pro 2020/2021,Maghreb Fes,Moghreb Tetouan,0,0,0-0,0-0,0,0,X,0
+1782984,2026-12-23,BOTOLA PRO,2016-04-09,Morocco - Botola Pro 2015/2016,Maghreb Fes,Moghreb Tetouan,2,0,2-0,0-0,2,0,1,4
+1782984,2026-12-23,BOTOLA PRO,2015-11-22,Morocco - Botola Pro 2015/2016,Moghreb Tetouan,Maghreb Fes,1,0,1-0,0-0,1,0,1,1
+1782984,2026-12-23,BOTOLA PRO,2015-03-15,Morocco - Botola Pro 2014/2015,Moghreb Tetouan,Maghreb Fes,3,2,3-2,1-2,5,1,1,7
+1782984,2026-12-23,BOTOLA PRO,2014-11-08,Morocco - Botola Pro 2014/2015,Maghreb Fes,Moghreb Tetouan,2,0,2-0,0-0,2,0,1,2
+1782984,2026-12-23,BOTOLA PRO,2014-04-14,Morocco - Botola Pro 2013/2014,Moghreb Tetouan,Maghreb Fes,1,1,1-1,1-0,2,1,X,2
+1782984,2026-12-23,BOTOLA PRO,2013-12-01,Morocco - Botola Pro 2013/2014,Maghreb Fes,Moghreb Tetouan,1,1,1-1,1-0,2,1,X,2
+1782374,2026-12-23,LIGA PORTUGAL 2,2026-04-19,Portugal - Liga Portugal 2 2025/2026,Portimonense,Lusitania Lourosa,3,2,3-2,0-0,5,1,1,11
+1782374,2026-12-23,LIGA PORTUGAL 2,2025-12-07,Portugal - Liga Portugal 2 2025/2026,Lusitania Lourosa,Portimonense,3,2,3-2,0-1,5,1,1,5
+1782375,2026-12-23,LIGA PORTUGAL 2,2025-03-16,Portugal - Liga Portugal 2 2024/2025,Tondela,Benfica B,2,1,2-1,0-1,3,1,1,3
+1782375,2026-12-23,LIGA PORTUGAL 2,2024-10-26,Portugal - Liga Portugal 2 2024/2025,Benfica B,Tondela,1,3,1-3,0-1,4,1,2,5
+1782375,2026-12-23,LIGA PORTUGAL 2,2024-04-28,Portugal - Liga Portugal 2 2023/2024,Tondela,Benfica B,1,1,1-1,0-1,2,1,X,2
+1782375,2026-12-23,LIGA PORTUGAL 2,2023-12-17,Portugal - Liga Portugal 2 2023/2024,Benfica B,Tondela,1,1,1-1,0-0,2,1,X,2
+1782375,2026-12-23,LIGA PORTUGAL 2,2023-02-05,Portugal - Liga Portugal 2 2022/2023,Benfica B,Tondela,2,1,2-1,0-0,3,1,1,4
+1782375,2026-12-23,LIGA PORTUGAL 2,2022-08-12,Portugal - Liga Portugal 2 2022/2023,Tondela,Benfica B,1,1,1-1,1-1,2,1,X,3
+1782375,2026-12-23,LIGA PORTUGAL 2,2015-04-15,Portugal - Segunda Liga 2014/2015,Tondela,Benfica B,2,1,2-1,1-1,3,1,1,3
+1782375,2026-12-23,LIGA PORTUGAL 2,2014-11-29,Portugal - Segunda Liga 2014/2015,Benfica B,Tondela,0,2,0-2,1-0,2,0,2,2
+1782375,2026-12-23,LIGA PORTUGAL 2,2014-03-09,Portugal - Segunda Liga 2013/2014,Tondela,Benfica B,2,0,2-0,0-2,2,0,1,2
+1782375,2026-12-23,LIGA PORTUGAL 2,2013-10-28,Portugal - Segunda Liga 2013/2014,Benfica B,Tondela,2,2,2-2,1-1,4,1,X,6
+1782375,2026-12-23,LIGA PORTUGAL 2,2013-02-10,Portugal - Liga de Honra 2012/2013,Tondela,Benfica B,1,0,1-0,0-0,1,0,1,1
+1782375,2026-12-23,LIGA PORTUGAL 2,2012-09-19,Portugal - Liga de Honra 2012/2013,Benfica B,Tondela,2,2,2-2,2-1,4,1,X,5
+1782377,2026-12-23,CHAMPIONSHIP,2026-10-17,Scotland - Championship 2026/2027,Inverness CT,Arbroath,2,0,2-0,0-2,2,0,1,3
+1782377,2026-12-23,CHAMPIONSHIP,2026-08-08,Scotland - Championship 2026/2027,Arbroath,Inverness CT,0,0,0-0,0-0,0,0,X,6
+1782377,2026-12-23,CHAMPIONSHIP,2025-04-26,Scotland - League One 2024/2025,Inverness CT,Arbroath,3,0,3-0,0-2,3,0,1,5
+1782377,2026-12-23,CHAMPIONSHIP,2025-02-08,Scotland - League One 2024/2025,Arbroath,Inverness CT,3,0,3-0,0-2,3,0,1,5
+1782377,2026-12-23,CHAMPIONSHIP,2024-12-14,Scotland - League One 2024/2025,Inverness CT,Arbroath,0,2,0-2,0-0,2,0,2,6
+1782377,2026-12-23,CHAMPIONSHIP,2024-10-05,Scotland - League One 2024/2025,Arbroath,Inverness CT,1,0,1-0,0-0,1,0,1,4
+1782377,2026-12-23,CHAMPIONSHIP,2024-07-23,Scotland - Group Stage 2024/2025,Inverness CT,Arbroath,3,5,3-5,0-0,8,1,2,8
+1782377,2026-12-23,CHAMPIONSHIP,2024-04-06,Scotland - Championship 2023/2024,Inverness CT,Arbroath,2,1,2-1,0-1,3,1,1,7
+1782377,2026-12-23,CHAMPIONSHIP,2024-02-24,Scotland - Championship 2023/2024,Arbroath,Inverness CT,1,1,1-1,0-0,2,1,X,8
+1782377,2026-12-23,CHAMPIONSHIP,2023-12-16,Scotland - Championship 2023/2024,Inverness CT,Arbroath,1,2,1-2,2-1,3,1,2,8
+1782377,2026-12-23,CHAMPIONSHIP,2023-09-30,Scotland - Championship 2023/2024,Arbroath,Inverness CT,2,3,2-3,2-0,5,1,2,7
+1782377,2026-12-23,CHAMPIONSHIP,2023-09-09,Scotland - Challenge Cup 2023/2024,Arbroath,Inverness CT,4,2,4-2,1-2,6,1,1,7
+1782377,2026-12-23,CHAMPIONSHIP,2023-04-11,Scotland - Championship 2022/2023,Inverness CT,Arbroath,2,0,2-0,0-0,2,0,1,6
+1782377,2026-12-23,CHAMPIONSHIP,2023-01-07,Scotland - Championship 2022/2023,Arbroath,Inverness CT,1,4,1-4,2-1,5,1,2,10
+1782377,2026-12-23,CHAMPIONSHIP,2022-11-05,Scotland - Championship 2022/2023,Inverness CT,Arbroath,1,1,1-1,0-0,2,1,X,4
+1782377,2026-12-23,CHAMPIONSHIP,2022-08-06,Scotland - Championship 2022/2023,Arbroath,Inverness CT,0,0,0-0,0-0,0,0,X,3
+1782377,2026-12-23,CHAMPIONSHIP,2022-05-13,Scotland - Premiership Qualification 2021/2022,Arbroath,Inverness CT,3,5,3-5,0-0,8,1,2,18
+1782377,2026-12-23,CHAMPIONSHIP,2022-05-10,Scotland - Premiership Qualification 2021/2022,Inverness CT,Arbroath,0,0,0-0,0-0,0,0,X,4
+1782377,2026-12-23,CHAMPIONSHIP,2022-03-12,Scotland - Championship 2021/2022,Inverness CT,Arbroath,3,0,3-0,0-2,3,0,1,8
+1782377,2026-12-23,CHAMPIONSHIP,2022-01-02,Scotland - Championship 2021/2022,Arbroath,Inverness CT,0,0,0-0,0-0,0,0,X,3
+1782377,2026-12-23,CHAMPIONSHIP,2021-10-26,Scotland - Championship 2021/2022,Inverness CT,Arbroath,0,1,0-1,0-0,1,0,2,4
+1782377,2026-12-23,CHAMPIONSHIP,2021-07-31,Scotland - Championship 2021/2022,Arbroath,Inverness CT,0,1,0-1,0-0,1,0,2,5
+1782377,2026-12-23,CHAMPIONSHIP,2021-03-27,Scotland - Championship 2020/2021,Inverness CT,Arbroath,1,0,1-0,0-0,1,0,1,3
+1782377,2026-12-23,CHAMPIONSHIP,2021-02-03,Scotland - Championship 2020/2021,Arbroath,Inverness CT,1,1,1-1,0-1,2,1,X,4
+1782377,2026-12-23,CHAMPIONSHIP,2020-10-31,Scotland - Championship 2020/2021,Inverness CT,Arbroath,3,1,3-1,1-0,4,1,1,5
+1782377,2026-12-23,CHAMPIONSHIP,2019-12-28,Scotland - Scottish Championship 2019/2020,Inverness CT,Arbroath,0,1,0-1,0-0,1,0,2,1
+1782377,2026-12-23,CHAMPIONSHIP,2019-11-09,Scotland - Scottish Championship 2019/2020,Arbroath,Inverness CT,3,0,3-0,0-1,3,0,1,3
+1782377,2026-12-23,CHAMPIONSHIP,2019-08-10,Scotland - Scottish Championship 2019/2020,Inverness CT,Arbroath,2,1,2-1,1-1,3,1,1,3
+1782377,2026-12-23,CHAMPIONSHIP,2016-07-30,Scotland - League Cup 2016/2017,Inverness CT,Arbroath,7,0,7-0,0-4,7,0,1,7
+1782377,2026-12-23,CHAMPIONSHIP,2012-08-29,Scotland - League Cup 2012/2013,Arbroath,Inverness CT,0,2,0-2,1-0,2,0,2,2
+1782377,2026-12-23,CHAMPIONSHIP,2008-08-27,Scotland - League Cup 2008/2009,Arbroath,Inverness CT,2,4,2-4,1-1,6,1,2,5
+1782377,2026-12-23,CHAMPIONSHIP,2007-08-28,Scotland - League Cup 2007/2008,Inverness CT,Arbroath,3,1,3-1,0-1,4,1,1,4
+1782377,2026-12-23,CHAMPIONSHIP,2003-03-15,Scotland - Division 1 2002/2003,Arbroath,Inverness CT,1,3,1-3,0-1,4,1,2,4
+1782377,2026-12-23,CHAMPIONSHIP,2003-03-04,Scotland - Division 1 2002/2003,Inverness CT,Arbroath,2,0,2-0,0-1,2,0,1,2
+1782377,2026-12-23,CHAMPIONSHIP,2002-11-23,Scotland - Division 1 2002/2003,Arbroath,Inverness CT,1,2,1-2,1-0,3,1,2,3
+1782377,2026-12-23,CHAMPIONSHIP,2002-09-21,Scotland - Division 1 2002/2003,Inverness CT,Arbroath,5,0,5-0,0-1,5,0,1,5
+1782377,2026-12-23,CHAMPIONSHIP,2002-03-09,Scotland - Division 1 2001/2002,Arbroath,Inverness CT,1,0,1-0,0-0,1,0,1,1
+1782377,2026-12-23,CHAMPIONSHIP,2002-01-08,Scotland - FA Cup 2001/2002,Arbroath,Inverness CT,0,2,0-2,1-0,2,0,2,2
+1782377,2026-12-23,CHAMPIONSHIP,2001-12-22,Scotland - Division 1 2001/2002,Inverness CT,Arbroath,3,2,3-2,1-2,5,1,1,5
+1782377,2026-12-23,CHAMPIONSHIP,2001-10-27,Scotland - Division 1 2001/2002,Arbroath,Inverness CT,3,2,3-2,1-1,5,1,1,5
+1782377,2026-12-23,CHAMPIONSHIP,2001-09-08,Scotland - Division 1 2001/2002,Inverness CT,Arbroath,5,1,5-1,0-2,6,1,1,11
+1782377,2026-12-23,CHAMPIONSHIP,1999-03-06,Scotland - Division 2 1998/1999,Arbroath,Inverness CT,3,1,3-1,1-3,4,1,1,4
+1782377,2026-12-23,CHAMPIONSHIP,1999-01-09,Scotland - Division 2 1998/1999,Inverness CT,Arbroath,2,0,2-0,0-2,2,0,1,2
+1782377,2026-12-23,CHAMPIONSHIP,1998-10-31,Scotland - Division 2 1998/1999,Arbroath,Inverness CT,0,1,0-1,1-0,1,0,2,1
+1782377,2026-12-23,CHAMPIONSHIP,1998-09-05,Scotland - Division 2 1998/1999,Inverness CT,Arbroath,2,1,2-1,1-2,3,1,1,3
+1782378,2026-12-23,CHAMPIONSHIP,2026-08-29,Scotland - Championship 2026/2027,Ayr Utd,Morton,1,1,1-1,0-1,2,1,X,9
+1782378,2026-12-23,CHAMPIONSHIP,2026-03-21,Scotland - Championship 2025/2026,Ayr Utd,Morton,0,1,0-1,1-0,1,0,2,8
+1782378,2026-12-23,CHAMPIONSHIP,2025-12-27,Scotland - Championship 2025/2026,Morton,Ayr Utd,1,1,1-1,1-0,2,1,X,5
+1782378,2026-12-23,CHAMPIONSHIP,2025-10-18,Scotland - Championship 2025/2026,Ayr Utd,Morton,2,1,2-1,1-1,3,1,1,9
+1782378,2026-12-23,CHAMPIONSHIP,2025-08-23,Scotland - Championship 2025/2026,Morton,Ayr Utd,2,2,2-2,1-1,4,1,X,8
+1782378,2026-12-23,CHAMPIONSHIP,2025-03-08,Scotland - Championship 2024/2025,Morton,Ayr Utd,2,1,2-1,1-0,3,1,1,8
+1782378,2026-12-23,CHAMPIONSHIP,2024-12-28,Scotland - Championship 2024/2025,Ayr Utd,Morton,0,0,0-0,0-0,0,0,X,4
+1782378,2026-12-23,CHAMPIONSHIP,2024-11-30,Scotland - Fa Cup 2024/2025,Ayr Utd,Morton,2,0,2-0,0-0,2,0,1,2
+1782378,2026-12-23,CHAMPIONSHIP,2024-11-08,Scotland - Championship 2024/2025,Morton,Ayr Utd,1,1,1-1,0-1,2,1,X,8
+1782378,2026-12-23,CHAMPIONSHIP,2024-09-28,Scotland - Championship 2024/2025,Ayr Utd,Morton,1,0,1-0,0-0,1,0,1,6
+1782378,2026-12-23,CHAMPIONSHIP,2024-04-09,Scotland - Championship 2023/2024,Ayr Utd,Morton,1,1,1-1,1-1,2,1,X,7
+1782378,2026-12-23,CHAMPIONSHIP,2024-01-02,Scotland - Championship 2023/2024,Morton,Ayr Utd,3,0,3-0,0-1,3,0,1,7
+1782378,2026-12-23,CHAMPIONSHIP,2023-10-28,Scotland - Championship 2023/2024,Ayr Utd,Morton,0,1,0-1,0-0,1,0,2,7
+1782378,2026-12-23,CHAMPIONSHIP,2023-08-05,Scotland - Championship 2023/2024,Morton,Ayr Utd,3,1,3-1,0-0,4,1,1,12
+1782378,2026-12-23,CHAMPIONSHIP,2023-04-08,Scotland - Championship 2022/2023,Ayr Utd,Morton,1,1,1-1,0-0,2,1,X,9
+1782378,2026-12-23,CHAMPIONSHIP,2023-03-07,Scotland - Championship 2022/2023,Morton,Ayr Utd,1,3,1-3,3-1,4,1,2,9
+1782378,2026-12-23,CHAMPIONSHIP,2022-11-05,Scotland - Championship 2022/2023,Ayr Utd,Morton,1,1,1-1,1-1,2,1,X,8
+1782378,2026-12-23,CHAMPIONSHIP,2022-09-22,Scotland - Challenge Cup 2022/2023,Morton,Ayr Utd,5,4,5-4,1-1,9,1,1,14
+1782378,2026-12-23,CHAMPIONSHIP,2022-09-03,Scotland - Championship 2022/2023,Morton,Ayr Utd,1,2,1-2,1-0,3,1,2,9
+1782378,2026-12-23,CHAMPIONSHIP,2022-03-26,Scotland - Championship 2021/2022,Morton,Ayr Utd,1,1,1-1,0-1,2,1,X,4
+1782378,2026-12-23,CHAMPIONSHIP,2022-01-15,Scotland - Championship 2021/2022,Ayr Utd,Morton,0,2,0-2,1-0,2,0,2,6
+1782378,2026-12-23,CHAMPIONSHIP,2021-12-04,Scotland - Championship 2021/2022,Morton,Ayr Utd,2,2,2-2,0-1,4,1,X,5
+1782378,2026-12-23,CHAMPIONSHIP,2021-09-25,Scotland - Championship 2021/2022,Ayr Utd,Morton,0,0,0-0,0-0,0,0,X,0
+1782378,2026-12-23,CHAMPIONSHIP,2021-03-06,Scotland - Championship 2020/2021,Morton,Ayr Utd,0,2,0-2,0-0,2,0,2,4
+1782378,2026-12-23,CHAMPIONSHIP,2020-12-29,Scotland - Championship 2020/2021,Ayr Utd,Morton,1,1,1-1,1-1,2,1,X,3
+1782378,2026-12-23,CHAMPIONSHIP,2020-10-31,Scotland - Championship 2020/2021,Morton,Ayr Utd,3,2,3-2,1-0,5,1,1,7
+1782378,2026-12-23,CHAMPIONSHIP,2020-02-25,Scotland - Scottish Championship 2019/2020,Ayr Utd,Morton,1,2,1-2,1-1,3,1,2,3
+1782378,2026-12-23,CHAMPIONSHIP,2019-10-29,Scotland - Scottish Championship 2019/2020,Morton,Ayr Utd,2,3,2-3,0-0,5,1,2,5
+1782378,2026-12-23,CHAMPIONSHIP,2019-08-03,Scotland - Scottish Championship 2019/2020,Ayr Utd,Morton,4,2,4-2,0-1,6,1,1,6
+1782378,2026-12-23,CHAMPIONSHIP,2019-04-02,Scotland - Scottish Championship 2018/2019,Ayr Utd,Morton,1,1,1-1,0-1,2,1,X,2
+1782378,2026-12-23,CHAMPIONSHIP,2019-02-16,Scotland - Scottish Championship 2018/2019,Morton,Ayr Utd,0,0,0-0,0-0,0,0,X,0
+1782378,2026-12-23,CHAMPIONSHIP,2018-11-17,Scotland - Scottish Championship 2018/2019,Ayr Utd,Morton,0,0,0-0,0-0,0,0,X,1
+1782378,2026-12-23,CHAMPIONSHIP,2018-09-29,Scotland - Scottish Championship 2018/2019,Morton,Ayr Utd,1,5,1-5,1-1,6,1,2,6
+1782378,2026-12-23,CHAMPIONSHIP,2018-07-14,Scotland - League Cup 2018/2019,Ayr Utd,Morton,3,1,3-1,1-0,4,1,1,4
+1782378,2026-12-23,CHAMPIONSHIP,2017-04-22,Scotland - Scottish Championship 2016/2017,Morton,Ayr Utd,1,1,1-1,1-1,2,1,X,2
+1782378,2026-12-23,CHAMPIONSHIP,2017-01-28,Scotland - Scottish Championship 2016/2017,Ayr Utd,Morton,1,4,1-4,3-1,5,1,2,5
+1782378,2026-12-23,CHAMPIONSHIP,2016-10-29,Scotland - Scottish Championship 2016/2017,Morton,Ayr Utd,2,1,2-1,1-0,3,1,1,3
+1782378,2026-12-23,CHAMPIONSHIP,2016-09-10,Scotland - Scottish Championship 2016/2017,Ayr Utd,Morton,2,1,2-1,0-0,3,1,1,4
+1782378,2026-12-23,CHAMPIONSHIP,2015-03-21,Scotland - League One 2014/2015,Morton,Ayr Utd,2,1,2-1,0-0,3,1,1,3
+1782378,2026-12-23,CHAMPIONSHIP,2015-01-17,Scotland - League One 2014/2015,Ayr Utd,Morton,1,1,1-1,0-1,2,1,X,2
+1782378,2026-12-23,CHAMPIONSHIP,2014-10-18,Scotland - League One 2014/2015,Morton,Ayr Utd,0,1,0-1,1-0,1,0,2,1
+1782378,2026-12-23,CHAMPIONSHIP,2014-08-09,Scotland - League One 2014/2015,Ayr Utd,Morton,1,0,1-0,0-0,1,0,1,2
+1782378,2026-12-23,CHAMPIONSHIP,2012-03-24,Scotland - Division 1 2011/2012,Ayr Utd,Morton,0,0,0-0,0-0,0,0,X,0
+1782378,2026-12-23,CHAMPIONSHIP,2012-01-02,Scotland - Division 1 2011/2012,Morton,Ayr Utd,3,1,3-1,1-1,4,1,1,4
+1782378,2026-12-23,CHAMPIONSHIP,2011-11-05,Scotland - Division 1 2011/2012,Ayr Utd,Morton,0,1,0-1,1-0,1,0,2,1
+1782378,2026-12-23,CHAMPIONSHIP,2011-09-10,Scotland - Division 1 2011/2012,Morton,Ayr Utd,4,1,4-1,0-3,5,1,1,5
+1782378,2026-12-23,CHAMPIONSHIP,2010-03-30,Scotland - Division 1 2009/2010,Morton,Ayr Utd,1,0,1-0,0-0,1,0,1,1
+1782378,2026-12-23,CHAMPIONSHIP,2010-03-06,Scotland - Division 1 2009/2010,Ayr Utd,Morton,2,0,2-0,0-1,2,0,1,3
+1782378,2026-12-23,CHAMPIONSHIP,2009-08-22,Scotland - Division 1 2009/2010,Ayr Utd,Morton,0,2,0-2,1-0,2,0,2,2
+1782378,2026-12-23,CHAMPIONSHIP,2007-04-28,Scotland - Division 2 2006/2007,Ayr Utd,Morton,1,0,1-0,0-0,1,0,1,1
+1782378,2026-12-23,CHAMPIONSHIP,2007-02-17,Scotland - Division 2 2006/2007,Morton,Ayr Utd,4,2,4-2,1-1,6,1,1,6
+1782378,2026-12-23,CHAMPIONSHIP,2006-12-30,Scotland - Division 2 2006/2007,Ayr Utd,Morton,0,1,0-1,0-0,1,0,2,1
+1782378,2026-12-23,CHAMPIONSHIP,2006-08-19,Scotland - Division 2 2006/2007,Morton,Ayr Utd,0,0,0-0,0-0,0,0,X,0
+1782378,2026-12-23,CHAMPIONSHIP,2006-03-25,Scotland - Division 2 2005/2006,Morton,Ayr Utd,0,4,0-4,1-0,4,0,2,4
+1782378,2026-12-23,CHAMPIONSHIP,2006-01-28,Scotland - Division 2 2005/2006,Ayr Utd,Morton,1,1,1-1,0-1,2,1,X,2
+1782378,2026-12-23,CHAMPIONSHIP,2005-12-10,Scotland - FA Cup 2005/2006,Ayr Utd,Morton,3,2,3-2,0-0,5,1,1,8
+1782378,2026-12-23,CHAMPIONSHIP,2005-12-06,Scotland - Division 2 2005/2006,Morton,Ayr Utd,2,1,2-1,0-1,3,1,1,3
+1782378,2026-12-23,CHAMPIONSHIP,2005-09-24,Scotland - Division 2 2005/2006,Ayr Utd,Morton,0,1,0-1,0-0,1,0,2,2
+1782378,2026-12-23,CHAMPIONSHIP,2005-08-09,Scotland - League Cup 2005/2006,Morton,Ayr Utd,1,2,1-2,2-0,3,1,2,3
+1782378,2026-12-23,CHAMPIONSHIP,2005-03-12,Scotland - Division 2 2004/2005,Morton,Ayr Utd,2,1,2-1,0-2,3,1,1,3
+1782378,2026-12-23,CHAMPIONSHIP,2005-01-03,Scotland - Division 2 2004/2005,Ayr Utd,Morton,2,1,2-1,0-1,3,1,1,3
+1782378,2026-12-23,CHAMPIONSHIP,2004-10-30,Scotland - Division 2 2004/2005,Morton,Ayr Utd,0,1,0-1,0-0,1,0,2,1
+1782378,2026-12-23,CHAMPIONSHIP,2004-08-28,Scotland - Division 2 2004/2005,Ayr Utd,Morton,2,0,2-0,0-0,2,0,1,2
+1782378,2026-12-23,CHAMPIONSHIP,2001-03-31,Scotland - Division 1 2000/2001,Ayr Utd,Morton,3,0,3-0,0-2,3,0,1,3
+1782378,2026-12-23,CHAMPIONSHIP,2001-01-02,Scotland - Division 1 2000/2001,Morton,Ayr Utd,0,6,0-6,4-0,6,0,2,6
+1782378,2026-12-23,CHAMPIONSHIP,2000-11-18,Scotland - Division 1 2000/2001,Ayr Utd,Morton,1,1,1-1,0-0,2,1,X,2
+1782378,2026-12-23,CHAMPIONSHIP,2000-09-16,Scotland - Division 1 2000/2001,Morton,Ayr Utd,1,1,1-1,0-1,2,1,X,2
+1782378,2026-12-23,CHAMPIONSHIP,2000-04-15,Scotland - Division 1 1999/2000,Morton,Ayr Utd,1,2,1-2,1-0,3,1,2,3
+1782378,2026-12-23,CHAMPIONSHIP,2000-02-05,Scotland - Division 1 1999/2000,Ayr Utd,Morton,3,2,3-2,1-2,5,1,1,5
+1782378,2026-12-23,CHAMPIONSHIP,1999-11-27,Scotland - Division 1 1999/2000,Morton,Ayr Utd,0,0,0-0,0-0,0,0,X,0
+1782378,2026-12-23,CHAMPIONSHIP,1999-10-02,Scotland - Division 1 1999/2000,Ayr Utd,Morton,3,0,3-0,0-1,3,0,1,3
+1782378,2026-12-23,CHAMPIONSHIP,1999-05-01,Scotland - Division 1 1998/1999,Morton,Ayr Utd,1,4,1-4,3-1,5,1,2,5
+1782378,2026-12-23,CHAMPIONSHIP,1999-02-06,Scotland - Division 1 1998/1999,Ayr Utd,Morton,1,0,1-0,0-0,1,0,1,1
+1782378,2026-12-23,CHAMPIONSHIP,1998-10-11,Scotland - Division 1 1998/1999,Morton,Ayr Utd,1,2,1-2,1-0,3,1,2,3
+1782378,2026-12-23,CHAMPIONSHIP,1998-08-15,Scotland - Division 1 1998/1999,Ayr Utd,Morton,1,0,1-0,0-1,1,0,1,1
+1782378,2026-12-23,CHAMPIONSHIP,1998-04-25,Scotland - Division 1 1997/1998,Morton,Ayr Utd,0,1,0-1,1-0,1,0,2,1
+1782378,2026-12-23,CHAMPIONSHIP,1997-12-27,Scotland - Division 1 1997/1998,Ayr Utd,Morton,2,1,2-1,1-2,3,1,1,3
+1782378,2026-12-23,CHAMPIONSHIP,1997-10-25,Scotland - Division 1 1997/1998,Morton,Ayr Utd,1,1,1-1,1-1,2,1,X,2
+1782378,2026-12-23,CHAMPIONSHIP,1997-08-02,Scotland - Division 1 1997/1998,Ayr Utd,Morton,1,2,1-2,2-1,3,1,2,3
+1781480,2026-12-23,PREMIERSHIP,2026-02-06,South Africa - Cup 2025/2026,Durban City,Chippa United,0,0,0-0,0-0,0,0,X,0
+1781480,2026-12-23,PREMIERSHIP,2026-01-31,South Africa - Premier Soccer League 2025/2026,Chippa United,Durban City,2,0,2-0,0-1,2,0,1,2
+1781480,2026-12-23,PREMIERSHIP,2025-08-13,South Africa - Premier Soccer League 2025/2026,Durban City,Chippa United,1,0,1-0,0-0,1,0,1,1
+1782380,2026-12-23,LEAGUE ONE,2026-10-10,Scotland - League One 2026/2027,Montrose,Ross County,0,5,0-5,3-0,5,0,2,10
+1782380,2026-12-23,LEAGUE ONE,2026-08-08,Scotland - League One 2026/2027,Ross County,Montrose,2,1,2-1,1-1,3,1,1,3
+1782380,2026-12-23,LEAGUE ONE,2021-07-24,Scotland - League Cup 2021/2022,Ross County,Montrose,4,1,4-1,0-2,5,1,1,5
+1782380,2026-12-23,LEAGUE ONE,2020-10-07,Scotland - League Cup 2020/2021,Montrose,Ross County,4,5,4-5,2-0,9,1,2,15
+1782380,2026-12-23,LEAGUE ONE,2019-07-13,Scotland - League Cup 2019/2020,Ross County,Montrose,4,1,4-1,0-2,5,1,1,5
+1782380,2026-12-23,LEAGUE ONE,2018-10-13,Scotland - Challenge Cup 2018/2019,Ross County,Montrose,3,1,3-1,1-2,4,1,1,4
+1782380,2026-12-23,LEAGUE ONE,2017-07-18,Scotland - League Cup 2017/2018,Montrose,Ross County,0,6,0-6,4-0,6,0,2,6
+1782380,2026-12-23,LEAGUE ONE,2016-07-16,Scotland - League Cup 2016/2017,Montrose,Ross County,0,1,0-1,0-0,1,0,2,1
+1782380,2026-12-23,LEAGUE ONE,2009-08-01,Scotland - League Cup 2009/2010,Ross County,Montrose,5,0,5-0,0-1,5,0,1,5
+1782380,2026-12-23,LEAGUE ONE,2005-07-30,Scotland - Challenge Cup 2005/2006,Ross County,Montrose,2,1,2-1,1-1,3,1,1,3
+1782380,2026-12-23,LEAGUE ONE,1999-04-24,Scotland - Division 3 1998/1999,Montrose,Ross County,2,3,2-3,1-1,5,1,2,5
+1782380,2026-12-23,LEAGUE ONE,1998-12-19,Scotland - Division 3 1998/1999,Ross County,Montrose,3,0,3-0,0-1,3,0,1,3
+1782380,2026-12-23,LEAGUE ONE,1998-10-17,Scotland - Division 3 1998/1999,Montrose,Ross County,3,6,3-6,3-2,9,1,2,9
+1782380,2026-12-23,LEAGUE ONE,1998-08-22,Scotland - Division 3 1998/1999,Ross County,Montrose,3,1,3-1,0-2,4,1,1,4
+1782380,2026-12-23,LEAGUE ONE,1998-03-14,Scotland - Division 3 1997/1998,Ross County,Montrose,2,1,2-1,1-2,3,1,1,3
+1782380,2026-12-23,LEAGUE ONE,1998-03-10,Scotland - Division 3 1997/1998,Montrose,Ross County,0,2,0-2,2-0,2,0,2,2
+1782380,2026-12-23,LEAGUE ONE,1997-11-22,Scotland - Division 3 1997/1998,Ross County,Montrose,8,1,8-1,1-8,9,1,1,9
+1782380,2026-12-23,LEAGUE ONE,1997-09-27,Scotland - Division 3 1997/1998,Montrose,Ross County,3,4,3-4,4-3,7,1,2,7
+1782379,2026-12-23,LEAGUE ONE,2026-10-17,Scotland - League One 2026/2027,East Fife,Alloa Athletic,0,3,0-3,1-0,3,0,2,3
+1782379,2026-12-23,LEAGUE ONE,2026-08-01,Scotland - League One 2026/2027,Alloa Athletic,East Fife,0,0,0-0,0-0,0,0,X,0
+1782379,2026-12-23,LEAGUE ONE,2026-04-18,Scotland - League One 2025/2026,Alloa Athletic,East Fife,2,0,2-0,0-1,2,0,1,2
+1782379,2026-12-23,LEAGUE ONE,2026-02-28,Scotland - League One 2025/2026,East Fife,Alloa Athletic,0,2,0-2,1-0,2,0,2,2
+1782379,2026-12-23,LEAGUE ONE,2025-10-18,Scotland - League One 2025/2026,Alloa Athletic,East Fife,1,1,1-1,0-0,2,1,X,7
+1782379,2026-12-23,LEAGUE ONE,2025-08-09,Scotland - League One 2025/2026,East Fife,Alloa Athletic,0,1,0-1,0-0,1,0,2,9
+1782379,2026-12-23,LEAGUE ONE,2024-07-16,Scotland - Group Stage 2024/2025,Alloa Athletic,East Fife,5,3,5-3,0-0,8,1,1,8
+1782379,2026-12-23,LEAGUE ONE,2022-07-12,Scotland - Group Stage 2022/2023,Alloa Athletic,East Fife,6,5,6-5,0-1,11,1,1,13
+1782379,2026-12-23,LEAGUE ONE,2022-03-26,Scotland - League One 2021/2022,East Fife,Alloa Athletic,0,3,0-3,0-0,3,0,2,6
+1782379,2026-12-23,LEAGUE ONE,2022-02-12,Scotland - League One 2021/2022,Alloa Athletic,East Fife,1,3,1-3,2-1,4,1,2,9
+1782379,2026-12-23,LEAGUE ONE,2021-12-04,Scotland - League One 2021/2022,East Fife,Alloa Athletic,1,1,1-1,0-0,2,1,X,5
+1782379,2026-12-23,LEAGUE ONE,2021-08-07,Scotland - League One 2021/2022,Alloa Athletic,East Fife,3,1,3-1,0-1,4,1,1,4
+1782379,2026-12-23,LEAGUE ONE,2018-03-13,Scotland - Scottish League One 2017/2018,Alloa Athletic,East Fife,1,2,1-2,0-0,3,1,2,4
+1782379,2026-12-23,LEAGUE ONE,2018-01-13,Scotland - Scottish League One 2017/2018,East Fife,Alloa Athletic,2,1,2-1,0-1,3,1,1,3
+1782379,2026-12-23,LEAGUE ONE,2017-10-21,Scotland - Scottish League One 2017/2018,Alloa Athletic,East Fife,4,1,4-1,1-2,5,1,1,5
+1782379,2026-12-23,LEAGUE ONE,2017-08-12,Scotland - Scottish League One 2017/2018,East Fife,Alloa Athletic,1,0,1-0,0-0,1,0,1,1
+1782379,2026-12-23,LEAGUE ONE,2017-03-18,Scotland - Scottish League One 2016/2017,East Fife,Alloa Athletic,0,0,0-0,0-0,0,0,X,0
+1782379,2026-12-23,LEAGUE ONE,2017-02-28,Scotland - Scottish League One 2016/2017,Alloa Athletic,East Fife,3,0,3-0,0-2,3,0,1,3
+1782379,2026-12-23,LEAGUE ONE,2016-11-15,Scotland - Scottish League One 2016/2017,East Fife,Alloa Athletic,2,2,2-2,0-1,4,1,X,4
+1782379,2026-12-23,LEAGUE ONE,2016-09-03,Scotland - Challenge Cup 2016/2017,Alloa Athletic,East Fife,3,0,3-0,0-3,3,0,1,3
+1782379,2026-12-23,LEAGUE ONE,2016-08-20,Scotland - Scottish League One 2016/2017,Alloa Athletic,East Fife,2,1,2-1,0-2,3,1,1,3
+1782379,2026-12-23,LEAGUE ONE,2013-04-20,Scotland - Division 2 2012/2013,East Fife,Alloa Athletic,2,1,2-1,0-1,3,1,1,3
+1782379,2026-12-23,LEAGUE ONE,2013-01-19,Scotland - Division 2 2012/2013,Alloa Athletic,East Fife,1,1,1-1,1-1,2,1,X,2
+1782379,2026-12-23,LEAGUE ONE,2012-11-10,Scotland - Division 2 2012/2013,East Fife,Alloa Athletic,0,1,0-1,1-0,1,0,2,1
+1782379,2026-12-23,LEAGUE ONE,2012-08-11,Scotland - Division 2 2012/2013,Alloa Athletic,East Fife,1,1,1-1,1-0,2,1,X,2
+1782379,2026-12-23,LEAGUE ONE,2011-04-30,Scotland - Division 2 2010/2011,East Fife,Alloa Athletic,3,1,3-1,0-1,4,1,1,4
+1782379,2026-12-23,LEAGUE ONE,2011-03-05,Scotland - Division 2 2010/2011,Alloa Athletic,East Fife,1,3,1-3,3-0,4,1,2,4
+1782379,2026-12-23,LEAGUE ONE,2010-11-06,Scotland - Division 2 2010/2011,East Fife,Alloa Athletic,4,1,4-1,0-1,5,1,1,5
+1782379,2026-12-23,LEAGUE ONE,2010-08-14,Scotland - Division 2 2010/2011,Alloa Athletic,East Fife,3,2,3-2,0-0,5,1,1,5
+1782379,2026-12-23,LEAGUE ONE,2010-04-03,Scotland - Division 2 2009/2010,East Fife,Alloa Athletic,0,1,0-1,0-0,1,0,2,1
+1782379,2026-12-23,LEAGUE ONE,2010-02-13,Scotland - Division 2 2009/2010,Alloa Athletic,East Fife,2,0,2-0,0-1,2,0,1,2
+1782379,2026-12-23,LEAGUE ONE,2009-12-05,Scotland - Division 2 2009/2010,East Fife,Alloa Athletic,0,2,0-2,1-0,2,0,2,2
+1782379,2026-12-23,LEAGUE ONE,2009-10-03,Scotland - Division 2 2009/2010,Alloa Athletic,East Fife,0,0,0-0,0-0,0,0,X,0
+1782379,2026-12-23,LEAGUE ONE,2009-04-18,Scotland - Division 2 2008/2009,East Fife,Alloa Athletic,0,2,0-2,2-0,2,0,2,2
+1782379,2026-12-23,LEAGUE ONE,2009-02-21,Scotland - Division 2 2008/2009,Alloa Athletic,East Fife,0,1,0-1,0-0,1,0,2,1
+1782379,2026-12-23,LEAGUE ONE,2008-12-06,Scotland - Division 2 2008/2009,East Fife,Alloa Athletic,1,0,1-0,0-0,1,0,1,1
+1782379,2026-12-23,LEAGUE ONE,2008-09-20,Scotland - Division 2 2008/2009,Alloa Athletic,East Fife,0,3,0-3,1-0,3,0,2,3
+1782379,2026-12-23,LEAGUE ONE,2004-04-10,Scotland - Division 2 2003/2004,Alloa Athletic,East Fife,1,1,1-1,0-1,2,1,X,2
+1782379,2026-12-23,LEAGUE ONE,2004-01-24,Scotland - Division 2 2003/2004,East Fife,Alloa Athletic,0,1,0-1,0-0,1,0,2,1
+1782379,2026-12-23,LEAGUE ONE,2003-12-02,Scotland - Division 2 2003/2004,Alloa Athletic,East Fife,2,0,2-0,0-2,2,0,1,2
+1782379,2026-12-23,LEAGUE ONE,2003-09-20,Scotland - Division 2 2003/2004,East Fife,Alloa Athletic,0,1,0-1,1-0,1,0,2,3
+1782379,2026-12-23,LEAGUE ONE,1999-05-01,Scotland - Division 2 1998/1999,Alloa Athletic,East Fife,3,1,3-1,1-3,4,1,1,4
+1782379,2026-12-23,LEAGUE ONE,1999-02-27,Scotland - Division 2 1998/1999,East Fife,Alloa Athletic,0,4,0-4,4-0,4,0,2,4
+1782379,2026-12-23,LEAGUE ONE,1998-10-10,Scotland - Division 2 1998/1999,Alloa Athletic,East Fife,5,1,5-1,1-5,6,1,1,6
+1782379,2026-12-23,LEAGUE ONE,1998-08-15,Scotland - Division 2 1998/1999,East Fife,Alloa Athletic,2,2,2-2,2-2,4,1,X,4
+1782337,2026-12-23,LIGA SUPER,2026-01-04,Malaysia - Liga Super 2025/2026,Selangor,Johor Darul Takzim,0,2,0-2,1-0,2,0,2,2
+1782337,2026-12-23,LIGA SUPER,2025-08-08,Malaysia - Liga Super 2025/2026,Johor Darul Takzim,Selangor,3,0,3-0,1-1,3,0,1,3
+1782337,2026-12-23,LIGA SUPER,2024-10-27,Malaysia - Liga Super 2024/2025,Selangor,Johor Darul Takzim,0,3,0-3,2-0,3,0,2,3
+1782337,2026-12-23,LIGA SUPER,2024-05-10,Malaysia - Liga Super 2024/2025,Johor Darul Takzim,Selangor,0,0,0-0,0-0,0,0,X,0
+1782337,2026-12-23,LIGA SUPER,2023-07-29,Malaysia - Super Liga 2022/2023,Johor Darul Takzim,Selangor,2,0,2-0,0-0,2,0,1,2
+1782337,2026-12-23,LIGA SUPER,2023-03-17,Malaysia - Super Liga 2022/2023,Selangor,Johor Darul Takzim,0,4,0-4,0-0,4,0,2,4
+1782337,2026-12-23,LIGA SUPER,2022-09-03,Malaysia - Super Liga 2021/2022,Selangor,Johor Darul Takzim,1,1,1-1,1-0,2,1,X,2
+1782337,2026-12-23,LIGA SUPER,2022-06-24,Malaysia - Super Liga 2021/2022,Johor Darul Takzim,Selangor,5,1,5-1,0-3,6,1,1,6
+1782337,2026-12-23,LIGA SUPER,2021-07-28,Malaysia - Super Liga 2020/2021,Selangor,Johor Darul Takzim,1,3,1-3,1-0,4,1,2,4
+1782337,2026-12-23,LIGA SUPER,2021-03-17,Malaysia - Super Liga 2020/2021,Johor Darul Takzim,Selangor,1,1,1-1,1-1,2,1,X,2
+1782337,2026-12-23,LIGA SUPER,2020-09-19,Malaysia - Super League 2019/2020,Johor Darul Takzim,Selangor,6,1,6-1,0-1,7,1,1,8
+1782337,2026-12-23,LIGA SUPER,2019-10-26,Malaysia - League Cup 2018/2019,Selangor,Johor Darul Takzim,0,3,0-3,1-0,3,0,2,3
+1782337,2026-12-23,LIGA SUPER,2019-10-19,Malaysia - League Cup 2018/2019,Johor Darul Takzim,Selangor,2,1,2-1,1-1,3,1,1,3
+1782337,2026-12-23,LIGA SUPER,2019-06-19,Malaysia - Super League 2018/2019,Johor Darul Takzim,Selangor,3,2,3-2,1-2,5,1,1,6
+1782337,2026-12-23,LIGA SUPER,2019-03-01,Malaysia - Super League 2018/2019,Selangor,Johor Darul Takzim,2,4,2-4,3-2,6,1,2,6
+1782337,2026-12-23,LIGA SUPER,2018-05-12,Malaysia - Super League 2017/2018,Selangor,Johor Darul Takzim,2,2,2-2,1-2,4,1,X,4
+1782337,2026-12-23,LIGA SUPER,2018-05-02,Malaysia - Super League 2017/2018,Johor Darul Takzim,Selangor,2,0,2-0,0-0,2,0,1,2
+1782337,2026-12-23,LIGA SUPER,2017-09-09,Malaysia - League Cup 2016/2017,Johor Darul Takzim,Selangor,3,1,3-1,1-2,4,1,1,4
+1782337,2026-12-23,LIGA SUPER,2017-08-05,Malaysia - Super League 2016/2017,Selangor,Johor Darul Takzim,2,1,2-1,1-0,3,1,1,3
+1782337,2026-12-23,LIGA SUPER,2017-07-18,Malaysia - League Cup 2016/2017,Selangor,Johor Darul Takzim,3,2,3-2,0-2,5,1,1,5
+1782337,2026-12-23,LIGA SUPER,2017-02-11,Malaysia - Super League 2016/2017,Johor Darul Takzim,Selangor,0,0,0-0,0-0,0,0,X,0
+1782337,2026-12-23,LIGA SUPER,2016-10-22,Malaysia - Super League 2015/2016,Selangor,Johor Darul Takzim,1,2,1-2,0-0,3,1,2,3
+1782337,2026-12-23,LIGA SUPER,2016-02-13,Malaysia - Super League 2015/2016,Johor Darul Takzim,Selangor,1,1,1-1,0-1,2,1,X,2
+1782337,2026-12-23,LIGA SUPER,2015-07-13,Malaysia - Super League 2014/2015,Johor Darul Takzim,Selangor,3,1,3-1,1-2,4,1,1,4
+1782337,2026-12-23,LIGA SUPER,2015-02-21,Malaysia - Super League 2014/2015,Selangor,Johor Darul Takzim,1,1,1-1,0-1,2,1,X,2
+1782337,2026-12-23,LIGA SUPER,2014-05-24,Malaysia - Super League 2013/2014,Selangor,Johor Darul Takzim,0,1,0-1,0-0,1,0,2,1
+1782337,2026-12-23,LIGA SUPER,2014-02-15,Malaysia - Super League 2013/2014,Johor Darul Takzim,Selangor,4,1,4-1,0-2,5,1,1,5
+1782337,2026-12-23,LIGA SUPER,2013-07-06,Malaysia - Super League 2012/2013,Johor Darul Takzim,Selangor,1,1,1-1,0-1,2,1,X,0
+1782337,2026-12-23,LIGA SUPER,2013-03-09,Malaysia - Super League 2012/2013,Selangor,Johor Darul Takzim,4,1,4-1,0-2,5,1,1,6
+1782338,2026-12-23,LIGA SUPER,2026-05-01,Malaysia - Liga Super 2025/2026,Kuching FA,Terengganu,2,1,2-1,1-0,3,1,1,6
+1782338,2026-12-23,LIGA SUPER,2025-12-05,Malaysia - Liga Super 2025/2026,Terengganu,Kuching FA,1,1,1-1,1-0,2,1,X,4
+1782338,2026-12-23,LIGA SUPER,2025-02-21,Malaysia - Liga Super 2024/2025,Terengganu,Kuching FA,2,2,2-2,0-1,4,1,X,5
+1782338,2026-12-23,LIGA SUPER,2024-06-22,Malaysia - Liga Super 2024/2025,Kuching FA,Terengganu,1,1,1-1,0-0,2,1,X,2
+1782338,2026-12-23,LIGA SUPER,2023-08-26,Malaysia - Super Liga 2022/2023,Kuching FA,Terengganu,0,2,0-2,1-0,2,0,2,2
+1782338,2026-12-23,LIGA SUPER,2023-04-09,Malaysia - Super Liga 2022/2023,Terengganu,Kuching FA,2,0,2-0,0-1,2,0,1,2
+1782376,2026-12-23,DIVISION 1,2019-04-22,Saudi Arabia - Division 1 2018/2019,Hajer,Dhamk,1,2,1-2,0-0,3,1,2,3
+1782376,2026-12-23,DIVISION 1,2018-12-04,Saudi Arabia - Division 1 2018/2019,Dhamk,Hajer,2,1,2-1,0-1,3,1,1,3
+1782376,2026-12-23,DIVISION 1,2018-02-03,Saudi Arabia - Division 1 2017/2018,Dhamk,Hajer,2,1,2-1,1-0,3,1,1,3
+1782376,2026-12-23,DIVISION 1,2017-09-26,Saudi Arabia - Division 1 2017/2018,Hajer,Dhamk,2,2,2-2,0-0,4,1,X,4
+1782376,2026-12-23,DIVISION 1,2017-04-07,Saudi Arabia - Division 1 2016/2017,Hajer,Dhamk,2,1,2-1,0-1,3,1,1,3
+1782376,2026-12-23,DIVISION 1,2016-11-25,Saudi Arabia - Division 1 2016/2017,Dhamk,Hajer,2,0,2-0,0-1,2,0,1,2
+1782376,2026-12-23,DIVISION 1,2016-08-25,Saudi Arabia - Crown Prince Cup 2016/2017,Hajer,Dhamk,4,2,4-2,0-0,6,1,1,13
+1782376,2026-12-23,DIVISION 1,2016-01-23,Saudi Arabia - Champions Cup 2015/2016,Hajer,Dhamk,1,2,1-2,1-0,3,1,2,3
+1759411,2026-12-23,U19 PAF LIGI,2026-12-18,Turkiye - U19 Paf Ligi 2026/2027,Kasimpasa U19,Fenerbahce U19,1,3,1-3,0-0,4,1,2,0
+1759411,2026-12-23,U19 PAF LIGI,2026-12-13,Turkiye - U19 Paf Ligi 2026/2027,Fenerbahce U19,Trabzonspor/goztepe,1,2,1-2,0-0,3,1,2,0
+1759411,2026-12-23,U19 PAF LIGI,2026-12-09,International - Uefa Youth League 2026/2027,Lask Ii,Fenerbahce U19,5,2,5-2,0-3,7,1,1,7
+1759411,2026-12-23,U19 PAF LIGI,2026-12-05,Turkiye - U19 Paf Ligi 2026/2027,Istanbul Basaksehir Fk,Fenerbahce U19,0,3,0-3,0-0,3,0,2,0
+1759411,2026-12-23,U19 PAF LIGI,2026-11-29,Turkiye - U19 Paf Ligi 2026/2027,Fenerbahce U19,Erzurumspor,1,1,1-1,0-0,2,1,X,0
+1759411,2026-12-23,U19 PAF LIGI,2026-11-25,International - Uefa Youth League 2026/2027,Shakhtar Donetsk U19,Fenerbahce U19,6,0,6-0,0-4,6,0,1,5
+1759411,2026-12-23,U19 PAF LIGI,2026-11-21,Turkiye - U19 Paf Ligi 2026/2027,Kocaelispor,Fenerbahce U19,2,3,2-3,0-0,5,1,2,0
+1759411,2026-12-23,U19 PAF LIGI,2026-11-08,Turkiye - U19 Paf Ligi 2026/2027,Corumspor,Fenerbahce U19,0,1,0-1,0-0,1,0,2,0
+1759411,2026-12-23,U19 PAF LIGI,2026-11-04,International - Uefa Youth League 2026/2027,Fenerbahce U19,Liverpool (u19),3,5,3-5,4-2,8,1,2,14
+1759411,2026-12-23,U19 PAF LIGI,2026-10-26,Turkiye - U19 Paf Ligi 2026/2027,Galatasaray (u19),Fenerbahce U19,3,1,3-1,0-0,4,1,1,0
+1782382,2026-12-23,LEAGUE TWO,2026-10-10,Scotland - League Two 2026/2027,Annan Athletic,Stranraer,1,6,1-6,2-0,7,1,2,14
+1782382,2026-12-23,LEAGUE TWO,2026-08-08,Scotland - League Two 2026/2027,Stranraer,Annan Athletic,0,1,0-1,0-0,1,0,2,1
+1782382,2026-12-23,LEAGUE TWO,2026-03-28,Scotland - League Two 2025/2026,Annan Athletic,Stranraer,1,0,1-0,0-1,1,0,1,1
+1782382,2026-12-23,LEAGUE TWO,2026-02-07,Scotland - League Two 2025/2026,Stranraer,Annan Athletic,0,0,0-0,0-0,0,0,X,5
+1782382,2026-12-23,LEAGUE TWO,2025-12-27,Scotland - League Two 2025/2026,Annan Athletic,Stranraer,2,2,2-2,2-2,4,1,X,8
+1782382,2026-12-23,LEAGUE TWO,2025-10-04,Scotland - League Two 2025/2026,Stranraer,Annan Athletic,0,1,0-1,0-0,1,0,2,5
+1782382,2026-12-23,LEAGUE TWO,2024-09-07,Scotland - Challenge Cup 2023/2024,Stranraer,Annan Athletic,1,5,1-5,3-1,6,1,2,6
+1782382,2026-12-23,LEAGUE TWO,2023-08-15,Scotland - Challenge Cup 2023/2024,Annan Athletic,Stranraer,3,1,3-1,1-1,4,1,1,4
+1782382,2026-12-23,LEAGUE TWO,2023-03-25,Scotland - League Two 2022/2023,Annan Athletic,Stranraer,0,0,0-0,0-0,0,0,X,3
+1782382,2026-12-23,LEAGUE TWO,2022-11-26,Scotland - League Two 2022/2023,Stranraer,Annan Athletic,1,1,1-1,1-0,2,1,X,5
+1782382,2026-12-23,LEAGUE TWO,2022-10-15,Scotland - League Two 2022/2023,Annan Athletic,Stranraer,1,1,1-1,0-1,2,1,X,8
+1782382,2026-12-23,LEAGUE TWO,2022-07-30,Scotland - League Two 2022/2023,Stranraer,Annan Athletic,1,0,1-0,0-1,1,0,1,5
+1782382,2026-12-23,LEAGUE TWO,2022-03-05,Scotland - League Two 2021/2022,Annan Athletic,Stranraer,4,1,4-1,1-3,5,1,1,9
+1782382,2026-12-23,LEAGUE TWO,2022-01-02,Scotland - League Two 2021/2022,Stranraer,Annan Athletic,1,1,1-1,0-1,2,1,X,11
+1782382,2026-12-23,LEAGUE TWO,2021-11-06,Scotland - League Two 2021/2022,Annan Athletic,Stranraer,2,2,2-2,1-1,4,1,X,11
+1782382,2026-12-23,LEAGUE TWO,2021-08-07,Scotland - League Two 2021/2022,Stranraer,Annan Athletic,0,3,0-3,1-0,3,0,2,6
+1782382,2026-12-23,LEAGUE TWO,2021-01-02,Scotland - League Two 2020/2021,Stranraer,Annan Athletic,2,0,2-0,0-0,2,0,1,5
+1782382,2026-12-23,LEAGUE TWO,2020-10-24,Scotland - League Two 2020/2021,Annan Athletic,Stranraer,1,1,1-1,1-1,2,1,X,6
+1782382,2026-12-23,LEAGUE TWO,2020-10-10,Scotland - League Cup 2020/2021,Annan Athletic,Stranraer,4,5,4-5,1-0,9,1,2,11
+1782382,2026-12-23,LEAGUE TWO,2019-06-27,Friendly Games - Friendly Clubs 2018/2019,Stranraer,Annan Athletic,0,1,0-1,1-0,1,0,2,1
+1782382,2026-12-23,LEAGUE TWO,2018-06-26,Friendly Games - Friendly 2017/2018,Annan Athletic,Stranraer,2,4,2-4,0-0,6,1,2,6
+1782382,2026-12-23,LEAGUE TWO,2016-07-16,Scotland - League Cup 2016/2017,Annan Athletic,Stranraer,1,2,1-2,0-0,3,1,2,3
+1782382,2026-12-23,LEAGUE TWO,2013-08-20,Scotland - Challenge Cup 2013/2014,Stranraer,Annan Athletic,2,3,2-3,2-1,5,1,2,5
+1782382,2026-12-23,LEAGUE TWO,2012-03-10,Scotland - Division 3 2011/2012,Annan Athletic,Stranraer,1,3,1-3,2-1,4,1,2,4
+1782382,2026-12-23,LEAGUE TWO,2011-12-31,Scotland - Division 3 2011/2012,Stranraer,Annan Athletic,4,2,4-2,1-1,6,1,1,6
+1782382,2026-12-23,LEAGUE TWO,2011-12-06,Scotland - Division 3 2011/2012,Annan Athletic,Stranraer,0,3,0-3,2-0,3,0,2,3
+1782382,2026-12-23,LEAGUE TWO,2011-09-10,Scotland - Division 3 2011/2012,Stranraer,Annan Athletic,4,2,4-2,1-1,6,1,1,6
+1782382,2026-12-23,LEAGUE TWO,2011-04-23,Scotland - Division 3 2010/2011,Stranraer,Annan Athletic,1,1,1-1,0-1,2,1,X,2
+1782382,2026-12-23,LEAGUE TWO,2011-03-08,Scotland - Division 3 2010/2011,Annan Athletic,Stranraer,2,1,2-1,1-2,3,1,1,4
+1782382,2026-12-23,LEAGUE TWO,2010-11-13,Scotland - Division 3 2010/2011,Stranraer,Annan Athletic,2,2,2-2,1-0,4,1,X,4
+1782382,2026-12-23,LEAGUE TWO,2010-08-21,Scotland - Division 3 2010/2011,Annan Athletic,Stranraer,2,2,2-2,2-1,4,1,X,4
+1782382,2026-12-23,LEAGUE TWO,2010-04-17,Scotland - Division 3 2009/2010,Annan Athletic,Stranraer,3,2,3-2,0-2,5,1,1,5
+1782382,2026-12-23,LEAGUE TWO,2010-03-24,Scotland - Division 3 2009/2010,Stranraer,Annan Athletic,3,2,3-2,0-2,5,1,1,6
+1782382,2026-12-23,LEAGUE TWO,2009-10-17,Scotland - Division 3 2009/2010,Annan Athletic,Stranraer,1,0,1-0,0-0,1,0,1,1
+1782382,2026-12-23,LEAGUE TWO,2009-08-22,Scotland - Division 3 2009/2010,Stranraer,Annan Athletic,2,0,2-0,0-1,2,0,1,2
+1782381,2026-12-23,LEAGUE TWO,2026-10-10,Scotland - League Two 2026/2027,Forfar Athletic,Elgin City,1,2,1-2,1-0,3,1,2,6
+1782381,2026-12-23,LEAGUE TWO,2026-08-08,Scotland - League Two 2026/2027,Elgin City,Forfar Athletic,1,1,1-1,1-1,2,1,X,2
+1782381,2026-12-23,LEAGUE TWO,2026-04-04,Scotland - League Two 2025/2026,Forfar Athletic,Elgin City,2,1,2-1,1-2,3,1,1,3
+1782381,2026-12-23,LEAGUE TWO,2026-03-24,Scotland - League Two 2025/2026,Elgin City,Forfar Athletic,2,0,2-0,0-0,2,0,1,2
+1782381,2026-12-23,LEAGUE TWO,2025-12-27,Scotland - League Two 2025/2026,Forfar Athletic,Elgin City,4,2,4-2,1-2,6,1,1,13
+1782381,2026-12-23,LEAGUE TWO,2025-10-04,Scotland - League Two 2025/2026,Elgin City,Forfar Athletic,2,1,2-1,0-0,3,1,1,7
+1782381,2026-12-23,LEAGUE TWO,2025-03-08,Scotland - League Two 2024/2025,Elgin City,Forfar Athletic,0,1,0-1,0-0,1,0,2,7
+1782381,2026-12-23,LEAGUE TWO,2025-01-11,Scotland - League Two 2024/2025,Forfar Athletic,Elgin City,1,1,1-1,0-0,2,1,X,4
+1782381,2026-12-23,LEAGUE TWO,2024-11-16,Scotland - League Two 2024/2025,Elgin City,Forfar Athletic,2,1,2-1,1-1,3,1,1,10
+1782381,2026-12-23,LEAGUE TWO,2024-08-31,Scotland - League Two 2024/2025,Forfar Athletic,Elgin City,1,1,1-1,0-0,2,1,X,7
+1782381,2026-12-23,LEAGUE TWO,2024-03-23,Scotland - League Two 2023/2024,Elgin City,Forfar Athletic,1,1,1-1,1-1,2,1,X,5
+1782381,2026-12-23,LEAGUE TWO,2024-01-13,Scotland - League Two 2023/2024,Forfar Athletic,Elgin City,2,1,2-1,1-0,3,1,1,10
+1782381,2026-12-23,LEAGUE TWO,2023-11-21,Scotland - League Two 2023/2024,Elgin City,Forfar Athletic,1,0,1-0,0-1,1,0,1,3
+1782381,2026-12-23,LEAGUE TWO,2023-08-15,Scotland - Challenge Cup 2023/2024,Elgin City,Forfar Athletic,4,3,4-3,0-0,7,1,1,7
+1782381,2026-12-23,LEAGUE TWO,2023-08-12,Scotland - League Two 2023/2024,Forfar Athletic,Elgin City,0,0,0-0,0-0,0,0,X,4
+1782381,2026-12-23,LEAGUE TWO,2023-04-15,Scotland - League Two 2022/2023,Elgin City,Forfar Athletic,2,0,2-0,0-2,2,0,1,3
+1782381,2026-12-23,LEAGUE TWO,2023-01-02,Scotland - League Two 2022/2023,Forfar Athletic,Elgin City,0,1,0-1,0-0,1,0,2,4
+1782381,2026-12-23,LEAGUE TWO,2022-10-15,Scotland - League Two 2022/2023,Elgin City,Forfar Athletic,0,1,0-1,1-0,1,0,2,9
+1782381,2026-12-23,LEAGUE TWO,2022-08-13,Scotland - League Two 2022/2023,Forfar Athletic,Elgin City,2,2,2-2,1-1,4,1,X,13
+1782381,2026-12-23,LEAGUE TWO,2022-03-05,Scotland - League Two 2021/2022,Forfar Athletic,Elgin City,0,0,0-0,0-0,0,0,X,3
+1782381,2026-12-23,LEAGUE TWO,2022-01-02,Scotland - League Two 2021/2022,Elgin City,Forfar Athletic,1,0,1-0,0-0,1,0,1,9
+1782381,2026-12-23,LEAGUE TWO,2021-11-06,Scotland - League Two 2021/2022,Forfar Athletic,Elgin City,2,1,2-1,1-1,3,1,1,6
+1782381,2026-12-23,LEAGUE TWO,2021-08-21,Scotland - League Two 2021/2022,Elgin City,Forfar Athletic,1,1,1-1,1-0,2,1,X,8
+1782381,2026-12-23,LEAGUE TWO,2017-03-18,Scotland - Scottish League Two 2016/2017,Elgin City,Forfar Athletic,1,1,1-1,0-0,2,1,X,2
+1782381,2026-12-23,LEAGUE TWO,2017-02-11,Scotland - Scottish League Two 2016/2017,Forfar Athletic,Elgin City,1,1,1-1,0-1,2,1,X,4
+1782381,2026-12-23,LEAGUE TWO,2017-01-02,Scotland - Scottish League Two 2016/2017,Elgin City,Forfar Athletic,2,2,2-2,1-2,4,1,X,5
+1782381,2026-12-23,LEAGUE TWO,2016-08-27,Scotland - Scottish League Two 2016/2017,Forfar Athletic,Elgin City,3,2,3-2,2-1,5,1,1,5
+1782381,2026-12-23,LEAGUE TWO,2010-03-27,Scotland - Division 3 2009/2010,Elgin City,Forfar Athletic,0,2,0-2,0-0,2,0,2,2
+1782381,2026-12-23,LEAGUE TWO,2010-02-16,Scotland - Division 3 2009/2010,Forfar Athletic,Elgin City,1,0,1-0,0-0,1,0,1,3
+1782381,2026-12-23,LEAGUE TWO,2009-11-21,Scotland - Division 3 2009/2010,Elgin City,Forfar Athletic,0,2,0-2,1-0,2,0,2,2
+1782381,2026-12-23,LEAGUE TWO,2009-09-26,Scotland - Division 3 2009/2010,Forfar Athletic,Elgin City,3,3,3-3,2-1,6,1,X,6
+1782381,2026-12-23,LEAGUE TWO,2009-04-11,Scotland - Division 3 2008/2009,Elgin City,Forfar Athletic,1,4,1-4,2-0,5,1,2,5
+1782381,2026-12-23,LEAGUE TWO,2009-03-24,Scotland - Division 3 2008/2009,Forfar Athletic,Elgin City,1,1,1-1,1-1,2,1,X,2
+1782381,2026-12-23,LEAGUE TWO,2008-11-01,Scotland - Division 3 2008/2009,Elgin City,Forfar Athletic,0,1,0-1,1-0,1,0,2,1
+1782381,2026-12-23,LEAGUE TWO,2008-08-16,Scotland - Division 3 2008/2009,Forfar Athletic,Elgin City,0,1,0-1,0-0,1,0,2,3
+1782381,2026-12-23,LEAGUE TWO,2008-03-01,Scotland - Division 3 2007/2008,Elgin City,Forfar Athletic,3,1,3-1,0-0,4,1,1,4
+1782381,2026-12-23,LEAGUE TWO,2008-01-02,Scotland - Division 3 2007/2008,Forfar Athletic,Elgin City,0,1,0-1,0-0,1,0,2,2
+1782381,2026-12-23,LEAGUE TWO,2007-11-10,Scotland - Division 3 2007/2008,Elgin City,Forfar Athletic,2,2,2-2,1-1,4,1,X,4
+1782381,2026-12-23,LEAGUE TWO,2007-08-25,Scotland - Division 3 2007/2008,Forfar Athletic,Elgin City,4,0,4-0,0-1,4,0,1,4
+1782381,2026-12-23,LEAGUE TWO,2003-08-02,Scotland - Challenge Cup 2003/2004,Forfar Athletic,Elgin City,4,0,4-0,0-0,4,0,1,4
