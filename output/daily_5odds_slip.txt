@@ -5,76 +5,76 @@
 --- [ 1.5-ODDS ULTRA BANKER ] ---
 >> ONÍTẸ́TẸ́ 1.5-ODDS ULTRA BANKER SLIP
    Ultra-conservative 2-3 leg banker ticket with top-tier statistical safety.
-   Total Odds: 1.43x  |  Avg Confidence: 88.1%  |  Legs: 3
+   Total Odds: 1.40x  |  Avg Confidence: 93.6%  |  Legs: 3
 --------------------------------------------------------------------------------------------
 Time   | Fixture                      | Market         | Selection                  | Odds  | Conf
 --------------------------------------------------------------------------------------------
-12:15  | Johor Darul T vs Selangor    | Goals          | Over 1.5 Goals             | 1.12x | 95.3%
-       ↳ Justification: Over 1.5 Goals: 95% model rating + 3.6 avg recent match goals.
-18:00  | Maghreb Fes vs Moghreb Tetou | Double Chance  | Maghreb Fes or Draw (1X)   | 1.12x | 86.0%
-       ↳ Justification: Double Chance 1X: 88% non-loss probability, Home won/drew 9/10 recent matches.
-19:45  | Stranraer vs Annan Athleti   | DNB            | Stranraer (Draw No Bet)    | 1.14x | 83.1%
-       ↳ Justification: Home Draw No Bet (1 DNB): High win probability with draw refund protection (86% non-loss).
+12:50  | Al-Nasr SC Du vs Khor Fakkan C | Goals          | Over 1.5 Goals             | 1.12x | 95.3%
+       ↳ Justification: Over 1.5 Goals: 95% model rating + 3.4 avg recent match goals.
+02:00  | LD Alajuelens vs CS Cartagines | DNB            | LD Alajuelense (Draw No Be | 1.12x | 93.1%
+       ↳ Justification: Home Draw No Bet (1 DNB): High win probability with draw refund protection (95% non-loss).
+13:00  | Chirundu Unit vs Mufulira Wand | Double Chance  | Chirundu United or Draw (1 | 1.12x | 92.3%
+       ↳ Justification: Double Chance 1X: 91% non-loss probability, Home won/drew 4/10 recent matches.
 
 --- [ 3-ODDS BANKER ] ---
 >> ONÍTẸ́TẸ́ 3-ODDS BANKER SLIP
    High-probability 3-4 leg slip with balanced, multi-market safety picks.
-   Total Odds: 2.82x  |  Avg Confidence: 78.6%  |  Legs: 4
+   Total Odds: 2.77x  |  Avg Confidence: 80.8%  |  Legs: 4
 --------------------------------------------------------------------------------------------
 Time   | Fixture                      | Market         | Selection                  | Odds  | Conf
 --------------------------------------------------------------------------------------------
-19:45  | Ross County vs Montrose      | 1X2            | Ross County To Win         | 1.24x | 83.2%
-       ↳ Justification: Straight Home Win: 75% model prob + 100% crowd consensus + strong home form.
-19:45  | Ayr Utd vs Morton            | Double Chance  | Ayr Utd or Draw (1X)       | 1.18x | 82.7%
-       ↳ Justification: Double Chance 1X: 79% non-loss probability, Home won/drew 8/10 recent matches.
-19:30  | Arbroath vs Inverness CT     | Goals          | Over 2.5 Goals             | 1.35x | 75.4%
-       ↳ Justification: Over 2.5 Goals: High-tempo matchup (69% model) with 3.2 combined goals/game.
-11:00  | Fenerbahce U1 vs Goztepe U19 | BTS            | Both Teams To Score (Yes)  | 1.43x | 73.0%
-       ↳ Justification: Both Teams To Score (Yes): 65% model prob, verified dual scoring consistency in recent form.
+20:00  | Molynes Unite vs Chapelton   | Double Chance  | Molynes United or Draw (1X | 1.18x | 84.2%
+       ↳ Justification: Double Chance 1X: 79% non-loss probability, Home won/drew 6/10 recent matches.
+15:00  | Al-Ittihad Al vs FC Masr     | Double Chance  | Al-Ittihad Alexandria or D | 1.18x | 82.4%
+       ↳ Justification: Double Chance 1X: 79% non-loss probability, Home won/drew 6/10 recent matches.
+02:00  | LD Alajuelens vs CS Cartagines | 1X2            | LD Alajuelense To Win      | 1.41x | 78.3%
+       ↳ Justification: Straight Home Win: 66% model prob + 100% crowd consensus + strong home form.
+17:30  | Teuta Durres vs FK Egnatia   | 1X2            | Teuta Durres To Win        | 1.41x | 78.3%
+       ↳ Justification: Straight Home Win: 66% model prob + 100% crowd consensus + strong home form.
 
 --- [ 5-ODDS BANKER ] ---
 >> ONÍTẸ́TẸ́ 5-ODDS BANKER SLIP
    Classic Onítẹ́tẹ́ 5-odds multi-market accumulator with strict risk filters.
-   Total Odds: 4.51x  |  Avg Confidence: 77.3%  |  Legs: 6
+   Total Odds: 4.61x  |  Avg Confidence: 78.8%  |  Legs: 6
 --------------------------------------------------------------------------------------------
 Time   | Fixture                      | Market         | Selection                  | Odds  | Conf
 --------------------------------------------------------------------------------------------
-19:45  | Ross County vs Montrose      | 1X2            | Ross County To Win         | 1.24x | 83.2%
-       ↳ Justification: Straight Home Win: 75% model prob + 100% crowd consensus + strong home form.
-12:15  | Johor Darul T vs Selangor    | Goals          | Over 2.5 Goals             | 1.21x | 80.2%
-       ↳ Justification: Over 2.5 Goals: High-tempo matchup (77% model) with 3.6 combined goals/game.
-18:00  | Maghreb Fes vs Moghreb Tetou | Goals          | Under 3.5 Goals            | 1.26x | 77.3%
-       ↳ Justification: Defensive Lock: 74% Under 3.5 model + disciplined low scoring pace.
-18:00  | Olympiakos Pi vs AEK Athens  | DNB            | Olympiakos Piraeus (Draw N | 1.25x | 76.9%
-       ↳ Justification: Home Draw No Bet (1 DNB): High win probability with draw refund protection (81% non-loss).
-19:45  | Ayr Utd vs Morton            | DNB            | Ayr Utd (Draw No Bet)      | 1.29x | 74.4%
-       ↳ Justification: Home Draw No Bet (1 DNB): High win probability with draw refund protection (79% non-loss).
-11:30  | Sukhothai FC vs BG Pathum Uni | BTS            | Both Teams To Score (Yes)  | 1.48x | 71.8%
-       ↳ Justification: Both Teams To Score (Yes): 63% model prob, verified dual scoring consistency in recent form.
+08:30  | Pusamania Bor vs Arema FC    | Goals          | Over 2.5 Goals             | 1.21x | 80.2%
+       ↳ Justification: Over 2.5 Goals: High-tempo matchup (77% model) with 3.3 combined goals/game.
+13:00  | Chirundu Unit vs Mufulira Wand | Half Time      | 1st Half Under 1.5 Goals   | 1.20x | 80.0%
+       ↳ Justification: First Half Under 1.5 Goals: 78% model rating, disciplined early match pace.
+12:30  | El Entag El H vs Fc Masar    | Half Time      | 1st Half Under 1.5 Goals   | 1.20x | 80.0%
+       ↳ Justification: First Half Under 1.5 Goals: 78% model rating, disciplined early match pace.
+02:00  | LD Alajuelens vs CS Cartagines | 1X2            | LD Alajuelense To Win      | 1.41x | 78.3%
+       ↳ Justification: Straight Home Win: 66% model prob + 100% crowd consensus + strong home form.
+17:30  | Teuta Durres vs FK Egnatia   | 1X2            | Teuta Durres To Win        | 1.41x | 78.3%
+       ↳ Justification: Straight Home Win: 66% model prob + 100% crowd consensus + strong home form.
+20:00  | Tru-juice Fc vs Montego Bay U | BTS            | Both Teams To Score (Yes)  | 1.33x | 76.0%
+       ↳ Justification: Both Teams To Score (Yes): 70% model prob, verified dual scoring consistency in recent form.
 
 --- [ 10-ODDS MULTIPLIER ] ---
 >> ONÍTẸ́TẸ́ 10-ODDS MULTIPLIER SLIP
    High-yield 5-8 leg accumulator across diversified high-confidence market selections.
-   Total Odds: 8.78x  |  Avg Confidence: 75.2%  |  Legs: 8
+   Total Odds: 9.04x  |  Avg Confidence: 77.1%  |  Legs: 8
 --------------------------------------------------------------------------------------------
 Time   | Fixture                      | Market         | Selection                  | Odds  | Conf
 --------------------------------------------------------------------------------------------
-19:45  | Ross County vs Montrose      | 1X2            | Ross County To Win         | 1.24x | 83.2%
-       ↳ Justification: Straight Home Win: 75% model prob + 100% crowd consensus + strong home form.
-18:00  | Maghreb Fes vs Moghreb Tetou | Goals          | Under 3.5 Goals            | 1.26x | 77.3%
-       ↳ Justification: Defensive Lock: 74% Under 3.5 model + disciplined low scoring pace.
-18:00  | Olympiakos Pi vs AEK Athens  | DNB            | Olympiakos Piraeus (Draw N | 1.25x | 76.9%
-       ↳ Justification: Home Draw No Bet (1 DNB): High win probability with draw refund protection (81% non-loss).
-19:30  | Arbroath vs Inverness CT     | Goals          | Over 2.5 Goals             | 1.35x | 75.4%
-       ↳ Justification: Over 2.5 Goals: High-tempo matchup (69% model) with 3.2 combined goals/game.
-19:45  | Ayr Utd vs Morton            | DNB            | Ayr Utd (Draw No Bet)      | 1.29x | 74.4%
-       ↳ Justification: Home Draw No Bet (1 DNB): High win probability with draw refund protection (79% non-loss).
-11:00  | Fenerbahce U1 vs Goztepe U19 | BTS            | Both Teams To Score (Yes)  | 1.43x | 73.0%
-       ↳ Justification: Both Teams To Score (Yes): 65% model prob, verified dual scoring consistency in recent form.
-11:30  | Sukhothai FC vs BG Pathum Uni | BTS            | Both Teams To Score (Yes)  | 1.48x | 71.8%
-       ↳ Justification: Both Teams To Score (Yes): 63% model prob, verified dual scoring consistency in recent form.
-15:00  | Kifisia vs Kalamata          | Half Time      | 1st Half Under 1.5 Goals   | 1.22x | 69.5%
+12:50  | Al-Nasr SC Du vs Khor Fakkan C | Goals          | Over 2.5 Goals             | 1.24x | 79.0%
+       ↳ Justification: Over 2.5 Goals: High-tempo matchup (75% model) with 3.4 combined goals/game.
+15:30  | Karbalaa vs Diyala           | Half Time      | 1st Half Under 1.5 Goals   | 1.23x | 78.6%
        ↳ Justification: First Half Under 1.5 Goals: 76% model rating, disciplined early match pace.
+02:00  | LD Alajuelens vs CS Cartagines | 1X2            | LD Alajuelense To Win      | 1.41x | 78.3%
+       ↳ Justification: Straight Home Win: 66% model prob + 100% crowd consensus + strong home form.
+17:30  | Teuta Durres vs FK Egnatia   | 1X2            | Teuta Durres To Win        | 1.41x | 78.3%
+       ↳ Justification: Straight Home Win: 66% model prob + 100% crowd consensus + strong home form.
+12:30  | Ismaily SC vs Team FC        | Goals          | Under 3.5 Goals            | 1.27x | 76.6%
+       ↳ Justification: Defensive Lock: 73% Under 3.5 model + disciplined low scoring pace.
+12:45  | Shenavarsazi  vs Ario Islamsha | DNB            | Shenavarsazi Qeshm (Draw N | 1.27x | 76.0%
+       ↳ Justification: Home Draw No Bet (1 DNB): High win probability with draw refund protection (81% non-loss).
+20:00  | Tru-juice Fc vs Montego Bay U | BTS            | Both Teams To Score (Yes)  | 1.33x | 76.0%
+       ↳ Justification: Both Teams To Score (Yes): 70% model prob, verified dual scoring consistency in recent form.
+08:30  | Pusamania Bor vs Arema FC    | BTS            | Both Teams To Score (Yes)  | 1.39x | 74.2%
+       ↳ Justification: Both Teams To Score (Yes): 67% model prob, verified dual scoring consistency in recent form.
 
 --------------------------------------------------------------------------------------------
 💡 Execution Strategy: Multi-market diversified selections across high-confidence ratings.
