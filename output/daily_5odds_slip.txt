@@ -5,74 +5,76 @@
 --- [ 1.5-ODDS ULTRA BANKER ] ---
 >> ONÍTẸ́TẸ́ 1.5-ODDS ULTRA BANKER SLIP
    Ultra-conservative 2-3 leg banker ticket with top-tier statistical safety.
-   Total Odds: 1.25x  |  Avg Confidence: 95.0%  |  Legs: 2
+   Total Odds: 1.40x  |  Avg Confidence: 90.4%  |  Legs: 3
 --------------------------------------------------------------------------------------------
 Time   | Fixture                      | Market         | Selection                  | Odds  | Conf
 --------------------------------------------------------------------------------------------
-09:00  | Celtic vs Motherwell         | Goals          | Over 1.5 Goals             | 1.12x | 95.3%
-       ↳ Justification: Over 1.5 Goals: 95% model rating + 3.0 avg recent match goals.
-11:45  | Kilmarnock vs Rangers        | Goals          | Over 1.5 Goals             | 1.12x | 94.7%
-       ↳ Justification: Over 1.5 Goals: 94% model rating + 3.2 avg recent match goals.
+05:00  | CS Sfaxien vs Etoile S. Met  | Double Chance  | CS Sfaxien or Draw (1X)    | 1.12x | 93.2%
+       ↳ Justification: Double Chance 1X: 91% non-loss probability, Home won/drew 7/10 recent matches.
+04:00  | BG Pathum Uni vs Lamphun Warri | Goals          | Over 1.5 Goals             | 1.12x | 92.1%
+       ↳ Justification: Over 1.5 Goals: 90% model rating + 3.0 avg recent match goals.
+05:00  | US Monastirie vs Olympique Bej | DNB            | US Monastirienne (Draw No  | 1.12x | 85.8%
+       ↳ Justification: Home Draw No Bet (1 DNB): High win probability with draw refund protection (89% non-loss).
 
 --- [ 3-ODDS BANKER ] ---
 >> ONÍTẸ́TẸ́ 3-ODDS BANKER SLIP
    High-probability 3-4 leg slip with balanced, multi-market safety picks.
-   Total Odds: 2.05x  |  Avg Confidence: 81.9%  |  Legs: 4
+   Total Odds: 2.76x  |  Avg Confidence: 77.8%  |  Legs: 4
 --------------------------------------------------------------------------------------------
 Time   | Fixture                      | Market         | Selection                  | Odds  | Conf
 --------------------------------------------------------------------------------------------
-07:00  | Power Dynamos vs FC Muza     | Double Chance  | Power Dynamos or Draw (1X) | 1.18x | 87.4%
-       ↳ Justification: Double Chance 1X: 79% non-loss probability, Home won/drew 7/10 recent matches.
-09:00  | Celtic vs Motherwell         | Goals          | Over 2.5 Goals             | 1.19x | 80.8%
-       ↳ Justification: Over 2.5 Goals: High-tempo matchup (78% model) with 3.0 combined goals/game.
-06:00  | Port FC vs Uthai Thani       | DNB            | Port FC (Draw No Bet)      | 1.18x | 80.5%
-       ↳ Justification: Home Draw No Bet (1 DNB): High win probability with draw refund protection (84% non-loss).
-08:00  | Buckley Town vs Mold Alexandr | Goals          | Over 2.5 Goals             | 1.24x | 79.0%
-       ↳ Justification: Over 2.5 Goals: High-tempo matchup (75% model) with 3.4 combined goals/game.
+04:00  | BG Pathum Uni vs Lamphun Warri | Double Chance  | BG Pathum United or Draw ( | 1.19x | 86.8%
+       ↳ Justification: Double Chance 1X: 78% non-loss probability, Home won/drew 5/10 recent matches.
+04:00  | Persib Bandun vs PSIM Yogyakar | Team Goals     | Persib Bandung Over 1.5 Go | 1.29x | 75.2%
+       ↳ Justification: Persib Bandung Over 1.5 Team Goals: Strong home attack averaging 1.8 goals/game.
+10:00  | Felgueiras vs Academica      | BTS            | Both Teams To Score (Yes)  | 1.37x | 74.8%
+       ↳ Justification: Both Teams To Score (Yes): 68% model prob, verified dual scoring consistency in recent form.
+05:00  | CS Sfaxien vs Etoile S. Met  | BTS            | Both Teams To Score (No)   | 1.31x | 74.2%
+       ↳ Justification: Both Teams To Score (No) / OTS: 71% clean sheet / one team score probability.
 
 --- [ 5-ODDS BANKER ] ---
 >> ONÍTẸ́TẸ́ 5-ODDS BANKER SLIP
    Classic Onítẹ́tẹ́ 5-odds multi-market accumulator with strict risk filters.
-   Total Odds: 3.78x  |  Avg Confidence: 78.9%  |  Legs: 6
+   Total Odds: 4.95x  |  Avg Confidence: 75.8%  |  Legs: 6
 --------------------------------------------------------------------------------------------
 Time   | Fixture                      | Market         | Selection                  | Odds  | Conf
 --------------------------------------------------------------------------------------------
-09:00  | Everton vs Sunderland        | DNB            | Everton (Draw No Bet)      | 1.20x | 79.8%
-       ↳ Justification: Home Draw No Bet (1 DNB): High win probability with draw refund protection (84% non-loss).
-10:15  | Avellino vs Juve Stabia      | DNB            | Avellino (Draw No Bet)     | 1.22x | 79.1%
-       ↳ Justification: Home Draw No Bet (1 DNB): High win probability with draw refund protection (84% non-loss).
-08:00  | Buckley Town vs Mold Alexandr | Goals          | Over 2.5 Goals             | 1.24x | 79.0%
-       ↳ Justification: Over 2.5 Goals: High-tempo matchup (75% model) with 3.4 combined goals/game.
-09:00  | Celtic vs Motherwell         | 1X2            | Celtic To Win              | 1.31x | 78.6%
-       ↳ Justification: Straight Home Win: 71% model prob + 90% crowd consensus + strong home form.
-11:45  | Kilmarnock vs Rangers        | Goals          | Over 2.5 Goals             | 1.26x | 78.4%
-       ↳ Justification: Over 2.5 Goals: High-tempo matchup (74% model) with 3.2 combined goals/game.
-08:30  | Caernarfon To vs Airbus UK Bro | Goals          | Over 2.5 Goals             | 1.26x | 78.4%
-       ↳ Justification: Over 2.5 Goals: High-tempo matchup (74% model) with 3.5 combined goals/game.
+04:00  | Hearts vs Hibernian          | DNB            | Hearts (Draw No Bet)       | 1.20x | 79.3%
+       ↳ Justification: Home Draw No Bet (1 DNB): High win probability with draw refund protection (83% non-loss).
+06:00  | Catanzaro vs Empoli          | BTS            | Both Teams To Score (Yes)  | 1.31x | 76.6%
+       ↳ Justification: Both Teams To Score (Yes): 71% model prob, verified dual scoring consistency in recent form.
+04:00  | Persib Bandun vs PSIM Yogyakar | Team Goals     | Persib Bandung Over 1.5 Go | 1.29x | 75.2%
+       ↳ Justification: Persib Bandung Over 1.5 Team Goals: Strong home attack averaging 1.8 goals/game.
+10:00  | Felgueiras vs Academica      | BTS            | Both Teams To Score (Yes)  | 1.37x | 74.8%
+       ↳ Justification: Both Teams To Score (Yes): 68% model prob, verified dual scoring consistency in recent form.
+04:00  | BG Pathum Uni vs Lamphun Warri | Goals          | Over 2.5 Goals             | 1.37x | 74.8%
+       ↳ Justification: Over 2.5 Goals: High-tempo matchup (68% model) with 3.0 combined goals/game.
+03:00  | Chonburi FC vs Sukhothai FC  | DNB            | Chonburi FC (Draw No Bet)  | 1.30x | 74.2%
+       ↳ Justification: Home Draw No Bet (1 DNB): High win probability with draw refund protection (79% non-loss).
 
 --- [ 10-ODDS MULTIPLIER ] ---
 >> ONÍTẸ́TẸ́ 10-ODDS MULTIPLIER SLIP
    High-yield 5-8 leg accumulator across diversified high-confidence market selections.
-   Total Odds: 6.38x  |  Avg Confidence: 77.8%  |  Legs: 8
+   Total Odds: 10.51x  |  Avg Confidence: 74.2%  |  Legs: 8
 --------------------------------------------------------------------------------------------
 Time   | Fixture                      | Market         | Selection                  | Odds  | Conf
 --------------------------------------------------------------------------------------------
-10:15  | Avellino vs Juve Stabia      | DNB            | Avellino (Draw No Bet)     | 1.22x | 79.1%
-       ↳ Justification: Home Draw No Bet (1 DNB): High win probability with draw refund protection (84% non-loss).
-09:00  | Celtic vs Motherwell         | 1X2            | Celtic To Win              | 1.31x | 78.6%
-       ↳ Justification: Straight Home Win: 71% model prob + 90% crowd consensus + strong home form.
-11:45  | Kilmarnock vs Rangers        | Goals          | Over 2.5 Goals             | 1.26x | 78.4%
-       ↳ Justification: Over 2.5 Goals: High-tempo matchup (74% model) with 3.2 combined goals/game.
-08:00  | Bala Town vs Llanuwchllyn    | Team Goals     | Bala Town Over 1.5 Goals   | 1.22x | 77.9%
-       ↳ Justification: Bala Town Over 1.5 Team Goals: Strong home attack averaging 1.8 goals/game.
-05:30  | Prachuap FC vs Ayutthaya Uni | DNB            | Prachuap FC (Draw No Bet)  | 1.23x | 77.9%
-       ↳ Justification: Home Draw No Bet (1 DNB): High win probability with draw refund protection (82% non-loss).
-09:00  | Dunfermline vs Raith Rovers  | DNB            | Dunfermline (Draw No Bet)  | 1.23x | 77.7%
-       ↳ Justification: Home Draw No Bet (1 DNB): High win probability with draw refund protection (82% non-loss).
-09:00  | Kelty Hearts vs Stirling Albi | Goals          | Over 2.5 Goals             | 1.29x | 77.2%
-       ↳ Justification: Over 2.5 Goals: High-tempo matchup (72% model) with 3.8 combined goals/game.
-06:30  | Chiangrai Uni vs Rayong FC   | Goals          | Over 2.5 Goals             | 1.33x | 76.0%
-       ↳ Justification: Over 2.5 Goals: High-tempo matchup (70% model) with 3.4 combined goals/game.
+06:00  | Catanzaro vs Empoli          | BTS            | Both Teams To Score (Yes)  | 1.31x | 76.6%
+       ↳ Justification: Both Teams To Score (Yes): 71% model prob, verified dual scoring consistency in recent form.
+04:00  | Persib Bandun vs PSIM Yogyakar | Team Goals     | Persib Bandung Over 1.5 Go | 1.29x | 75.2%
+       ↳ Justification: Persib Bandung Over 1.5 Team Goals: Strong home attack averaging 1.8 goals/game.
+10:00  | Felgueiras vs Academica      | BTS            | Both Teams To Score (Yes)  | 1.37x | 74.8%
+       ↳ Justification: Both Teams To Score (Yes): 68% model prob, verified dual scoring consistency in recent form.
+04:00  | BG Pathum Uni vs Lamphun Warri | Goals          | Over 2.5 Goals             | 1.37x | 74.8%
+       ↳ Justification: Over 2.5 Goals: High-tempo matchup (68% model) with 3.0 combined goals/game.
+03:00  | Chonburi FC vs Sukhothai FC  | DNB            | Chonburi FC (Draw No Bet)  | 1.30x | 74.2%
+       ↳ Justification: Home Draw No Bet (1 DNB): High win probability with draw refund protection (79% non-loss).
+10:30  | Sampdoria vs Verona          | Goals          | Under 3.5 Goals            | 1.35x | 73.8%
+       ↳ Justification: Defensive Lock: 69% Under 3.5 model + disciplined low scoring pace.
+10:00  | Wydad Casabla vs Hassania Agad | DNB            | Wydad Casablanca (Draw No  | 1.32x | 73.0%
+       ↳ Justification: Home Draw No Bet (1 DNB): High win probability with draw refund protection (78% non-loss).
+04:00  | Hearts vs Hibernian          | Team Goals     | Hearts Over 1.5 Goals      | 1.43x | 71.0%
+       ↳ Justification: Hearts Over 1.5 Team Goals: Strong home attack averaging 1.9 goals/game.
 
 --------------------------------------------------------------------------------------------
 💡 Execution Strategy: Multi-market diversified selections across high-confidence ratings.
