@@ -1,184 +1,191 @@
 ﻿fixture_id,parent_match_date,parent_competition,h2h_date,h2h_competition,h2h_home_team,h2h_away_team,home_goals,away_goals,score_ft,score_ht,total_goals,bts_result,outcome,events_count
-1783024,2026-12-28,LIGA PORTUGAL,2023-02-12,Portugal - Liga Portugal 2022/2023,Maritimo,SC Braga,1,2,1-2,2-1,3,1,2,9
-1783024,2026-12-28,LIGA PORTUGAL,2022-08-21,Portugal - Liga Portugal 2022/2023,SC Braga,Maritimo,5,0,5-0,0-2,5,0,1,9
-1783024,2026-12-28,LIGA PORTUGAL,2022-01-15,Portugal - Liga Portugal 2021/2022,SC Braga,Maritimo,0,1,0-1,0-0,1,0,2,4
-1783024,2026-12-28,LIGA PORTUGAL,2021-08-07,Portugal - Liga Portugal 2021/2022,Maritimo,SC Braga,0,2,0-2,0-0,2,0,2,8
-1783024,2026-12-28,LIGA PORTUGAL,2021-04-29,Portugal - Campeonato de Portugal 2020/2021,Maritimo,SC Braga,1,0,1-0,0-0,1,0,1,8
-1783024,2026-12-28,LIGA PORTUGAL,2021-01-07,Portugal - Campeonato de Portugal 2020/2021,SC Braga,Maritimo,2,1,2-1,0-1,3,1,1,10
-1783024,2026-12-28,LIGA PORTUGAL,2020-03-01,Portugal - Primeira Liga 2019/2020,Maritimo,SC Braga,1,2,1-2,1-0,3,1,2,10
-1783024,2026-12-28,LIGA PORTUGAL,2019-10-13,Portugal - League Cup 2019/2020,SC Braga,Maritimo,2,1,2-1,0-2,3,1,1,3
-1783024,2026-12-28,LIGA PORTUGAL,2019-09-23,Portugal - Primeira Liga 2019/2020,SC Braga,Maritimo,2,2,2-2,1-0,4,1,X,11
-1783024,2026-12-28,LIGA PORTUGAL,2019-07-18,Friendly Games - Friendly Clubs 2019/2020,Maritimo,SC Braga,0,0,0-0,0-0,0,0,X,0
-1783024,2026-12-28,LIGA PORTUGAL,2019-05-04,Portugal - Primeira Liga 2018/2019,Maritimo,SC Braga,1,0,1-0,0-0,1,0,1,3
-1783024,2026-12-28,LIGA PORTUGAL,2019-01-02,Portugal - Primeira Liga 2018/2019,SC Braga,Maritimo,2,0,2-0,0-2,2,0,1,5
-1783024,2026-12-28,LIGA PORTUGAL,2018-04-20,Portugal - Primeira Liga 2017/2018,SC Braga,Maritimo,2,0,2-0,0-0,2,0,1,7
-1783024,2026-12-28,LIGA PORTUGAL,2017-12-11,Portugal - Primeira Liga 2017/2018,Maritimo,SC Braga,1,0,1-0,0-0,1,0,1,5
-1783024,2026-12-28,LIGA PORTUGAL,2017-04-02,Portugal - Primeira Liga 2016/2017,SC Braga,Maritimo,3,3,3-3,2-3,6,1,X,9
-1783024,2026-12-28,LIGA PORTUGAL,2017-01-11,Portugal - League Cup 2016/2017,Maritimo,SC Braga,0,1,0-1,0-0,1,0,2,1
-1783024,2026-12-28,LIGA PORTUGAL,2016-11-06,Portugal - Primeira Liga 2016/2017,Maritimo,SC Braga,1,0,1-0,0-1,1,0,1,4
-1783024,2026-12-28,LIGA PORTUGAL,2016-02-14,Portugal - Primeira Liga 2015/2016,Maritimo,SC Braga,1,3,1-3,3-1,4,1,2,8
-1783024,2026-12-28,LIGA PORTUGAL,2015-09-21,Portugal - Primeira Liga 2015/2016,SC Braga,Maritimo,5,1,5-1,1-2,6,1,1,11
-1783024,2026-12-28,LIGA PORTUGAL,2015-05-09,Portugal - Primeira Liga 2014/2015,SC Braga,Maritimo,1,3,1-3,1-1,4,1,2,8
-1783024,2026-12-28,LIGA PORTUGAL,2015-01-03,Portugal - Primeira Liga 2014/2015,Maritimo,SC Braga,2,1,2-1,1-1,3,1,1,8
-1783024,2026-12-28,LIGA PORTUGAL,2014-05-04,Portugal - Primeira Liga 2013/2014,SC Braga,Maritimo,1,1,1-1,0-1,2,1,X,10
-1783024,2026-12-28,LIGA PORTUGAL,2013-12-19,Portugal - Primeira Liga 2013/2014,Maritimo,SC Braga,2,2,2-2,1-2,4,1,X,10
-1783024,2026-12-28,LIGA PORTUGAL,2013-03-09,Portugal - Portuguese Liga 2012/2013,SC Braga,Maritimo,2,0,2-0,0-1,2,0,1,9
-1783024,2026-12-28,LIGA PORTUGAL,2012-10-28,Portugal - Portuguese Liga 2012/2013,Maritimo,SC Braga,0,2,0-2,0-0,2,0,2,10
-1783024,2026-12-28,LIGA PORTUGAL,2012-01-30,Portugal - Portuguese Liga 2011/2012,Maritimo,SC Braga,1,2,1-2,0-1,3,1,2,8
-1783024,2026-12-28,LIGA PORTUGAL,2011-08-21,Portugal - Portuguese Liga 2011/2012,SC Braga,Maritimo,2,0,2-0,0-0,2,0,1,8
-1783024,2026-12-28,LIGA PORTUGAL,2011-02-05,Portugal - Portuguese Liga 2010/2011,Maritimo,SC Braga,1,2,1-2,1-1,3,1,2,11
-1783024,2026-12-28,LIGA PORTUGAL,2010-08-29,Portugal - Portuguese Liga 2010/2011,SC Braga,Maritimo,1,0,1-0,0-1,1,0,1,6
-1783024,2026-12-28,LIGA PORTUGAL,2010-02-14,Portugal - Division 1 2009/2010,SC Braga,Maritimo,2,1,2-1,0-0,3,1,1,7
-1783024,2026-12-28,LIGA PORTUGAL,2009-09-13,Portugal - Division 1 2009/2010,Maritimo,SC Braga,1,2,1-2,1-1,3,1,2,3
-1783024,2026-12-28,LIGA PORTUGAL,2009-04-10,Portugal - Division 1 2008/2009,SC Braga,Maritimo,1,1,1-1,1-1,2,1,X,2
-1783024,2026-12-28,LIGA PORTUGAL,2008-11-22,Portugal - Division 1 2008/2009,Maritimo,SC Braga,0,0,0-0,0-0,0,0,X,0
-1783024,2026-12-28,LIGA PORTUGAL,2008-04-19,Portugal - Division 1 2007/2008,Maritimo,SC Braga,4,1,4-1,1-0,5,1,1,6
-1783024,2026-12-28,LIGA PORTUGAL,2007-12-02,Portugal - Division 1 2007/2008,SC Braga,Maritimo,2,1,2-1,0-0,3,1,1,4
-1783024,2026-12-28,LIGA PORTUGAL,2007-04-01,Portugal - Division 1 2006/2007,Maritimo,SC Braga,1,2,1-2,1-1,3,1,2,3
-1783024,2026-12-28,LIGA PORTUGAL,2006-10-29,Portugal - Division 1 2006/2007,SC Braga,Maritimo,1,4,1-4,2-0,5,1,2,7
-1783024,2026-12-28,LIGA PORTUGAL,2006-03-19,Portugal - Division 1 2005/2006,SC Braga,Maritimo,2,0,2-0,0-1,2,0,1,3
-1783024,2026-12-28,LIGA PORTUGAL,2005-11-05,Portugal - Division 1 2005/2006,Maritimo,SC Braga,1,0,1-0,0-1,1,0,1,1
-1783024,2026-12-28,LIGA PORTUGAL,2005-03-12,Portugal - Division 1 2004/2005,SC Braga,Maritimo,1,1,1-1,0-0,2,1,X,3
-1783024,2026-12-28,LIGA PORTUGAL,2004-11-01,Portugal - Division 1 2004/2005,Maritimo,SC Braga,2,0,2-0,0-1,2,0,1,3
-1783024,2026-12-28,LIGA PORTUGAL,2004-02-15,Portugal - Division 1 2003/2004,SC Braga,Maritimo,0,0,0-0,0-0,0,0,X,0
-1783024,2026-12-28,LIGA PORTUGAL,2003-09-19,Portugal - Division 1 2003/2004,Maritimo,SC Braga,1,1,1-1,1-0,2,1,X,3
-1783024,2026-12-28,LIGA PORTUGAL,2003-04-06,Portugal - Division 1 2002/2003,SC Braga,Maritimo,0,1,0-1,0-0,1,0,2,1
-1783024,2026-12-28,LIGA PORTUGAL,2002-11-09,Portugal - Division 1 2002/2003,Maritimo,SC Braga,3,0,3-0,0-2,3,0,1,3
-1783024,2026-12-28,LIGA PORTUGAL,2002-03-16,Portugal - Division 1 2001/2002,Maritimo,SC Braga,4,1,4-1,0-2,5,1,1,5
-1783024,2026-12-28,LIGA PORTUGAL,2001-10-27,Portugal - Division 1 2001/2002,SC Braga,Maritimo,1,0,1-0,0-1,1,0,1,1
-1783024,2026-12-28,LIGA PORTUGAL,2001-05-06,Portugal - Division 1 2000/2001,SC Braga,Maritimo,2,1,2-1,0-0,3,1,1,3
-1783024,2026-12-28,LIGA PORTUGAL,2000-12-10,Portugal - Division 1 2000/2001,Maritimo,SC Braga,2,0,2-0,0-2,2,0,1,2
-1783024,2026-12-28,LIGA PORTUGAL,2000-03-17,Portugal - Division 1 1999/2000,Maritimo,SC Braga,1,0,1-0,0-1,1,0,1,5
-1783024,2026-12-28,LIGA PORTUGAL,1999-10-31,Portugal - Division 1 1999/2000,SC Braga,Maritimo,1,2,1-2,0-1,3,1,2,10
-1783024,2026-12-28,LIGA PORTUGAL,1999-01-31,Portugal - Division 1 1998/1999,Maritimo,SC Braga,3,0,3-0,0-0,3,0,1,12
-1783024,2026-12-28,LIGA PORTUGAL,1998-09-12,Portugal - Division 1 1998/1999,SC Braga,Maritimo,1,1,1-1,0-1,2,1,X,9
-1783024,2026-12-28,LIGA PORTUGAL,1998-03-14,Portugal - Division 1 1997/1998,Maritimo,SC Braga,1,1,1-1,0-1,2,1,X,4
-1783024,2026-12-28,LIGA PORTUGAL,1997-10-30,Portugal - Division 1 1997/1998,SC Braga,Maritimo,3,1,3-1,1-0,4,1,1,8
-1783024,2026-12-28,LIGA PORTUGAL,1997-05-17,Portugal - Division 1 1996/1997,SC Braga,Maritimo,0,0,0-0,0-0,0,0,X,0
-1783024,2026-12-28,LIGA PORTUGAL,1997-01-04,Portugal - Division 1 1996/1997,Maritimo,SC Braga,1,1,1-1,1-1,2,1,X,2
-1783024,2026-12-28,LIGA PORTUGAL,1996-04-20,Portugal - Division 1 1995/1996,Maritimo,SC Braga,2,1,2-1,1-2,3,1,1,3
-1783024,2026-12-28,LIGA PORTUGAL,1995-12-16,Portugal - Division 1 1995/1996,SC Braga,Maritimo,1,1,1-1,1-1,2,1,X,2
-1783024,2026-12-28,LIGA PORTUGAL,1995-04-15,Portugal - Division 1 1994/1995,Maritimo,SC Braga,1,1,1-1,1-1,2,1,X,2
-1783024,2026-12-28,LIGA PORTUGAL,1994-11-25,Portugal - Division 1 1994/1995,SC Braga,Maritimo,2,2,2-2,2-2,4,1,X,4
-1783024,2026-12-28,LIGA PORTUGAL,1992-12-31,Portugal - Division 1 1993/1994,Maritimo,SC Braga,4,0,4-0,0-4,4,0,1,4
-1783024,2026-12-28,LIGA PORTUGAL,1992-12-31,Portugal - Division 1 1993/1994,SC Braga,Maritimo,0,1,0-1,1-0,1,0,2,1
-1783026,2026-12-28,LIGA PORTUGAL,2026-02-15,Portugal - Liga Portugal 2025/2026,Nacional,FC Porto,0,1,0-1,0-0,1,0,2,5
-1783026,2026-12-28,LIGA PORTUGAL,2025-09-13,Portugal - Liga Portugal 2025/2026,FC Porto,Nacional,1,0,1-0,1-1,1,0,1,8
-1783026,2026-12-28,LIGA PORTUGAL,2025-05-17,Portugal - Liga Portugal 2024/2025,FC Porto,Nacional,3,0,3-0,0-1,3,0,1,11
-1783026,2026-12-28,LIGA PORTUGAL,2025-01-12,Portugal - Liga Portugal 2024/2025,Nacional,FC Porto,2,0,2-0,0-2,2,0,1,11
-1783026,2026-12-28,LIGA PORTUGAL,2024-07-13,Friendly Games - Club Friendlies 2023/2024,FC Porto,Nacional,4,1,4-1,0-0,5,1,1,5
-1783026,2026-12-28,LIGA PORTUGAL,2021-04-18,Portugal - Campeonato de Portugal 2020/2021,Nacional,FC Porto,0,1,0-1,1-0,1,0,2,5
-1783026,2026-12-28,LIGA PORTUGAL,2021-01-12,Portugal - FA Cup 2020/2021,Nacional,FC Porto,2,4,2-4,1-1,6,1,2,16
-1783026,2026-12-28,LIGA PORTUGAL,2020-12-20,Portugal - Campeonato de Portugal 2020/2021,FC Porto,Nacional,2,0,2-0,0-2,2,0,1,4
-1783026,2026-12-28,LIGA PORTUGAL,2019-05-12,Portugal - Primeira Liga 2018/2019,Nacional,FC Porto,0,4,0-4,2-0,4,0,2,5
-1783026,2026-12-28,LIGA PORTUGAL,2019-01-07,Portugal - Primeira Liga 2018/2019,FC Porto,Nacional,3,1,3-1,1-2,4,1,1,4
-1783026,2026-12-28,LIGA PORTUGAL,2017-03-04,Portugal - Primeira Liga 2016/2017,FC Porto,Nacional,7,0,7-0,0-2,7,0,1,10
-1783026,2026-12-28,LIGA PORTUGAL,2016-10-01,Portugal - Primeira Liga 2016/2017,Nacional,FC Porto,0,4,0-4,3-0,4,0,2,9
-1783026,2026-12-28,LIGA PORTUGAL,2016-04-17,Portugal - Primeira Liga 2015/2016,FC Porto,Nacional,4,0,4-0,0-2,4,0,1,4
-1783026,2026-12-28,LIGA PORTUGAL,2015-12-14,Portugal - Primeira Liga 2015/2016,Nacional,FC Porto,1,2,1-2,2-1,3,1,2,9
-1783026,2026-12-28,LIGA PORTUGAL,2015-03-21,Portugal - Primeira Liga 2014/2015,Nacional,FC Porto,1,1,1-1,1-0,2,1,X,5
-1783026,2026-12-28,LIGA PORTUGAL,2014-11-01,Portugal - Primeira Liga 2014/2015,FC Porto,Nacional,2,0,2-0,0-1,2,0,1,8
-1783026,2026-12-28,LIGA PORTUGAL,2014-03-30,Portugal - Primeira Liga 2013/2014,Nacional,FC Porto,2,1,2-1,0-1,3,1,1,13
-1783026,2026-12-28,LIGA PORTUGAL,2013-11-23,Portugal - Primeira Liga 2013/2014,FC Porto,Nacional,1,1,1-1,0-0,2,1,X,5
-1783026,2026-12-28,LIGA PORTUGAL,2013-05-04,Portugal - Portuguese Liga 2012/2013,Nacional,FC Porto,1,3,1-3,3-1,4,1,2,10
-1783026,2026-12-28,LIGA PORTUGAL,2013-01-05,Portugal - Portuguese Liga 2012/2013,FC Porto,Nacional,1,0,1-0,0-1,1,0,1,5
-1783026,2026-12-28,LIGA PORTUGAL,2012-12-19,Portugal - League Cup 2012/2013,Nacional,FC Porto,0,2,0-2,1-0,2,0,2,2
-1783026,2026-12-28,LIGA PORTUGAL,2012-11-17,Portugal - FA Cup 2012/2013,Nacional,FC Porto,0,3,0-3,1-0,3,0,2,3
-1783026,2026-12-28,LIGA PORTUGAL,2012-03-16,Portugal - Portuguese Liga 2011/2012,Nacional,FC Porto,0,2,0-2,1-0,2,0,2,9
-1783026,2026-12-28,LIGA PORTUGAL,2011-10-23,Portugal - Portuguese Liga 2011/2012,FC Porto,Nacional,5,0,5-0,0-2,5,0,1,5
-1783026,2026-12-28,LIGA PORTUGAL,2011-01-26,Portugal - Portuguese Liga 2010/2011,FC Porto,Nacional,3,0,3-0,0-3,3,0,1,7
-1783026,2026-12-28,LIGA PORTUGAL,2011-01-02,Portugal - League Cup 2010/2011,FC Porto,Nacional,1,2,1-2,0-0,3,1,2,3
-1783026,2026-12-28,LIGA PORTUGAL,2010-09-20,Portugal - Portuguese Liga 2010/2011,Nacional,FC Porto,0,2,0-2,1-0,2,0,2,8
-1783026,2026-12-28,LIGA PORTUGAL,2010-01-30,Portugal - Division 1 2009/2010,Nacional,FC Porto,0,4,0-4,2-0,4,0,2,11
-1783026,2026-12-28,LIGA PORTUGAL,2009-08-23,Portugal - Division 1 2009/2010,FC Porto,Nacional,3,0,3-0,0-0,3,0,1,5
-1783026,2026-12-28,LIGA PORTUGAL,2009-05-10,Portugal - Division 1 2008/2009,FC Porto,Nacional,1,0,1-0,0-0,1,0,1,1
-1783026,2026-12-28,LIGA PORTUGAL,2009-01-14,Portugal - League Cup 2008/2009,Nacional,FC Porto,2,1,2-1,1-1,3,1,1,3
-1783026,2026-12-28,LIGA PORTUGAL,2009-01-04,Portugal - Division 1 2008/2009,Nacional,FC Porto,2,4,2-4,0-1,6,1,2,7
-1783026,2026-12-28,LIGA PORTUGAL,2008-05-03,Portugal - Division 1 2007/2008,FC Porto,Nacional,0,3,0-3,2-0,3,0,2,3
-1783026,2026-12-28,LIGA PORTUGAL,2007-12-21,Portugal - Division 1 2007/2008,Nacional,FC Porto,1,0,1-0,0-0,1,0,1,2
-1783026,2026-12-28,LIGA PORTUGAL,2007-05-05,Portugal - Division 1 2006/2007,FC Porto,Nacional,2,0,2-0,0-0,2,0,1,2
-1783026,2026-12-28,LIGA PORTUGAL,2006-12-11,Portugal - Division 1 2006/2007,Nacional,FC Porto,1,2,1-2,0-1,3,1,2,3
-1783026,2026-12-28,LIGA PORTUGAL,2006-03-05,Portugal - Division 1 2005/2006,FC Porto,Nacional,3,0,3-0,0-2,3,0,1,3
-1783026,2026-12-28,LIGA PORTUGAL,2005-10-23,Portugal - Division 1 2005/2006,Nacional,FC Porto,0,1,0-1,0-0,1,0,2,1
-1783026,2026-12-28,LIGA PORTUGAL,2005-03-11,Portugal - Division 1 2004/2005,FC Porto,Nacional,0,4,0-4,1-0,4,0,2,4
-1783026,2026-12-28,LIGA PORTUGAL,2004-10-30,Portugal - Division 1 2004/2005,Nacional,FC Porto,2,2,2-2,1-0,4,1,X,4
-1783026,2026-12-28,LIGA PORTUGAL,2004-04-14,Portugal - Division 1 2003/2004,Nacional,FC Porto,0,0,0-0,0-0,0,0,X,0
-1783026,2026-12-28,LIGA PORTUGAL,2003-10-31,Portugal - Division 1 2003/2004,FC Porto,Nacional,1,0,1-0,0-0,1,0,1,1
-1783026,2026-12-28,LIGA PORTUGAL,2003-03-24,Portugal - Division 1 2002/2003,Nacional,FC Porto,1,2,1-2,0-1,3,1,2,3
-1783026,2026-12-28,LIGA PORTUGAL,2002-11-04,Portugal - Division 1 2002/2003,FC Porto,Nacional,5,2,5-2,1-3,7,1,1,7
-1783025,2026-12-28,LIGA PORTUGAL,2026-05-11,Portugal - Liga Portugal 2025/2026,Gil Vicente,Arouca,1,3,1-3,0-0,4,1,2,7
-1783025,2026-12-28,LIGA PORTUGAL,2025-12-28,Portugal - Liga Portugal 2025/2026,Arouca,Gil Vicente,2,2,2-2,1-2,4,1,X,13
-1783025,2026-12-28,LIGA PORTUGAL,2025-05-10,Portugal - Liga Portugal 2024/2025,Gil Vicente,Arouca,1,1,1-1,0-0,2,1,X,6
-1783025,2026-12-28,LIGA PORTUGAL,2024-12-27,Portugal - Liga Portugal 2024/2025,Arouca,Gil Vicente,1,1,1-1,0-0,2,1,X,3
-1783025,2026-12-28,LIGA PORTUGAL,2024-04-26,Portugal - Liga Portugal 2023/2024,Gil Vicente,Arouca,2,2,2-2,0-0,4,1,X,8
-1783025,2026-12-28,LIGA PORTUGAL,2023-12-16,Portugal - Liga Portugal 2023/2024,Arouca,Gil Vicente,3,0,3-0,0-1,3,0,1,5
-1783025,2026-12-28,LIGA PORTUGAL,2023-02-05,Portugal - Liga Portugal 2022/2023,Gil Vicente,Arouca,1,1,1-1,1-1,2,1,X,7
-1783025,2026-12-28,LIGA PORTUGAL,2022-11-08,Portugal - FA Cup 2022/2023,Gil Vicente,Arouca,1,4,1-4,2-1,5,1,2,7
-1783025,2026-12-28,LIGA PORTUGAL,2022-08-15,Portugal - Liga Portugal 2022/2023,Arouca,Gil Vicente,1,0,1-0,0-1,1,0,1,7
-1783025,2026-12-28,LIGA PORTUGAL,2022-04-02,Portugal - Liga Portugal 2021/2022,Arouca,Gil Vicente,2,1,2-1,0-0,3,1,1,10
-1783025,2026-12-28,LIGA PORTUGAL,2021-11-05,Portugal - Liga Portugal 2021/2022,Gil Vicente,Arouca,1,1,1-1,1-0,2,1,X,8
-1783025,2026-12-28,LIGA PORTUGAL,2018-03-25,Portugal - Ligapro 2017/2018,Gil Vicente,Arouca,0,3,0-3,1-0,3,0,2,3
-1783025,2026-12-28,LIGA PORTUGAL,2017-10-22,Portugal - Ligapro 2017/2018,Arouca,Gil Vicente,1,0,1-0,0-0,1,0,1,3
-1783025,2026-12-28,LIGA PORTUGAL,2015-03-22,Portugal - Primeira Liga 2014/2015,Arouca,Gil Vicente,3,1,3-1,0-1,4,1,1,9
-1783025,2026-12-28,LIGA PORTUGAL,2014-11-02,Portugal - Primeira Liga 2014/2015,Gil Vicente,Arouca,1,1,1-1,0-0,2,1,X,9
-1783025,2026-12-28,LIGA PORTUGAL,2014-07-30,Friendly Games - Friendly 2014/2015,Gil Vicente,Arouca,0,1,0-1,0-0,1,0,2,1
-1783025,2026-12-28,LIGA PORTUGAL,2014-05-04,Portugal - Primeira Liga 2013/2014,Arouca,Gil Vicente,1,0,1-0,0-1,1,0,1,14
-1783025,2026-12-28,LIGA PORTUGAL,2013-12-22,Portugal - Primeira Liga 2013/2014,Gil Vicente,Arouca,0,3,0-3,1-0,3,0,2,12
-1783025,2026-12-28,LIGA PORTUGAL,2011-03-06,Portugal - Liga de Horna 2010/2011,Arouca,Gil Vicente,2,2,2-2,0-1,4,1,X,5
-1783025,2026-12-28,LIGA PORTUGAL,2010-10-24,Portugal - Liga de Horna 2010/2011,Gil Vicente,Arouca,1,1,1-1,0-1,2,1,X,2
-1783221,2026-12-28,NPFL,2026-01-28,Nigeria - 1. Division 2025/2026,Plateau United,Enugu Rangers,2,1,2-1,1-2,3,1,1,3
-1783221,2026-12-28,NPFL,2025-09-07,Nigeria - 1. Division 2025/2026,Enugu Rangers,Plateau United,2,0,2-0,1-1,2,0,1,2
-1783221,2026-12-28,NPFL,2025-03-27,Nigeria - Npfl 2024/2025,Enugu Rangers,Plateau United,0,1,0-1,0-0,1,0,2,1
-1783221,2026-12-28,NPFL,2024-11-10,Nigeria - Npfl 2024/2025,Plateau United,Enugu Rangers,0,0,0-0,0-0,0,0,X,1
-1783221,2026-12-28,NPFL,2024-04-28,Nigeria - Npfl 2023/2024,Enugu Rangers,Plateau United,2,0,2-0,0-1,2,0,1,2
-1783221,2026-12-28,NPFL,2023-12-06,Nigeria - Npfl 2023/2024,Plateau United,Enugu Rangers,2,1,2-1,1-1,3,1,1,3
-1783221,2026-12-28,NPFL,2022-05-28,Nigeria - Pl Super Six 2022/2023,Plateau United,Enugu Rangers,4,0,4-0,0-2,4,0,1,4
-1783221,2026-12-28,NPFL,2022-02-02,Nigeria - Pl Super Six 2022/2023,Enugu Rangers,Plateau United,0,1,0-1,1-0,1,0,2,1
-1783221,2026-12-28,NPFL,2021-08-05,Nigeria - NPFL 2020/2021,Enugu Rangers,Plateau United,2,0,2-0,0-1,2,0,1,2
-1783221,2026-12-28,NPFL,2021-03-28,Nigeria - NPFL 2020/2021,Plateau United,Enugu Rangers,2,1,2-1,1-1,3,1,1,3
-1783221,2026-12-28,NPFL,2019-12-18,Nigeria - Premier League 2019/2020,Enugu Rangers,Plateau United,0,0,0-0,0-0,0,0,X,0
-1783221,2026-12-28,NPFL,2018-02-28,Nigeria - Premier League 2017/2018,Plateau United,Enugu Rangers,0,0,0-0,0-0,0,0,X,0
-1783221,2026-12-28,NPFL,2011-06-25,Nigeria - Division 1 2010/2011,Plateau United,Enugu Rangers,0,1,0-1,0-0,1,0,2,1
-1783221,2026-12-28,NPFL,2011-01-02,Nigeria - Division 1 2010/2011,Enugu Rangers,Plateau United,1,0,1-0,0-0,1,0,1,1
-1783214,2026-12-28,NPFL,2024-03-13,Nigeria - Npfl 2023/2024,Doma United,Shooting Stars,0,1,0-1,1-0,1,0,2,1
-1783214,2026-12-28,NPFL,2023-10-29,Nigeria - Npfl 2023/2024,Shooting Stars,Doma United,3,1,3-1,1-1,4,1,1,4
-1783219,2026-12-28,NPFL,2026-03-22,Nigeria - 1. Division 2025/2026,Kun Khalifat,Ikorodu City,2,2,2-2,0-0,4,1,X,0
-1783219,2026-12-28,NPFL,2025-11-02,Nigeria - 1. Division 2025/2026,Ikorodu City,Kun Khalifat,2,0,2-0,1-1,2,0,1,2
-1783023,2026-12-28,SUPER LEAGUE,2026-08-26,International - Club Friendlies 2026/2026,Pusamania Borneo,Madura United,1,3,1-3,1-1,4,1,2,4
-1783023,2026-12-28,SUPER LEAGUE,2026-04-05,Indonesia - Super League 2025/2026,Madura United,Pusamania Borneo,1,3,1-3,1-1,4,1,2,5
-1783023,2026-12-28,SUPER LEAGUE,2025-11-22,Indonesia - Super League 2025/2026,Pusamania Borneo,Madura United,1,0,1-0,0-0,1,0,1,1
-1783023,2026-12-28,SUPER LEAGUE,2025-05-10,Indonesia - Liga 1 2024/2025,Madura United,Pusamania Borneo,2,3,2-3,1-0,5,1,2,6
-1783023,2026-12-28,SUPER LEAGUE,2024-12-14,Indonesia - Liga 1 2024/2025,Pusamania Borneo,Madura United,5,0,5-0,0-4,5,0,1,5
-1783023,2026-12-28,SUPER LEAGUE,2024-05-19,Indonesia - Liga 1 Playoff 2023/2024,Pusamania Borneo,Madura United,2,3,2-3,1-2,5,1,2,5
-1783023,2026-12-28,SUPER LEAGUE,2024-05-15,Indonesia - Liga 1 Playoff 2023/2024,Madura United,Pusamania Borneo,1,0,1-0,0-0,1,0,1,1
-1783023,2026-12-28,SUPER LEAGUE,2024-04-17,Indonesia - Liga 1 2023/2024,Pusamania Borneo,Madura United,0,4,0-4,1-0,4,0,2,4
-1783023,2026-12-28,SUPER LEAGUE,2023-10-01,Indonesia - Liga 1 2023/2024,Madura United,Pusamania Borneo,1,2,1-2,1-1,3,1,2,6
-1783023,2026-12-28,SUPER LEAGUE,2023-03-03,Indonesia - Liga 1 2022/2023,Madura United,Pusamania Borneo,0,1,0-1,1-0,1,0,2,5
-1783023,2026-12-28,SUPER LEAGUE,2022-10-01,Indonesia - Liga 1 2022/2023,Pusamania Borneo,Madura United,3,0,3-0,0-2,3,0,1,6
-1783023,2026-12-28,SUPER LEAGUE,2022-03-25,Indonesia - Liga 1 2021/2022,Pusamania Borneo,Madura United,0,1,0-1,0-0,1,0,2,2
-1783023,2026-12-28,SUPER LEAGUE,2021-12-14,Indonesia - Liga 1 2021/2022,Madura United,Pusamania Borneo,2,2,2-2,1-2,4,1,X,8
-1783023,2026-12-28,SUPER LEAGUE,2019-09-18,Indonesia - Liga 1 2018/2019,Pusamania Borneo,Madura United,2,1,2-1,1-0,3,1,1,3
-1783023,2026-12-28,SUPER LEAGUE,2019-05-28,Indonesia - Liga 1 2018/2019,Madura United,Pusamania Borneo,3,0,3-0,0-2,3,0,1,3
-1783023,2026-12-28,SUPER LEAGUE,2019-03-15,Indonesia - Piala Presiden 2018/2019,Madura United,Pusamania Borneo,1,0,1-0,0-0,1,0,1,1
-1783023,2026-12-28,SUPER LEAGUE,2018-09-22,Indonesia - Liga 1 2017/2018,Madura United,Pusamania Borneo,1,2,1-2,1-1,3,1,2,3
-1783023,2026-12-28,SUPER LEAGUE,2018-04-27,Indonesia - Liga 1 2017/2018,Pusamania Borneo,Madura United,2,2,2-2,1-0,4,1,X,4
-1783023,2026-12-28,SUPER LEAGUE,2017-10-13,Indonesia - Liga 1 2016/2017,Madura United,Pusamania Borneo,1,1,1-1,0-1,2,1,X,3
-1783023,2026-12-28,SUPER LEAGUE,2017-07-04,Indonesia - Liga 1 2016/2017,Pusamania Borneo,Madura United,3,0,3-0,0-2,3,0,1,3
-1783023,2026-12-28,SUPER LEAGUE,2017-02-25,Indonesia - Piala Presiden 2016/2017,Pusamania Borneo,Madura United,5,4,5-4,0-0,9,1,1,9
-1783023,2026-12-28,SUPER LEAGUE,2016-09-30,Indonesia - Super League 2015/2016,Pusamania Borneo,Madura United,1,1,1-1,0-1,2,1,X,3
-1783023,2026-12-28,SUPER LEAGUE,2016-05-20,Indonesia - Super League 2015/2016,Madura United,Pusamania Borneo,2,1,2-1,0-0,3,1,1,3
-1783022,2026-12-28,SUPER LEAGUE,2026-04-10,Indonesia - Super League 2025/2026,Persita Tangerang,Arema FC,0,1,0-1,0-0,1,0,2,5
-1783022,2026-12-28,SUPER LEAGUE,2025-12-30,Indonesia - Super League 2025/2026,Arema FC,Persita Tangerang,0,1,0-1,0-0,1,0,2,1
-1783022,2026-12-28,SUPER LEAGUE,2025-04-20,Indonesia - Liga 1 2024/2025,Persita Tangerang,Arema FC,3,2,3-2,2-1,5,1,1,5
-1783022,2026-12-28,SUPER LEAGUE,2024-12-03,Indonesia - Liga 1 2024/2025,Arema FC,Persita Tangerang,3,0,3-0,0-1,3,0,1,3
-1783022,2026-12-28,SUPER LEAGUE,2024-03-13,Indonesia - Liga 1 2023/2024,Persita Tangerang,Arema FC,4,3,4-3,2-2,7,1,1,7
-1783022,2026-12-28,SUPER LEAGUE,2023-09-16,Indonesia - Liga 1 2023/2024,Arema FC,Persita Tangerang,0,0,0-0,0-0,0,0,X,4
-1783022,2026-12-28,SUPER LEAGUE,2023-04-01,Indonesia - Liga 1 2022/2023,Persita Tangerang,Arema FC,0,1,0-1,0-0,1,0,2,4
-1783022,2026-12-28,SUPER LEAGUE,2022-12-17,Indonesia - Liga 1 2022/2023,Arema FC,Persita Tangerang,2,0,2-0,0-1,2,0,1,6
-1783022,2026-12-28,SUPER LEAGUE,2022-02-15,Indonesia - Liga 1 2021/2022,Persita Tangerang,Arema FC,0,2,0-2,1-0,2,0,2,6
-1783022,2026-12-28,SUPER LEAGUE,2021-10-27,Indonesia - Liga 1 2021/2022,Arema FC,Persita Tangerang,2,2,2-2,1-2,4,1,X,4
-1783022,2026-12-28,SUPER LEAGUE,2019-03-13,Indonesia - Piala Presiden 2018/2019,Arema FC,Persita Tangerang,6,1,6-1,0-2,7,1,1,7
-1783022,2026-12-28,SUPER LEAGUE,2014-08-18,Indonesia - Super League 2013/2014,Arema FC,Persita Tangerang,1,1,1-1,0-0,2,1,X,2
-1783022,2026-12-28,SUPER LEAGUE,2014-02-13,Indonesia - Super League 2013/2014,Persita Tangerang,Arema FC,0,1,0-1,1-0,1,0,2,1
-1783022,2026-12-28,SUPER LEAGUE,2013-06-03,Indonesia - Super League 2012/2013,Arema FC,Persita Tangerang,3,0,3-0,0-1,3,0,1,3
-1783022,2026-12-28,SUPER LEAGUE,2013-03-31,Indonesia - Super League 2012/2013,Persita Tangerang,Arema FC,0,1,0-1,1-0,1,0,2,1
+1783122,2026-12-29,LIGA PORTUGAL,2026-04-19,Portugal - Liga Portugal 2025/2026,Sporting CP,Benfica,1,2,1-2,1-0,3,1,2,6
+1783122,2026-12-29,LIGA PORTUGAL,2025-12-05,Portugal - Liga Portugal 2025/2026,Benfica,Sporting CP,1,1,1-1,1-1,2,1,X,10
+1783122,2026-12-29,LIGA PORTUGAL,2025-07-31,Portugal - Super Cup 2024/2025,Sporting CP,Benfica,0,1,0-1,0-0,1,0,2,24
+1783122,2026-12-29,LIGA PORTUGAL,2025-05-25,Portugal - Fa Cup 2024/2025,Sporting CP,Benfica,3,3,3-3,0-0,6,1,X,14
+1783122,2026-12-29,LIGA PORTUGAL,2025-05-10,Portugal - Liga Portugal 2024/2025,Benfica,Sporting CP,1,1,1-1,1-0,2,1,X,9
+1783122,2026-12-29,LIGA PORTUGAL,2025-01-11,Portugal - League Cup 2024/2025,Sporting CP,Benfica,6,7,6-7,1-1,13,1,2,15
+1783122,2026-12-29,LIGA PORTUGAL,2024-12-29,Portugal - Liga Portugal 2024/2025,Sporting CP,Benfica,1,0,1-0,0-1,1,0,1,6
+1783122,2026-12-29,LIGA PORTUGAL,2024-04-06,Portugal - Liga Portugal 2023/2024,Sporting CP,Benfica,2,1,2-1,1-1,3,1,1,14
+1783122,2026-12-29,LIGA PORTUGAL,2024-04-02,Portugal - Fa Cup 2023/2024,Benfica,Sporting CP,2,2,2-2,0-0,4,1,X,10
+1783122,2026-12-29,LIGA PORTUGAL,2024-02-29,Portugal - Fa Cup 2023/2024,Sporting CP,Benfica,2,1,2-1,0-1,3,1,1,9
+1783122,2026-12-29,LIGA PORTUGAL,2023-11-12,Portugal - Liga Portugal 2023/2024,Benfica,Sporting CP,2,1,2-1,1-0,3,1,1,11
+1783122,2026-12-29,LIGA PORTUGAL,2023-05-21,Portugal - Liga Portugal 2022/2023,Sporting CP,Benfica,2,2,2-2,0-2,4,1,X,8
+1783122,2026-12-29,LIGA PORTUGAL,2023-01-15,Portugal - Liga Portugal 2022/2023,Benfica,Sporting CP,2,2,2-2,1-1,4,1,X,11
+1783122,2026-12-29,LIGA PORTUGAL,2022-04-17,Portugal - Liga Portugal 2021/2022,Sporting CP,Benfica,0,2,0-2,1-0,2,0,2,8
+1783122,2026-12-29,LIGA PORTUGAL,2022-01-29,Portugal - League Cup 2021/2022,Benfica,Sporting CP,1,2,1-2,0-1,3,1,2,3
+1783122,2026-12-29,LIGA PORTUGAL,2021-12-03,Portugal - Liga Portugal 2021/2022,Benfica,Sporting CP,1,3,1-3,1-0,4,1,2,13
+1783122,2026-12-29,LIGA PORTUGAL,2021-05-15,Portugal - Campeonato de Portugal 2020/2021,Benfica,Sporting CP,4,3,4-3,1-3,7,1,1,17
+1783122,2026-12-29,LIGA PORTUGAL,2021-02-01,Portugal - Campeonato de Portugal 2020/2021,Sporting CP,Benfica,1,0,1-0,0-0,1,0,1,9
+1783122,2026-12-29,LIGA PORTUGAL,2020-07-25,Portugal - Primeira Liga 2019/2020,Benfica,Sporting CP,2,1,2-1,0-1,3,1,1,10
+1783122,2026-12-29,LIGA PORTUGAL,2020-01-17,Portugal - Primeira Liga 2019/2020,Sporting CP,Benfica,0,2,0-2,0-0,2,0,2,10
+1783122,2026-12-29,LIGA PORTUGAL,2019-08-04,Portugal - Super Cup 2019/2020,Benfica,Sporting CP,5,0,5-0,0-1,5,0,1,16
+1783122,2026-12-29,LIGA PORTUGAL,2019-04-03,Portugal - FA Cup 2018/2019,Sporting CP,Benfica,1,0,1-0,0-0,1,0,1,8
+1783122,2026-12-29,LIGA PORTUGAL,2019-02-06,Portugal - FA Cup 2018/2019,Benfica,Sporting CP,2,1,2-1,0-1,3,1,1,11
+1783122,2026-12-29,LIGA PORTUGAL,2019-02-03,Portugal - Primeira Liga 2018/2019,Sporting CP,Benfica,2,4,2-4,2-1,6,1,2,14
+1783122,2026-12-29,LIGA PORTUGAL,2018-08-25,Portugal - Primeira Liga 2018/2019,Benfica,Sporting CP,1,1,1-1,0-0,2,1,X,11
+1783122,2026-12-29,LIGA PORTUGAL,2018-05-05,Portugal - Primeira Liga 2017/2018,Sporting CP,Benfica,0,0,0-0,0-0,0,0,X,4
+1783122,2026-12-29,LIGA PORTUGAL,2018-01-03,Portugal - Primeira Liga 2017/2018,Benfica,Sporting CP,1,1,1-1,1-0,2,1,X,6
+1783122,2026-12-29,LIGA PORTUGAL,2017-04-22,Portugal - Primeira Liga 2016/2017,Sporting CP,Benfica,1,1,1-1,0-1,2,1,X,6
+1783122,2026-12-29,LIGA PORTUGAL,2016-12-11,Portugal - Primeira Liga 2016/2017,Benfica,Sporting CP,2,1,2-1,0-1,3,1,1,9
+1783122,2026-12-29,LIGA PORTUGAL,2016-03-05,Portugal - Primeira Liga 2015/2016,Sporting CP,Benfica,0,1,0-1,1-0,1,0,2,8
+1783122,2026-12-29,LIGA PORTUGAL,2015-11-21,Portugal - FA Cup 2015/2016,Sporting CP,Benfica,2,1,2-1,1-1,3,1,1,4
+1783122,2026-12-29,LIGA PORTUGAL,2015-10-25,Portugal - Primeira Liga 2015/2016,Benfica,Sporting CP,0,3,0-3,3-0,3,0,2,12
+1783122,2026-12-29,LIGA PORTUGAL,2015-08-09,Portugal - Super Cup 2015/2016,Benfica,Sporting CP,0,1,0-1,0-0,1,0,2,9
+1783122,2026-12-29,LIGA PORTUGAL,2015-02-08,Portugal - Primeira Liga 2014/2015,Sporting CP,Benfica,1,1,1-1,0-0,2,1,X,8
+1783122,2026-12-29,LIGA PORTUGAL,2014-08-31,Portugal - Primeira Liga 2014/2015,Benfica,Sporting CP,1,1,1-1,1-1,2,1,X,8
+1783122,2026-12-29,LIGA PORTUGAL,2014-07-20,International Tournaments - Lisbon Honour Cup 2013/2014,Benfica,Sporting CP,0,1,0-1,1-0,1,0,2,1
+1783122,2026-12-29,LIGA PORTUGAL,2014-02-11,Portugal - Primeira Liga 2013/2014,Benfica,Sporting CP,2,0,2-0,0-1,2,0,1,8
+1783122,2026-12-29,LIGA PORTUGAL,2013-11-09,Portugal - FA Cup 2013/2014,Benfica,Sporting CP,4,3,4-3,1-3,7,1,1,8
+1783122,2026-12-29,LIGA PORTUGAL,2013-08-31,Portugal - Primeira Liga 2013/2014,Sporting CP,Benfica,1,1,1-1,0-1,2,1,X,8
+1783122,2026-12-29,LIGA PORTUGAL,2013-07-20,Friendly Games - Friendly 2013/2014,Benfica,Sporting CP,1,2,1-2,1-1,3,1,2,4
+1783122,2026-12-29,LIGA PORTUGAL,2013-04-21,Portugal - Portuguese Liga 2012/2013,Benfica,Sporting CP,2,0,2-0,0-1,2,0,1,5
+1783122,2026-12-29,LIGA PORTUGAL,2012-12-10,Portugal - Portuguese Liga 2012/2013,Sporting CP,Benfica,1,3,1-3,0-1,4,1,2,10
+1783122,2026-12-29,LIGA PORTUGAL,2012-04-09,Portugal - Portuguese Liga 2011/2012,Sporting CP,Benfica,1,0,1-0,0-1,1,0,1,13
+1783122,2026-12-29,LIGA PORTUGAL,2011-11-26,Portugal - Portuguese Liga 2011/2012,Benfica,Sporting CP,1,0,1-0,0-1,1,0,1,10
+1783122,2026-12-29,LIGA PORTUGAL,2011-03-02,Portugal - League Cup 2010/2011,Benfica,Sporting CP,2,1,2-1,1-1,3,1,1,3
+1783122,2026-12-29,LIGA PORTUGAL,2011-02-21,Portugal - Portuguese Liga 2010/2011,Sporting CP,Benfica,0,2,0-2,1-0,2,0,2,11
+1783122,2026-12-29,LIGA PORTUGAL,2010-09-19,Portugal - Portuguese Liga 2010/2011,Benfica,Sporting CP,2,0,2-0,0-1,2,0,1,10
+1783122,2026-12-29,LIGA PORTUGAL,2010-04-13,Portugal - Division 1 2009/2010,Benfica,Sporting CP,2,0,2-0,0-0,2,0,1,8
+1783122,2026-12-29,LIGA PORTUGAL,2010-02-09,Portugal - League Cup 2009/2010,Sporting CP,Benfica,1,4,1-4,2-1,5,1,2,11
+1783122,2026-12-29,LIGA PORTUGAL,2009-11-28,Portugal - Division 1 2009/2010,Sporting CP,Benfica,0,0,0-0,0-0,0,0,X,6
+1783122,2026-12-29,LIGA PORTUGAL,2009-03-21,Portugal - League Cup 2008/2009,Sporting CP,Benfica,2,3,2-3,0-0,5,1,2,3
+1783122,2026-12-29,LIGA PORTUGAL,2009-02-21,Portugal - Division 1 2008/2009,Sporting CP,Benfica,3,2,3-2,1-1,5,1,1,5
+1783122,2026-12-29,LIGA PORTUGAL,2008-09-27,Portugal - Division 1 2008/2009,Benfica,Sporting CP,2,0,2-0,0-0,2,0,1,2
+1783122,2026-12-29,LIGA PORTUGAL,2008-07-27,Friendly Games - Friendly 2008/2009,Benfica,Sporting CP,0,2,0-2,0-0,2,0,2,2
+1783122,2026-12-29,LIGA PORTUGAL,2008-04-16,Portugal - FA Cup 2007/2008,Sporting CP,Benfica,5,3,5-3,2-0,8,1,1,8
+1783122,2026-12-29,LIGA PORTUGAL,2008-03-02,Portugal - Division 1 2007/2008,Sporting CP,Benfica,1,1,1-1,1-1,2,1,X,3
+1783122,2026-12-29,LIGA PORTUGAL,2007-09-29,Portugal - Division 1 2007/2008,Benfica,Sporting CP,0,0,0-0,0-0,0,0,X,0
+1783122,2026-12-29,LIGA PORTUGAL,2007-08-05,Friendly Games - Friendly 2007/2008,Sporting CP,Benfica,0,1,0-1,0-0,1,0,2,1
+1783122,2026-12-29,LIGA PORTUGAL,2007-04-29,Portugal - Division 1 2006/2007,Benfica,Sporting CP,1,1,1-1,1-1,2,1,X,2
+1783122,2026-12-29,LIGA PORTUGAL,2006-12-01,Portugal - Division 1 2006/2007,Sporting CP,Benfica,0,2,0-2,2-0,2,0,2,4
+1783122,2026-12-29,LIGA PORTUGAL,2006-07-27,Friendly Games - Friendly 2006/2007,Benfica,Sporting CP,0,3,0-3,1-0,3,0,2,3
+1783122,2026-12-29,LIGA PORTUGAL,2006-01-28,Portugal - Division 1 2005/2006,Benfica,Sporting CP,1,3,1-3,0-1,4,1,2,4
+1783122,2026-12-29,LIGA PORTUGAL,2005-09-10,Portugal - Division 1 2005/2006,Sporting CP,Benfica,2,1,2-1,0-1,3,1,1,4
+1783122,2026-12-29,LIGA PORTUGAL,2005-05-14,Portugal - Division 1 2004/2005,Benfica,Sporting CP,1,0,1-0,0-0,1,0,1,2
+1783122,2026-12-29,LIGA PORTUGAL,2005-01-26,Portugal - FA Cup 2004/2005,Benfica,Sporting CP,7,6,7-6,2-2,13,1,1,7
+1783122,2026-12-29,LIGA PORTUGAL,2005-01-08,Portugal - Division 1 2004/2005,Sporting CP,Benfica,2,1,2-1,1-1,3,1,1,5
+1783122,2026-12-29,LIGA PORTUGAL,2004-05-02,Portugal - Division 1 2003/2004,Sporting CP,Benfica,0,1,0-1,0-0,1,0,2,1
+1783122,2026-12-29,LIGA PORTUGAL,2004-01-04,Portugal - Division 1 2003/2004,Benfica,Sporting CP,1,3,1-3,2-0,4,1,2,5
+1783122,2026-12-29,LIGA PORTUGAL,2003-05-03,Portugal - Division 1 2002/2003,Benfica,Sporting CP,1,2,1-2,2-0,3,1,2,5
+1783122,2026-12-29,LIGA PORTUGAL,2002-12-07,Portugal - Division 1 2002/2003,Sporting CP,Benfica,0,2,0-2,2-0,2,0,2,4
+1783122,2026-12-29,LIGA PORTUGAL,2002-07-28,Friendly Games - Friendly 2002/2003,Sporting CP,Benfica,0,0,0-0,0-0,0,0,X,0
+1783122,2026-12-29,LIGA PORTUGAL,2002-04-21,Portugal - Division 1 2001/2002,Sporting CP,Benfica,1,1,1-1,0-0,2,1,X,4
+1783122,2026-12-29,LIGA PORTUGAL,2001-12-15,Portugal - Division 1 2001/2002,Benfica,Sporting CP,2,2,2-2,0-1,4,1,X,5
+1783122,2026-12-29,LIGA PORTUGAL,2001-04-30,Portugal - Division 1 2000/2001,Sporting CP,Benfica,3,0,3-0,0-2,3,0,1,3
+1783122,2026-12-29,LIGA PORTUGAL,2000-12-03,Portugal - Division 1 2000/2001,Benfica,Sporting CP,3,0,3-0,0-1,3,0,1,3
+1783122,2026-12-29,LIGA PORTUGAL,2000-05-06,Portugal - Division 1 1999/2000,Sporting CP,Benfica,0,1,0-1,0-0,1,0,2,8
+1783122,2026-12-29,LIGA PORTUGAL,2000-01-09,Portugal - Division 1 1999/2000,Benfica,Sporting CP,0,0,0-0,0-0,0,0,X,10
+1783122,2026-12-29,LIGA PORTUGAL,1999-05-30,Portugal - Division 1 1998/1999,Benfica,Sporting CP,3,3,3-3,2-2,6,1,X,18
+1783122,2026-12-29,LIGA PORTUGAL,1999-01-03,Portugal - Division 1 1998/1999,Sporting CP,Benfica,1,2,1-2,1-0,3,1,2,15
+1783122,2026-12-29,LIGA PORTUGAL,1998-02-21,Portugal - Division 1 1997/1998,Sporting CP,Benfica,1,4,1-4,1-0,5,1,2,6
+1783122,2026-12-29,LIGA PORTUGAL,1997-09-27,Portugal - Division 1 1997/1998,Benfica,Sporting CP,0,0,0-0,0-0,0,0,X,8
+1783122,2026-12-29,LIGA PORTUGAL,1997-04-05,Portugal - Division 1 1996/1997,Benfica,Sporting CP,1,0,1-0,0-1,1,0,1,1
+1783122,2026-12-29,LIGA PORTUGAL,1996-10-27,Portugal - Division 1 1996/1997,Sporting CP,Benfica,1,0,1-0,0-1,1,0,1,1
+1783122,2026-12-29,LIGA PORTUGAL,1996-02-17,Portugal - Division 1 1995/1996,Benfica,Sporting CP,0,0,0-0,0-0,0,0,X,0
+1783122,2026-12-29,LIGA PORTUGAL,1995-10-01,Portugal - Division 1 1995/1996,Sporting CP,Benfica,2,0,2-0,0-2,2,0,1,2
+1783122,2026-12-29,LIGA PORTUGAL,1995-06-15,Portugal - Division 1 1994/1995,Benfica,Sporting CP,2,0,2-0,0-2,2,0,1,2
+1783122,2026-12-29,LIGA PORTUGAL,1994-12-09,Portugal - Division 1 1994/1995,Sporting CP,Benfica,1,0,1-0,0-1,1,0,1,1
+1783122,2026-12-29,LIGA PORTUGAL,1993-01-01,Portugal - Division 1 1993/1994,Sporting CP,Benfica,3,6,3-6,6-3,9,1,2,9
+1783122,2026-12-29,LIGA PORTUGAL,1993-01-01,Portugal - Division 1 1993/1994,Benfica,Sporting CP,2,1,2-1,1-2,3,1,1,3
+1783121,2026-12-29,LIGA PORTUGAL,2026-02-23,Portugal - Liga Portugal 2025/2026,Famalicao,Casa Pia,2,0,2-0,0-1,2,0,1,4
+1783121,2026-12-29,LIGA PORTUGAL,2025-09-21,Portugal - Liga Portugal 2025/2026,Casa Pia,Famalicao,1,1,1-1,0-0,2,1,X,5
+1783121,2026-12-29,LIGA PORTUGAL,2025-05-16,Portugal - Liga Portugal 2024/2025,Famalicao,Casa Pia,2,1,2-1,0-1,3,1,1,11
+1783121,2026-12-29,LIGA PORTUGAL,2025-01-05,Portugal - Liga Portugal 2024/2025,Casa Pia,Famalicao,1,1,1-1,1-1,2,1,X,8
+1783121,2026-12-29,LIGA PORTUGAL,2024-07-27,Friendly Games - Club Friendlies 2023/2024,Casa Pia,Famalicao,0,2,0-2,0-0,2,0,2,2
+1783121,2026-12-29,LIGA PORTUGAL,2024-05-17,Portugal - Liga Portugal 2023/2024,Famalicao,Casa Pia,1,2,1-2,1-1,3,1,2,12
+1783121,2026-12-29,LIGA PORTUGAL,2024-01-13,Portugal - Liga Portugal 2023/2024,Casa Pia,Famalicao,0,2,0-2,1-0,2,0,2,5
+1783121,2026-12-29,LIGA PORTUGAL,2023-03-13,Portugal - Liga Portugal 2022/2023,Famalicao,Casa Pia,1,0,1-0,0-1,1,0,1,8
+1783121,2026-12-29,LIGA PORTUGAL,2022-09-18,Portugal - Liga Portugal 2022/2023,Casa Pia,Famalicao,1,0,1-0,0-0,1,0,1,3
+1783114,2026-12-29,LIGAT HAAL,2026-09-05,Israel - Ligat Haal 2026/2027,Maccabi Haifa,Hapoel Petah Tikva,2,1,2-1,0-0,3,1,1,3
+1783114,2026-12-29,LIGAT HAAL,2026-05-16,Israel - Ligat Haal Championship Round 2025/2026,Maccabi Haifa,Hapoel Petah Tikva,1,1,1-1,0-1,2,1,X,2
+1783114,2026-12-29,LIGAT HAAL,2026-05-02,Israel - Ligat Haal Championship Round 2025/2026,Hapoel Petah Tikva,Maccabi Haifa,1,2,1-2,0-1,3,1,2,1
+1783114,2026-12-29,LIGAT HAAL,2026-02-21,Israel - Ligat Haal 2025/2026,Maccabi Haifa,Hapoel Petah Tikva,0,1,0-1,0-0,1,0,2,1
+1783114,2026-12-29,LIGAT HAAL,2025-11-29,Israel - Ligat Haal 2025/2026,Hapoel Petah Tikva,Maccabi Haifa,0,0,0-0,0-0,0,0,X,1
+1783114,2026-12-29,LIGAT HAAL,2024-01-03,Israel - Ligat Haal 2023/2024,Hapoel Petah Tikva,Maccabi Haifa,2,2,2-2,1-1,4,1,X,5
+1783114,2026-12-29,LIGAT HAAL,2023-11-25,Israel - Ligat Haal 2023/2024,Maccabi Haifa,Hapoel Petah Tikva,2,1,2-1,0-2,3,1,1,3
+1783114,2026-12-29,LIGAT HAAL,2015-01-04,Israel - Division 1 2014/2015,Hapoel Petah Tikva,Maccabi Haifa,2,2,2-2,2-0,4,1,X,5
+1783114,2026-12-29,LIGAT HAAL,2014-09-28,Israel - Division 1 2014/2015,Maccabi Haifa,Hapoel Petah Tikva,3,1,3-1,1-2,4,1,1,4
+1783114,2026-12-29,LIGAT HAAL,2011-12-24,Israel - Division 1 2011/2012,Hapoel Petah Tikva,Maccabi Haifa,3,1,3-1,0-1,4,1,1,4
+1783114,2026-12-29,LIGAT HAAL,2011-08-27,Israel - Division 1 2011/2012,Maccabi Haifa,Hapoel Petah Tikva,2,2,2-2,0-0,4,1,X,4
+1783114,2026-12-29,LIGAT HAAL,2011-02-21,Israel - Division 1 2010/2011,Maccabi Haifa,Hapoel Petah Tikva,2,0,2-0,0-1,2,0,1,2
+1783114,2026-12-29,LIGAT HAAL,2010-10-31,Israel - Division 1 2010/2011,Hapoel Petah Tikva,Maccabi Haifa,0,1,0-1,0-0,1,0,2,1
+1783114,2026-12-29,LIGAT HAAL,2010-03-28,Israel - Division 1 2009/2010,Maccabi Haifa,Hapoel Petah Tikva,3,0,3-0,0-2,3,0,1,3
+1783114,2026-12-29,LIGAT HAAL,2009-12-23,Israel - Toto League Cup 2009/2010,Maccabi Haifa,Hapoel Petah Tikva,2,1,2-1,0-0,3,1,1,3
+1783114,2026-12-29,LIGAT HAAL,2009-12-12,Israel - Division 1 2009/2010,Hapoel Petah Tikva,Maccabi Haifa,0,4,0-4,3-0,4,0,2,5
+1783114,2026-12-29,LIGAT HAAL,2009-09-23,Israel - Toto League Cup 2009/2010,Maccabi Haifa,Hapoel Petah Tikva,3,1,3-1,0-2,4,1,1,4
+1783114,2026-12-29,LIGAT HAAL,2009-08-15,Israel - Toto League Cup 2009/2010,Hapoel Petah Tikva,Maccabi Haifa,1,1,1-1,0-1,2,1,X,2
+1783114,2026-12-29,LIGAT HAAL,2009-04-11,Israel - Division 1 2008/2009,Maccabi Haifa,Hapoel Petah Tikva,2,1,2-1,1-1,3,1,1,3
+1783114,2026-12-29,LIGAT HAAL,2009-03-07,Israel - Division 1 2008/2009,Maccabi Haifa,Hapoel Petah Tikva,1,0,1-0,0-0,1,0,1,2
+1783114,2026-12-29,LIGAT HAAL,2008-11-22,Israel - Division 1 2008/2009,Hapoel Petah Tikva,Maccabi Haifa,1,4,1-4,3-1,5,1,2,5
+1783114,2026-12-29,LIGAT HAAL,2007-04-28,Israel - Division 1 2006/2007,Maccabi Haifa,Hapoel Petah Tikva,6,1,6-1,0-3,7,1,1,7
+1783114,2026-12-29,LIGAT HAAL,2007-02-10,Israel - Division 1 2006/2007,Hapoel Petah Tikva,Maccabi Haifa,0,2,0-2,1-0,2,0,2,2
+1783114,2026-12-29,LIGAT HAAL,2006-11-18,Israel - Division 1 2006/2007,Maccabi Haifa,Hapoel Petah Tikva,2,1,2-1,1-0,3,1,1,3
+1783114,2026-12-29,LIGAT HAAL,2006-04-29,Israel - Division 1 2005/2006,Hapoel Petah Tikva,Maccabi Haifa,0,2,0-2,1-0,2,0,2,3
+1783114,2026-12-29,LIGAT HAAL,2006-01-28,Israel - Division 1 2005/2006,Hapoel Petah Tikva,Maccabi Haifa,3,1,3-1,1-0,4,1,1,4
+1783114,2026-12-29,LIGAT HAAL,2005-11-05,Israel - Division 1 2005/2006,Maccabi Haifa,Hapoel Petah Tikva,2,0,2-0,0-2,2,0,1,2
+1783115,2026-12-29,LIGAT HAAL,2026-09-07,Israel - Ligat Haal 2026/2027,Bnei Sakhnin,Beitar Jerusalem,0,1,0-1,0-0,1,0,2,1
+1783115,2026-12-29,LIGAT HAAL,2025-12-15,Israel - Ligat Haal 2025/2026,Beitar Jerusalem,Bnei Sakhnin,2,1,2-1,1-1,3,1,1,3
+1783115,2026-12-29,LIGAT HAAL,2025-08-25,Israel - Ligat Haal 2025/2026,Bnei Sakhnin,Beitar Jerusalem,1,2,1-2,1-1,3,1,2,3
+1783115,2026-12-29,LIGAT HAAL,2025-04-03,Israel - Fa Cup 2024/2025,Bnei Sakhnin,Beitar Jerusalem,0,3,0-3,0-0,3,0,2,4
+1783115,2026-12-29,LIGAT HAAL,2025-01-25,Israel - Ligat Haal 2024/2025,Beitar Jerusalem,Bnei Sakhnin,1,0,1-0,0-1,1,0,1,1
+1783115,2026-12-29,LIGAT HAAL,2024-11-05,Israel - Ligat Haal 2024/2025,Bnei Sakhnin,Beitar Jerusalem,2,1,2-1,0-1,3,1,1,3
+1783115,2026-12-29,LIGAT HAAL,2024-02-17,Israel - Ligat Haal 2023/2024,Bnei Sakhnin,Beitar Jerusalem,2,1,2-1,0-1,3,1,1,3
+1783115,2026-12-29,LIGAT HAAL,2023-12-16,Israel - Ligat Haal 2023/2024,Beitar Jerusalem,Bnei Sakhnin,1,1,1-1,1-0,2,1,X,2
+1783115,2026-12-29,LIGAT HAAL,2023-04-16,Israel - Ligat Haal Relegation Group 2022/2023,Bnei Sakhnin,Beitar Jerusalem,4,3,4-3,0-2,7,1,1,8
+1783115,2026-12-29,LIGAT HAAL,2023-03-11,Israel - Leumit League Qualification 2022/2023,Bnei Sakhnin,Beitar Jerusalem,2,0,2-0,0-0,2,0,1,2
+1783115,2026-12-29,LIGAT HAAL,2022-11-14,Israel - Leumit League Qualification 2022/2023,Beitar Jerusalem,Bnei Sakhnin,2,1,2-1,1-0,3,1,1,3
+1783115,2026-12-29,LIGAT HAAL,2022-02-27,Israel - Ligat Haal 2021/2022,Beitar Jerusalem,Bnei Sakhnin,1,1,1-1,1-0,2,1,X,2
+1783115,2026-12-29,LIGAT HAAL,2021-11-30,Israel - Ligat Haal 2021/2022,Bnei Sakhnin,Beitar Jerusalem,2,0,2-0,0-2,2,0,1,4
+1783115,2026-12-29,LIGAT HAAL,2021-05-08,Israel - D1 Relegation P.off 2021/2022,Beitar Jerusalem,Bnei Sakhnin,3,1,3-1,0-2,4,1,1,5
+1783115,2026-12-29,LIGAT HAAL,2021-03-04,Israel - D1 Relegation P.off 2021/2022,Beitar Jerusalem,Bnei Sakhnin,2,3,2-3,2-0,5,1,2,5
+1783115,2026-12-29,LIGAT HAAL,2021-02-18,Israel - D1 Relegation P.off 2021/2022,Bnei Sakhnin,Beitar Jerusalem,0,0,0-0,0-0,0,0,X,0
+1783115,2026-12-29,LIGAT HAAL,2019-03-31,Israel - Premier League 2018/2019,Beitar Jerusalem,Bnei Sakhnin,0,0,0-0,0-0,0,0,X,1
+1783115,2026-12-29,LIGAT HAAL,2019-01-05,Israel - Premier League 2018/2019,Bnei Sakhnin,Beitar Jerusalem,0,0,0-0,0-0,0,0,X,0
+1783115,2026-12-29,LIGAT HAAL,2018-09-24,Israel - Premier League 2018/2019,Beitar Jerusalem,Bnei Sakhnin,3,2,3-2,0-1,5,1,1,5
+1783115,2026-12-29,LIGAT HAAL,2018-01-22,Israel - Division 1 2017/2018,Beitar Jerusalem,Bnei Sakhnin,4,2,4-2,2-1,6,1,1,6
+1783115,2026-12-29,LIGAT HAAL,2017-10-02,Israel - Division 1 2017/2018,Bnei Sakhnin,Beitar Jerusalem,3,2,3-2,1-1,5,1,1,5
+1783115,2026-12-29,LIGAT HAAL,2017-05-06,Israel - Division 1 2016/2017,Bnei Sakhnin,Beitar Jerusalem,1,5,1-5,2-1,6,1,2,6
+1783115,2026-12-29,LIGAT HAAL,2017-04-08,Israel - Division 1 2016/2017,Beitar Jerusalem,Bnei Sakhnin,3,0,3-0,0-0,3,0,1,3
+1783115,2026-12-29,LIGAT HAAL,2017-02-26,Israel - Division 1 2016/2017,Bnei Sakhnin,Beitar Jerusalem,0,2,0-2,2-0,2,0,2,2
+1783115,2026-12-29,LIGAT HAAL,2017-01-25,Israel - State Cup 2016/2017,Beitar Jerusalem,Bnei Sakhnin,2,1,2-1,0-1,3,1,1,3
+1783115,2026-12-29,LIGAT HAAL,2016-11-28,Israel - Division 1 2016/2017,Beitar Jerusalem,Bnei Sakhnin,0,1,0-1,0-0,1,0,2,1
+1783115,2026-12-29,LIGAT HAAL,2016-05-01,Israel - Division 1 2015/2016,Beitar Jerusalem,Bnei Sakhnin,0,3,0-3,1-0,3,0,2,3
+1783115,2026-12-29,LIGAT HAAL,2016-03-19,Israel - Division 1 2015/2016,Bnei Sakhnin,Beitar Jerusalem,2,0,2-0,0-0,2,0,1,2
+1783115,2026-12-29,LIGAT HAAL,2016-01-18,Israel - Division 1 2015/2016,Beitar Jerusalem,Bnei Sakhnin,1,0,1-0,0-1,1,0,1,1
+1783115,2026-12-29,LIGAT HAAL,2015-10-05,Israel - Division 1 2015/2016,Bnei Sakhnin,Beitar Jerusalem,1,3,1-3,1-1,4,1,2,4
+1783115,2026-12-29,LIGAT HAAL,2015-02-15,Israel - Division 1 2014/2015,Beitar Jerusalem,Bnei Sakhnin,1,2,1-2,1-0,3,1,2,3
+1783115,2026-12-29,LIGAT HAAL,2014-11-23,Israel - Division 1 2014/2015,Bnei Sakhnin,Beitar Jerusalem,1,0,1-0,0-1,1,0,1,1
+1783115,2026-12-29,LIGAT HAAL,2014-03-15,Israel - Division 1 2013/2014,Beitar Jerusalem,Bnei Sakhnin,0,1,0-1,0-0,1,0,2,2
+1783115,2026-12-29,LIGAT HAAL,2013-12-17,Israel - Division 1 2013/2014,Bnei Sakhnin,Beitar Jerusalem,0,0,0-0,0-0,0,0,X,0
+1783115,2026-12-29,LIGAT HAAL,2013-05-04,Israel - Division 1 2012/2013,Bnei Sakhnin,Beitar Jerusalem,0,0,0-0,0-0,0,0,X,1
+1783115,2026-12-29,LIGAT HAAL,2013-02-10,Israel - Division 1 2012/2013,Beitar Jerusalem,Bnei Sakhnin,2,2,2-2,2-0,4,1,X,4
+1783115,2026-12-29,LIGAT HAAL,2012-11-10,Israel - Division 1 2012/2013,Bnei Sakhnin,Beitar Jerusalem,1,1,1-1,0-1,2,1,X,4
+1783115,2026-12-29,LIGAT HAAL,2012-02-04,Israel - Division 1 2011/2012,Beitar Jerusalem,Bnei Sakhnin,0,3,0-3,1-0,3,0,2,3
+1783115,2026-12-29,LIGAT HAAL,2011-10-24,Israel - Division 1 2011/2012,Bnei Sakhnin,Beitar Jerusalem,3,0,3-0,0-1,3,0,1,4
+1783115,2026-12-29,LIGAT HAAL,2011-05-21,Israel - Play Off Round 2010/2011,Bnei Sakhnin,Beitar Jerusalem,1,0,1-0,0-0,1,0,1,1
+1783115,2026-12-29,LIGAT HAAL,2011-02-12,Israel - Division 1 2010/2011,Bnei Sakhnin,Beitar Jerusalem,1,0,1-0,0-1,1,0,1,1
+1783115,2026-12-29,LIGAT HAAL,2010-10-25,Israel - Division 1 2010/2011,Beitar Jerusalem,Bnei Sakhnin,0,0,0-0,0-0,0,0,X,0
+1783115,2026-12-29,LIGAT HAAL,2010-01-11,Israel - Division 1 2009/2010,Beitar Jerusalem,Bnei Sakhnin,1,0,1-0,0-1,1,0,1,2
+1783115,2026-12-29,LIGAT HAAL,2009-08-31,Israel - Division 1 2009/2010,Bnei Sakhnin,Beitar Jerusalem,0,0,0-0,0-0,0,0,X,0
+1783115,2026-12-29,LIGAT HAAL,2009-05-23,Israel - Division 1 2008/2009,Beitar Jerusalem,Bnei Sakhnin,3,0,3-0,0-2,3,0,1,3
+1783115,2026-12-29,LIGAT HAAL,2008-12-01,Israel - Division 1 2008/2009,Beitar Jerusalem,Bnei Sakhnin,0,0,0-0,0-0,0,0,X,0
+1783115,2026-12-29,LIGAT HAAL,2008-08-31,Israel - Division 1 2008/2009,Bnei Sakhnin,Beitar Jerusalem,0,0,0-0,0-0,0,0,X,0
+1783115,2026-12-29,LIGAT HAAL,2008-05-30,Israel - Division 1 2007/2008,Beitar Jerusalem,Bnei Sakhnin,1,2,1-2,1-0,3,1,2,3
+1783115,2026-12-29,LIGAT HAAL,2008-01-12,Israel - Division 1 2007/2008,Beitar Jerusalem,Bnei Sakhnin,0,1,0-1,0-0,1,0,2,1
+1783115,2026-12-29,LIGAT HAAL,2007-09-30,Israel - Division 1 2007/2008,Bnei Sakhnin,Beitar Jerusalem,2,2,2-2,1-2,4,1,X,4
+1783115,2026-12-29,LIGAT HAAL,2006-03-13,Israel - Division 1 2005/2006,Bnei Sakhnin,Beitar Jerusalem,0,3,0-3,3-0,3,0,2,3
+1783115,2026-12-29,LIGAT HAAL,2006-01-08,Israel - Division 1 2005/2006,Bnei Sakhnin,Beitar Jerusalem,0,0,0-0,0-0,0,0,X,0
+1783115,2026-12-29,LIGAT HAAL,2005-10-16,Israel - Division 1 2005/2006,Beitar Jerusalem,Bnei Sakhnin,3,2,3-2,1-0,5,1,1,5
+1783113,2026-12-29,LIGAT HAAL,2026-09-05,Israel - Ligat Haal 2026/2027,Maccabi Petah Tikva,Ironi Tiberias,1,2,1-2,1-0,3,1,2,3
+1783113,2026-12-29,LIGAT HAAL,2026-08-15,Israel - League Cup Premier Placement Matches 2026/2026,Ironi Tiberias,Maccabi Petah Tikva,0,3,0-3,0-0,3,0,2,0
+1783113,2026-12-29,LIGAT HAAL,2025-05-10,Israel - Ligat Haal Relegation Group 2024/2025,Ironi Tiberias,Maccabi Petah Tikva,0,0,0-0,0-0,0,0,X,0
+1783113,2026-12-29,LIGAT HAAL,2025-02-08,Israel - Ligat Haal 2024/2025,Ironi Tiberias,Maccabi Petah Tikva,1,2,1-2,1-0,3,1,2,3
+1783113,2026-12-29,LIGAT HAAL,2024-11-02,Israel - Ligat Haal 2024/2025,Maccabi Petah Tikva,Ironi Tiberias,0,0,0-0,0-0,0,0,X,0
+1783113,2026-12-29,LIGAT HAAL,2023-04-14,Israel - Leumit League Promotion Group 2022/2023,Ironi Tiberias,Maccabi Petah Tikva,0,1,0-1,0-0,1,0,2,1
+1783113,2026-12-29,LIGAT HAAL,2023-03-17,Israel - Leumit League 2022/2023,Ironi Tiberias,Maccabi Petah Tikva,2,2,2-2,2-1,4,1,X,4
+1783113,2026-12-29,LIGAT HAAL,2022-12-16,Israel - Leumit League 2022/2023,Maccabi Petah Tikva,Ironi Tiberias,0,3,0-3,0-0,3,0,2,3
+1768246,2026-12-29,PERSIAN GULF PRO LEAGUE,2025-12-15,Iran - 1. Division 2025/2026,Kheybar Khorramabad,Esteghlal FC,1,1,1-1,1-1,2,1,X,2
+1768246,2026-12-29,PERSIAN GULF PRO LEAGUE,2025-03-29,Iran - Persian Gulf Pro League 2024/2025,Esteghlal FC,Kheybar Khorramabad,1,1,1-1,1-1,2,1,X,2
+1768246,2026-12-29,PERSIAN GULF PRO LEAGUE,2024-10-26,Iran - Persian Gulf Pro League 2024/2025,Kheybar Khorramabad,Esteghlal FC,3,1,3-1,0-1,4,1,1,4
+1783148,2026-12-29,LIGA PORTUGAL 2,2016-10-15,Portugal - FA Cup 2016/2017,Penafiel,Amarante,1,0,1-0,0-0,1,0,1,2
