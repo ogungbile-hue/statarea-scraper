@@ -1,133 +1,605 @@
 ﻿fixture_id,parent_match_date,parent_competition,h2h_date,h2h_competition,h2h_home_team,h2h_away_team,home_goals,away_goals,score_ft,score_ht,total_goals,bts_result,outcome,events_count
-1783325,2026-12-31,SAUDI PRO LEAGUE,2026-04-29,Saudi Arabia - Saudi Pro League 2025/2026,Al-Taawon,Al-Ittihad Jeddah,0,2,0-2,1-0,2,0,2,5
-1783325,2026-12-31,SAUDI PRO LEAGUE,2026-01-03,Saudi Arabia - Saudi Pro League 2025/2026,Al-Ittihad Jeddah,Al-Taawon,1,0,1-0,0-0,1,0,1,3
-1783325,2026-12-31,SAUDI PRO LEAGUE,2025-02-06,Saudi Arabia - Saudi Pro League 2024/2025,Al-Taawon,Al-Ittihad Jeddah,1,2,1-2,1-1,3,1,2,7
-1783325,2026-12-31,SAUDI PRO LEAGUE,2024-08-29,Saudi Arabia - Saudi Pro League 2024/2025,Al-Ittihad Jeddah,Al-Taawon,2,1,2-1,0-0,3,1,1,11
-1783325,2026-12-31,SAUDI PRO LEAGUE,2024-04-05,Saudi Arabia - Premier League 2023/2024,Al-Ittihad Jeddah,Al-Taawon,0,0,0-0,0-0,0,0,X,1
-1783325,2026-12-31,SAUDI PRO LEAGUE,2023-10-20,Saudi Arabia - Premier League 2023/2024,Al-Taawon,Al-Ittihad Jeddah,1,1,1-1,1-1,2,1,X,5
-1783325,2026-12-31,SAUDI PRO LEAGUE,2023-05-03,Saudi Arabia - Premier League 2022/2023,Al-Taawon,Al-Ittihad Jeddah,2,1,2-1,0-1,3,1,1,9
-1783325,2026-12-31,SAUDI PRO LEAGUE,2022-12-26,Saudi Arabia - Premier League 2022/2023,Al-Ittihad Jeddah,Al-Taawon,3,0,3-0,0-1,3,0,1,5
-1783325,2026-12-31,SAUDI PRO LEAGUE,2022-02-21,Saudi Arabia - Kings Cup 2021/2022,Al-Taawon,Al-Ittihad Jeddah,1,2,1-2,0-0,3,1,2,3
-1783325,2026-12-31,SAUDI PRO LEAGUE,2022-02-17,Saudi Arabia - Premier League 2021/2022,Al-Taawon,Al-Ittihad Jeddah,1,1,1-1,1-0,2,1,X,8
-1783325,2026-12-31,SAUDI PRO LEAGUE,2021-09-24,Saudi Arabia - Premier League 2021/2022,Al-Ittihad Jeddah,Al-Taawon,1,1,1-1,0-1,2,1,X,9
-1783325,2026-12-31,SAUDI PRO LEAGUE,2021-02-18,Saudi Arabia - Premier League 2020/2021,Al-Taawon,Al-Ittihad Jeddah,1,2,1-2,0-1,3,1,2,5
-1783325,2026-12-31,SAUDI PRO LEAGUE,2020-11-06,Saudi Arabia - Premier League 2020/2021,Al-Ittihad Jeddah,Al-Taawon,1,1,1-1,0-0,2,1,X,5
-1783325,2026-12-31,SAUDI PRO LEAGUE,2020-02-05,Saudi Arabia - Pro League 2019/2020,Al-Taawon,Al-Ittihad Jeddah,1,2,1-2,2-1,3,1,2,3
-1783325,2026-12-31,SAUDI PRO LEAGUE,2019-10-01,Saudi Arabia - Pro League 2019/2020,Al-Ittihad Jeddah,Al-Taawon,3,1,3-1,0-2,4,1,1,4
-1783325,2026-12-31,SAUDI PRO LEAGUE,2019-05-02,Saudi Arabia - Kings Cup 2018/2019,Al-Taawon,Al-Ittihad Jeddah,2,1,2-1,1-0,3,1,1,3
-1783325,2026-12-31,SAUDI PRO LEAGUE,2019-02-09,Saudi Arabia - Pro League 2018/2019,Al-Ittihad Jeddah,Al-Taawon,0,0,0-0,0-0,0,0,X,0
-1783325,2026-12-31,SAUDI PRO LEAGUE,2018-09-20,Saudi Arabia - Pro League 2018/2019,Al-Taawon,Al-Ittihad Jeddah,5,3,5-3,2-2,8,1,1,8
-1783325,2026-12-31,SAUDI PRO LEAGUE,2018-03-05,Saudi Arabia - D2 Relegation P.Off 2017/2018,Al-Ittihad Jeddah,Al-Taawon,2,5,2-5,3-1,7,1,2,7
-1783325,2026-12-31,SAUDI PRO LEAGUE,2017-09-28,Saudi Arabia - D2 Relegation P.Off 2017/2018,Al-Taawon,Al-Ittihad Jeddah,1,2,1-2,1-0,3,1,2,3
-1783325,2026-12-31,SAUDI PRO LEAGUE,2017-02-11,Saudi Arabia - Pro League 2016/2017,Al-Taawon,Al-Ittihad Jeddah,1,2,1-2,0-0,3,1,2,4
-1783325,2026-12-31,SAUDI PRO LEAGUE,2016-10-14,Saudi Arabia - Pro League 2016/2017,Al-Ittihad Jeddah,Al-Taawon,3,1,3-1,0-0,4,1,1,4
-1783325,2026-12-31,SAUDI PRO LEAGUE,2016-05-13,Saudi Arabia - Pro League 2015/2016,Al-Taawon,Al-Ittihad Jeddah,2,1,2-1,0-0,3,1,1,3
-1783325,2026-12-31,SAUDI PRO LEAGUE,2015-12-20,Saudi Arabia - Pro League 2015/2016,Al-Ittihad Jeddah,Al-Taawon,4,1,4-1,0-0,5,1,1,7
-1783325,2026-12-31,SAUDI PRO LEAGUE,2015-04-27,Saudi Arabia - Pro League 2014/2015,Al-Ittihad Jeddah,Al-Taawon,4,3,4-3,1-3,7,1,1,7
-1783325,2026-12-31,SAUDI PRO LEAGUE,2014-12-05,Saudi Arabia - Pro League 2014/2015,Al-Taawon,Al-Ittihad Jeddah,4,3,4-3,0-2,7,1,1,7
-1783325,2026-12-31,SAUDI PRO LEAGUE,2014-01-16,Saudi Arabia - Pro League 2013/2014,Al-Taawon,Al-Ittihad Jeddah,1,1,1-1,1-0,2,1,X,2
-1783325,2026-12-31,SAUDI PRO LEAGUE,2013-09-27,Saudi Arabia - Pro League 2013/2014,Al-Ittihad Jeddah,Al-Taawon,2,1,2-1,0-2,3,1,1,3
-1783323,2026-12-31,SAUDI PRO LEAGUE,2026-03-13,Saudi Arabia - Saudi Pro League 2025/2026,Al-Feiha,Al-Ettifaq,1,0,1-0,0-1,1,0,1,2
-1783323,2026-12-31,SAUDI PRO LEAGUE,2025-11-22,Saudi Arabia - Saudi Pro League 2025/2026,Al-Ettifaq,Al-Feiha,3,2,3-2,2-2,5,1,1,5
-1783323,2026-12-31,SAUDI PRO LEAGUE,2025-03-15,Saudi Arabia - Saudi Pro League 2024/2025,Al-Ettifaq,Al-Feiha,0,2,0-2,1-0,2,0,2,8
-1783323,2026-12-31,SAUDI PRO LEAGUE,2024-10-26,Saudi Arabia - Saudi Pro League 2024/2025,Al-Feiha,Al-Ettifaq,1,1,1-1,0-1,2,1,X,6
-1783323,2026-12-31,SAUDI PRO LEAGUE,2024-05-03,Saudi Arabia - Premier League 2023/2024,Al-Ettifaq,Al-Feiha,1,2,1-2,0-0,3,1,2,7
-1783323,2026-12-31,SAUDI PRO LEAGUE,2023-11-11,Saudi Arabia - Premier League 2023/2024,Al-Feiha,Al-Ettifaq,0,0,0-0,0-0,0,0,X,3
-1783323,2026-12-31,SAUDI PRO LEAGUE,2023-04-14,Saudi Arabia - Premier League 2022/2023,Al-Ettifaq,Al-Feiha,1,0,1-0,0-0,1,0,1,3
-1783323,2026-12-31,SAUDI PRO LEAGUE,2022-10-11,Saudi Arabia - Premier League 2022/2023,Al-Feiha,Al-Ettifaq,0,3,0-3,2-0,3,0,2,7
-1783323,2026-12-31,SAUDI PRO LEAGUE,2022-06-27,Saudi Arabia - Premier League 2021/2022,Al-Feiha,Al-Ettifaq,0,1,0-1,0-0,1,0,2,6
-1783323,2026-12-31,SAUDI PRO LEAGUE,2021-12-31,Saudi Arabia - Premier League 2021/2022,Al-Ettifaq,Al-Feiha,1,1,1-1,1-0,2,1,X,4
-1783323,2026-12-31,SAUDI PRO LEAGUE,2020-08-09,Saudi Arabia - Pro League 2019/2020,Al-Ettifaq,Al-Feiha,3,2,3-2,2-0,5,1,1,8
-1783323,2026-12-31,SAUDI PRO LEAGUE,2019-10-31,Saudi Arabia - Pro League 2019/2020,Al-Feiha,Al-Ettifaq,1,1,1-1,0-0,2,1,X,2
-1783323,2026-12-31,SAUDI PRO LEAGUE,2019-02-08,Saudi Arabia - Pro League 2018/2019,Al-Feiha,Al-Ettifaq,1,1,1-1,1-0,2,1,X,2
-1783323,2026-12-31,SAUDI PRO LEAGUE,2018-09-21,Saudi Arabia - Pro League 2018/2019,Al-Ettifaq,Al-Feiha,3,0,3-0,0-1,3,0,1,5
-1783323,2026-12-31,SAUDI PRO LEAGUE,2018-02-10,Saudi Arabia - D2 Relegation P.Off 2017/2018,Al-Ettifaq,Al-Feiha,1,1,1-1,0-1,2,1,X,2
-1783323,2026-12-31,SAUDI PRO LEAGUE,2017-10-25,Saudi Arabia - D2 Relegation P.Off 2017/2018,Al-Feiha,Al-Ettifaq,1,2,1-2,0-0,3,1,2,3
-1783323,2026-12-31,SAUDI PRO LEAGUE,2016-03-08,Saudi Arabia - Division 1 2015/2016,Al-Feiha,Al-Ettifaq,1,1,1-1,0-1,2,1,X,3
-1783323,2026-12-31,SAUDI PRO LEAGUE,2015-09-04,Saudi Arabia - Division 1 2015/2016,Al-Ettifaq,Al-Feiha,1,1,1-1,0-1,2,1,X,2
-1783323,2026-12-31,SAUDI PRO LEAGUE,2015-01-30,Saudi Arabia - Division 1 2014/2015,Al-Feiha,Al-Ettifaq,2,2,2-2,0-1,4,1,X,4
-1783323,2026-12-31,SAUDI PRO LEAGUE,2014-09-18,Saudi Arabia - Division 1 2014/2015,Al-Ettifaq,Al-Feiha,2,0,2-0,0-0,2,0,1,2
-1783324,2026-12-31,SAUDI PRO LEAGUE,2026-03-12,Saudi Arabia - Saudi Pro League 2025/2026,Al Hazem,Al Kholood,2,1,2-1,1-1,3,1,1,7
-1783324,2026-12-31,SAUDI PRO LEAGUE,2025-11-21,Saudi Arabia - Saudi Pro League 2025/2026,Al Kholood,Al Hazem,1,2,1-2,1-1,3,1,2,7
-1771130,2026-12-31,CUP,2026-04-27,Egypt - Premier League Championship Round 2025/2026,Zamalek SC,ENPPI,0,0,0-0,0-0,0,0,X,6
-1771130,2026-12-31,CUP,2026-03-11,Egypt - 1. Division 2025/2026,ENPPI,Zamalek SC,1,0,1-0,0-1,1,0,1,4
-1771130,2026-12-31,CUP,2025-03-04,Egypt - Premier League 2024/2025,ENPPI,Zamalek SC,0,3,0-3,0-0,3,0,2,3
-1771130,2026-12-31,CUP,2024-08-05,Egypt - Premier League 2023/2024,Zamalek SC,ENPPI,4,2,4-2,0-2,6,1,1,6
-1771130,2026-12-31,CUP,2023-10-27,Egypt - Premier League 2023/2024,ENPPI,Zamalek SC,2,1,2-1,1-1,3,1,1,3
-1771130,2026-12-31,CUP,2023-03-12,Egypt - Premier League 2022/2023,Zamalek SC,ENPPI,0,2,0-2,1-0,2,0,2,2
-1771130,2026-12-31,CUP,2022-11-02,Egypt - Premier League 2022/2023,ENPPI,Zamalek SC,1,1,1-1,1-0,2,1,X,2
-1771130,2026-12-31,CUP,2022-05-10,Egypt - Premier League 2021/2022,Zamalek SC,ENPPI,0,2,0-2,1-0,2,0,2,2
-1771130,2026-12-31,CUP,2021-10-26,Egypt - Premier League 2021/2022,Zamalek SC,ENPPI,2,0,2-0,0-1,2,0,1,2
-1771130,2026-12-31,CUP,2021-05-14,Egypt - Premier League 2020/2021,Zamalek SC,ENPPI,3,1,3-1,1-3,4,1,1,4
-1771130,2026-12-31,CUP,2021-01-02,Egypt - Premier League 2020/2021,ENPPI,Zamalek SC,1,2,1-2,2-0,3,1,2,3
-1771130,2026-12-31,CUP,2020-08-30,Egypt - Division 1 2019/2020,Zamalek SC,ENPPI,1,0,1-0,0-0,1,0,1,1
-1771130,2026-12-31,CUP,2019-11-25,Egypt - Division 1 2019/2020,ENPPI,Zamalek SC,2,1,2-1,1-1,3,1,1,3
-1771130,2026-12-31,CUP,2019-02-17,Egypt - Division 1 2018/2019,Zamalek SC,ENPPI,2,1,2-1,0-2,3,1,1,3
-1771130,2026-12-31,CUP,2018-09-01,Egypt - Division 1 2018/2019,ENPPI,Zamalek SC,1,4,1-4,2-0,5,1,2,5
-1771130,2026-12-31,CUP,2018-01-31,Egypt - Division 1 2017/2018,ENPPI,Zamalek SC,0,0,0-0,0-0,0,0,X,0
-1771130,2026-12-31,CUP,2017-09-29,Egypt - Division 1 2017/2018,Zamalek SC,ENPPI,0,0,0-0,0-0,0,0,X,0
-1771130,2026-12-31,CUP,2017-04-10,Egypt - Division 1 2016/2017,Zamalek SC,ENPPI,0,2,0-2,1-0,2,0,2,2
-1771130,2026-12-31,CUP,2016-10-31,Egypt - Division 1 2016/2017,ENPPI,Zamalek SC,1,2,1-2,1-0,3,1,2,3
-1771130,2026-12-31,CUP,2016-05-26,Egypt - Division 1 2015/2016,Zamalek SC,ENPPI,1,0,1-0,0-0,1,0,1,1
-1771130,2026-12-31,CUP,2016-01-09,Egypt - Division 1 2015/2016,ENPPI,Zamalek SC,0,1,0-1,0-0,1,0,2,1
-1771130,2026-12-31,CUP,2015-02-08,Egypt - Division 1 2014/2015,Zamalek SC,ENPPI,1,1,1-1,1-1,2,1,X,2
-1771130,2026-12-31,CUP,2014-12-25,Egypt - Division 1 2014/2015,ENPPI,Zamalek SC,2,0,2-0,0-0,2,0,1,3
-1771130,2026-12-31,CUP,2012-01-27,Egypt - Division 1 2011/2012,ENPPI,Zamalek SC,2,1,2-1,0-0,3,1,1,3
-1771130,2026-12-31,CUP,2011-10-11,Egypt - FA Cup 2010/2011,Zamalek SC,ENPPI,1,2,1-2,0-0,3,1,2,3
-1771130,2026-12-31,CUP,2011-04-26,Egypt - Division 1 2010/2011,Zamalek SC,ENPPI,0,0,0-0,0-0,0,0,X,0
-1771130,2026-12-31,CUP,2010-08-23,Egypt - Division 1 2010/2011,ENPPI,Zamalek SC,3,1,3-1,1-1,4,1,1,4
-1771129,2026-12-31,CUP,2026-03-09,Egypt - 1. Division 2025/2026,National Bank SC,Pyramids FC,0,1,0-1,0-0,1,0,2,0
-1771129,2026-12-31,CUP,2025-12-09,Egypt - League Cup Grp. B 2025/2026,Pyramids FC,National Bank SC,1,6,1-6,5-0,7,1,2,7
-1771129,2026-12-31,CUP,2025-05-09,Egypt - Premier League Championship Group 2024/2025,National Bank SC,Pyramids FC,4,2,4-2,0-2,6,1,1,6
-1771129,2026-12-31,CUP,2025-03-28,Egypt - Fa Cup 2024/2025,Pyramids FC,National Bank SC,4,0,4-0,0-3,4,0,1,5
-1771129,2026-12-31,CUP,2024-11-22,Egypt - D1 Relegation P.off 2024/2025,Pyramids FC,National Bank SC,3,1,3-1,1-0,4,1,1,4
-1771129,2026-12-31,CUP,2024-04-24,Egypt - Premier League 2023/2024,Pyramids FC,National Bank SC,3,2,3-2,0-1,5,1,1,6
-1771129,2026-12-31,CUP,2023-09-25,Egypt - Premier League 2023/2024,National Bank SC,Pyramids FC,0,1,0-1,0-0,1,0,2,1
-1771129,2026-12-31,CUP,2023-07-03,Egypt - Fa Cup 2022/2023,National Bank SC,Pyramids FC,0,3,0-3,2-0,3,0,2,4
-1771129,2026-12-31,CUP,2023-03-13,Egypt - Premier League 2022/2023,National Bank SC,Pyramids FC,2,1,2-1,0-1,3,1,1,3
-1771129,2026-12-31,CUP,2022-11-27,Egypt - FA Cup 2021/2022,National Bank SC,Pyramids FC,0,1,0-1,1-0,1,0,2,2
-1771129,2026-12-31,CUP,2022-11-23,Egypt - Premier League 2022/2023,Pyramids FC,National Bank SC,2,0,2-0,0-0,2,0,1,3
-1771129,2026-12-31,CUP,2022-07-27,Egypt - Premier League 2021/2022,Pyramids FC,National Bank SC,1,0,1-0,0-0,1,0,1,1
-1771129,2026-12-31,CUP,2022-02-24,Egypt - Premier League 2021/2022,National Bank SC,Pyramids FC,0,1,0-1,0-0,1,0,2,1
-1771129,2026-12-31,CUP,2021-07-26,Egypt - Premier League 2020/2021,Pyramids FC,National Bank SC,1,1,1-1,0-0,2,1,X,2
-1771129,2026-12-31,CUP,2021-01-08,Egypt - Premier League 2020/2021,National Bank SC,Pyramids FC,0,0,0-0,0-0,0,0,X,0
-1783331,2026-12-31,PREMIER LEAGUE,2026-10-09,Wales - Premier League 2026/2027,Holywell Town,The New Saints,1,6,1-6,1-1,7,1,2,2
-1783331,2026-12-31,PREMIER LEAGUE,2015-09-29,Wales - League Cup 2015/2016,The New Saints,Holywell Town,7,1,7-1,1-3,8,1,1,8
-1783330,2026-12-31,PREMIER LEAGUE,2026-08-15,Wales - Premier League 2026/2027,Barry Town,Cardiff Metropolitan,1,0,1-0,0-0,1,0,1,1
-1783330,2026-12-31,PREMIER LEAGUE,2025-12-26,Wales - Premier League 2025/2026,Barry Town,Cardiff Metropolitan,1,0,1-0,0-1,1,0,1,1
-1783330,2026-12-31,PREMIER LEAGUE,2025-08-25,Wales - Premier League 2025/2026,Cardiff Metropolitan,Barry Town,1,1,1-1,0-0,2,1,X,2
-1783330,2026-12-31,PREMIER LEAGUE,2024-12-10,Wales - Faw Championship 2024/2025,Barry Town,Cardiff Metropolitan,2,1,2-1,1-0,3,1,1,3
-1783330,2026-12-31,PREMIER LEAGUE,2024-08-16,Wales - Faw Championship 2024/2025,Cardiff Metropolitan,Barry Town,1,1,1-1,0-1,2,1,X,2
-1783330,2026-12-31,PREMIER LEAGUE,2023-12-30,Wales - Premier League 2023/2024,Barry Town,Cardiff Metropolitan,0,0,0-0,0-0,0,0,X,0
-1783330,2026-12-31,PREMIER LEAGUE,2023-10-06,Wales - Premier League 2023/2024,Cardiff Metropolitan,Barry Town,2,1,2-1,0-0,3,1,1,3
-1783330,2026-12-31,PREMIER LEAGUE,2022-04-05,Wales - Premier League Relegation Group 2021/2022,Barry Town,Cardiff Metropolitan,1,0,1-0,0-1,1,0,1,1
-1783330,2026-12-31,PREMIER LEAGUE,2022-03-15,Wales - Premier League Relegation Group 2021/2022,Cardiff Metropolitan,Barry Town,1,1,1-1,1-1,2,1,X,2
-1783330,2026-12-31,PREMIER LEAGUE,2022-01-25,Wales - Faw Championship 2021/2022,Cardiff Metropolitan,Barry Town,2,0,2-0,0-0,2,0,1,2
-1783330,2026-12-31,PREMIER LEAGUE,2021-10-12,Wales - Faw Championship 2021/2022,Barry Town,Cardiff Metropolitan,0,1,0-1,0-0,1,0,2,1
-1783330,2026-12-31,PREMIER LEAGUE,2021-04-02,Wales - Premier League 2020/2021,Cardiff Metropolitan,Barry Town,1,2,1-2,0-0,3,1,2,3
-1783330,2026-12-31,PREMIER LEAGUE,2020-10-06,Wales - Premier League 2020/2021,Barry Town,Cardiff Metropolitan,1,0,1-0,0-0,1,0,1,1
-1783330,2026-12-31,PREMIER LEAGUE,2019-12-30,Wales - Welsh Premier League 2019/2020,Cardiff Metropolitan,Barry Town,0,1,0-1,0-0,1,0,2,1
-1783330,2026-12-31,PREMIER LEAGUE,2019-12-26,Wales - Welsh Premier League 2019/2020,Barry Town,Cardiff Metropolitan,1,1,1-1,1-1,2,1,X,2
-1783330,2026-12-31,PREMIER LEAGUE,2018-05-12,Wales - Europa League P.Off SF 2017/2018,Cardiff Metropolitan,Barry Town,4,1,4-1,0-3,5,1,1,5
-1783330,2026-12-31,PREMIER LEAGUE,2017-10-24,Wales - League Cup 2017/2018,Barry Town,Cardiff Metropolitan,0,2,0-2,1-0,2,0,2,2
-1783329,2026-12-31,PREMIER LEAGUE,2026-09-15,Wales - Premier League 2026/2027,FC Nomads of Connahs,Airbus UK Broughton,3,0,3-0,0-0,3,0,1,3
-1783336,2026-12-31,TACA DE PORTUGAL,2026-12-27,Portugal - Liga Portugal 2 2026/2027,Felgueiras,Academica,2,1,2-1,1-1,3,1,1,2
-1783336,2026-12-31,TACA DE PORTUGAL,2026-12-14,Portugal - Liga Portugal 2 2026/2027,Felgueiras,Torreense,1,1,1-1,1-1,2,1,X,2
-1783336,2026-12-31,TACA DE PORTUGAL,2026-12-06,Portugal - Liga Portugal 2 2026/2027,Portimonense,Felgueiras,0,0,0-0,0-0,0,0,X,2
-1783336,2026-12-31,TACA DE PORTUGAL,2026-11-29,Portugal - Liga Portugal 2 2026/2027,Felgueiras,FC Porto B,3,3,3-3,1-2,6,1,X,4
-1783336,2026-12-31,TACA DE PORTUGAL,2026-11-21,Portugal - Taca De Portugal 2026/2027,Estoril,Felgueiras,2,3,2-3,1-0,5,1,2,0
-1783336,2026-12-31,TACA DE PORTUGAL,2026-11-15,Portugal - Liga Portugal 2 2026/2027,Amarante,Felgueiras,1,1,1-1,0-0,2,1,X,10
-1783336,2026-12-31,TACA DE PORTUGAL,2026-11-07,Portugal - Liga Portugal 2 2026/2027,Felgueiras,Leixoes,3,3,3-3,1-2,6,1,X,4
-1783336,2026-12-31,TACA DE PORTUGAL,2026-11-01,Portugal - Liga Portugal 2 2026/2027,Tondela,Felgueiras,3,2,3-2,1-2,5,1,1,8
-1783336,2026-12-31,TACA DE PORTUGAL,2026-10-25,Portugal - Liga Portugal 2 2026/2027,Felgueiras,Lusitania Lourosa,2,2,2-2,2-1,4,1,X,8
-1783336,2026-12-31,TACA DE PORTUGAL,2026-10-18,Portugal - Taca De Portugal 2026/2027,Felgueiras,Fafe,1,0,1-0,0-0,1,0,1,0
-1783547,2026-12-31,LIGA ALEF SOUTH,2026-12-25,Israel - Liga Alef South 2026/2027,Holon Yermiyahu,Ironi Beit Shemesh,1,1,1-1,0-0,2,1,X,0
-1783547,2026-12-31,LIGA ALEF SOUTH,2026-12-18,Israel - Liga Alef South 2026/2027,Ironi Beit Shemesh,Hapoel Hadera,2,2,2-2,0-0,4,1,X,0
-1783547,2026-12-31,LIGA ALEF SOUTH,2026-12-15,Israel - Liga Alef South 2026/2027,Hapoel Nir Ramat Hasharon,Ironi Beit Shemesh,2,0,2-0,0-0,2,0,1,0
-1783547,2026-12-31,LIGA ALEF SOUTH,2026-12-10,Israel - Liga Alef South 2026/2027,Jerusalem FC,Ironi Beit Shemesh,1,2,1-2,0-0,3,1,2,0
-1783547,2026-12-31,LIGA ALEF SOUTH,2026-12-04,Israel - Liga Alef South 2026/2027,Ironi Beit Shemesh,Hapoel Herzelia Fc,1,1,1-1,0-0,2,1,X,0
-1783547,2026-12-31,LIGA ALEF SOUTH,2026-11-27,Israel - Liga Alef South 2026/2027,Dimona,Ironi Beit Shemesh,0,1,0-1,0-0,1,0,2,0
-1783547,2026-12-31,LIGA ALEF SOUTH,2026-11-06,Israel - Liga Alef South 2026/2027,Ironi Beit Shemesh,Hapoel Azor,1,0,1-0,0-0,1,0,1,0
-1783547,2026-12-31,LIGA ALEF SOUTH,2026-10-30,Israel - Liga Alef South 2026/2027,Maccabi Ironi Sderot,Ironi Beit Shemesh,1,0,1-0,0-0,1,0,1,0
-1783547,2026-12-31,LIGA ALEF SOUTH,2026-10-23,Israel - Liga Alef South 2026/2027,Ironi Beit Shemesh,Hapoel Mahane Yehuda,5,0,5-0,0-0,5,0,1,0
-1783547,2026-12-31,LIGA ALEF SOUTH,2026-10-18,Israel - Liga Alef South 2026/2027,Maccabi Ironi Kiryat Malakhi,Ironi Beit Shemesh,3,3,3-3,0-0,6,1,X,0
+1783344,2027-01-01,PREMIER LEAGUE,2026-01-26,England - Premier League 2025/2026,Everton,Leeds,1,1,1-1,1-0,2,1,X,1
+1783344,2027-01-01,PREMIER LEAGUE,2025-08-18,England - Premier League 2025/2026,Leeds,Everton,1,0,1-0,0-0,1,0,1,3
+1783344,2027-01-01,PREMIER LEAGUE,2023-02-18,England - Premier League 2022/2023,Everton,Leeds,1,0,1-0,0-0,1,0,1,6
+1783344,2027-01-01,PREMIER LEAGUE,2022-08-30,England - Premier League 2022/2023,Leeds,Everton,1,1,1-1,1-0,2,1,X,8
+1783344,2027-01-01,PREMIER LEAGUE,2022-02-12,England - U18 Premier League 2021/2022,Everton,Leeds,3,0,3-0,0-2,3,0,1,5
+1783344,2027-01-01,PREMIER LEAGUE,2021-08-21,England - U18 Premier League 2021/2022,Leeds,Everton,2,2,2-2,1-1,4,1,X,10
+1783344,2027-01-01,PREMIER LEAGUE,2021-02-03,England - U18 Premier League 2020/2021,Leeds,Everton,1,2,1-2,2-0,3,1,2,8
+1783344,2027-01-01,PREMIER LEAGUE,2020-11-28,England - U18 Premier League 2020/2021,Everton,Leeds,0,1,0-1,0-0,1,0,2,4
+1783344,2027-01-01,PREMIER LEAGUE,2015-08-01,Friendly Games - Friendly 2015/2016,Leeds,Everton,2,0,2-0,0-0,2,0,1,2
+1783344,2027-01-01,PREMIER LEAGUE,2012-09-25,England - League Cup 2012/2013,Leeds,Everton,2,1,2-1,0-1,3,1,1,3
+1783344,2027-01-01,PREMIER LEAGUE,2004-04-13,England - Premier League 2003/2004,Leeds,Everton,1,1,1-1,1-0,2,1,X,2
+1783344,2027-01-01,PREMIER LEAGUE,2003-09-28,England - Premier League 2003/2004,Everton,Leeds,4,0,4-0,0-3,4,0,1,4
+1783344,2027-01-01,PREMIER LEAGUE,2003-02-01,England - Premier League 2002/2003,Everton,Leeds,2,0,2-0,0-0,2,0,1,2
+1783344,2027-01-01,PREMIER LEAGUE,2002-11-03,England - Premier League 2002/2003,Leeds,Everton,0,1,0-1,0-0,1,0,2,1
+1783344,2027-01-01,PREMIER LEAGUE,2002-03-03,England - Premier League 2001/2002,Everton,Leeds,0,0,0-0,0-0,0,0,X,1
+1783344,2027-01-01,PREMIER LEAGUE,2001-12-19,England - Premier League 2001/2002,Leeds,Everton,3,2,3-2,0-2,5,1,1,5
+1783344,2027-01-01,PREMIER LEAGUE,2001-02-07,England - Premier League 2000/2001,Everton,Leeds,2,2,2-2,0-1,4,1,X,4
+1783344,2027-01-01,PREMIER LEAGUE,2000-08-19,England - Premier League 2000/2001,Leeds,Everton,2,0,2-0,0-2,2,0,1,2
+1783344,2027-01-01,PREMIER LEAGUE,2000-05-08,England - Premier League 1999/2000,Leeds,Everton,1,1,1-1,0-1,2,1,X,2
+1783344,2027-01-01,PREMIER LEAGUE,1999-10-24,England - Premier League 1999/2000,Everton,Leeds,4,4,4-4,2-3,8,1,X,8
+1783344,2027-01-01,PREMIER LEAGUE,1999-02-20,England - Premier League 1998/1999,Leeds,Everton,1,0,1-0,0-0,1,0,1,1
+1783344,2027-01-01,PREMIER LEAGUE,1998-09-12,England - Premier League 1998/1999,Everton,Leeds,0,0,0-0,0-0,0,0,X,0
+1783344,2027-01-01,PREMIER LEAGUE,1998-04-10,England - Premier League 1997/1998,Everton,Leeds,2,0,2-0,0-2,2,0,1,2
+1783344,2027-01-01,PREMIER LEAGUE,1997-12-05,England - Premier League 1997/1998,Leeds,Everton,0,0,0-0,0-0,0,0,X,0
+1783344,2027-01-01,PREMIER LEAGUE,1997-03-07,England - Premier League 1996/1997,Leeds,Everton,1,0,1-0,0-1,1,0,1,1
+1783344,2027-01-01,PREMIER LEAGUE,1996-12-20,England - Premier League 1996/1997,Everton,Leeds,0,0,0-0,0-0,0,0,X,0
+1783344,2027-01-01,PREMIER LEAGUE,1996-03-16,England - Premier League 1995/1996,Leeds,Everton,2,2,2-2,1-2,4,1,X,4
+1783344,2027-01-01,PREMIER LEAGUE,1995-12-29,England - Premier League 1995/1996,Everton,Leeds,2,0,2-0,0-1,2,0,1,2
+1783344,2027-01-01,PREMIER LEAGUE,1995-02-21,England - Premier League 1994/1995,Leeds,Everton,1,0,1-0,0-1,1,0,1,1
+1783344,2027-01-01,PREMIER LEAGUE,1994-12-03,England - Premier League 1994/1995,Everton,Leeds,3,0,3-0,0-3,3,0,1,3
+1783344,2027-01-01,PREMIER LEAGUE,1994-04-29,England - Premier League 1993/1994,Leeds,Everton,3,0,3-0,0-3,3,0,1,3
+1783344,2027-01-01,PREMIER LEAGUE,1993-11-22,England - Premier League 1993/1994,Everton,Leeds,1,1,1-1,1-1,2,1,X,2
+1771126,2027-01-01,CUP,2025-10-29,Egypt - 1. Division 2025/2026,Petrojet,Al Ahly Cairo,1,1,1-1,1-1,2,1,X,2
+1771126,2027-01-01,CUP,2025-04-30,Egypt - Premier League Championship Group 2024/2025,Petrojet,Al Ahly Cairo,2,3,2-3,2-2,5,1,2,5
+1771126,2027-01-01,CUP,2025-02-06,Egypt - D1 Relegation P.off 2024/2025,Al Ahly Cairo,Petrojet,2,1,2-1,0-1,3,1,1,3
+1771126,2027-01-01,CUP,2022-07-02,Egypt - FA Cup 2020/2021,Al Ahly Cairo,Petrojet,2,0,2-0,0-1,2,0,1,2
+1771126,2027-01-01,CUP,2019-03-04,Egypt - Division 1 2018/2019,Al Ahly Cairo,Petrojet,4,0,4-0,0-2,4,0,1,4
+1771126,2027-01-01,CUP,2018-12-01,Egypt - Division 1 2018/2019,Petrojet,Al Ahly Cairo,0,1,0-1,1-0,1,0,2,1
+1771126,2027-01-01,CUP,2018-04-22,Egypt - Division 1 2017/2018,Petrojet,Al Ahly Cairo,1,2,1-2,1-0,3,1,2,3
+1771126,2027-01-01,CUP,2017-12-29,Egypt - Division 1 2017/2018,Al Ahly Cairo,Petrojet,3,0,3-0,0-0,3,0,1,3
+1771126,2027-01-01,CUP,2017-04-06,Egypt - Division 1 2016/2017,Al Ahly Cairo,Petrojet,2,0,2-0,0-1,2,0,1,2
+1771126,2027-01-01,CUP,2016-10-25,Egypt - Division 1 2016/2017,Petrojet,Al Ahly Cairo,0,0,0-0,0-0,0,0,X,0
+1771126,2027-01-01,CUP,2016-03-02,Egypt - Division 1 2015/2016,Al Ahly Cairo,Petrojet,2,0,2-0,0-0,2,0,1,2
+1771126,2027-01-01,CUP,2015-11-01,Egypt - Division 1 2015/2016,Petrojet,Al Ahly Cairo,0,1,0-1,0-0,1,0,2,1
+1771126,2027-01-01,CUP,2015-09-16,Egypt - FA Cup 2014/2015,Al Ahly Cairo,Petrojet,3,1,3-1,1-1,4,1,1,4
+1771126,2027-01-01,CUP,2015-06-23,Egypt - Division 1 2014/2015,Petrojet,Al Ahly Cairo,1,2,1-2,1-1,3,1,2,3
+1771126,2027-01-01,CUP,2015-01-20,Egypt - Division 1 2014/2015,Al Ahly Cairo,Petrojet,1,1,1-1,0-1,2,1,X,2
+1771126,2027-01-01,CUP,2014-07-02,Egypt - Play Off Round 2013/2014,Al Ahly Cairo,Petrojet,4,0,4-0,0-0,4,0,1,4
+1771126,2027-01-01,CUP,2011-10-18,Egypt - Division 1 2011/2012,Petrojet,Al Ahly Cairo,2,2,2-2,2-1,4,1,X,4
+1771126,2027-01-01,CUP,2011-06-10,Egypt - Division 1 2010/2011,Al Ahly Cairo,Petrojet,2,0,2-0,0-1,2,0,1,3
+1771126,2027-01-01,CUP,2010-10-27,Egypt - Division 1 2010/2011,Petrojet,Al Ahly Cairo,0,1,0-1,1-0,1,0,2,1
+1783372,2027-01-01,CHAMPIONSHIP,2026-12-12,England - Championship 2026/2027,Stoke City,West Brom,1,0,1-0,0-1,1,0,1,1
+1783372,2027-01-01,CHAMPIONSHIP,2026-02-07,England - Championship 2025/2026,West Brom,Stoke City,0,0,0-0,0-0,0,0,X,2
+1783372,2027-01-01,CHAMPIONSHIP,2025-08-30,England - Championship 2025/2026,Stoke City,West Brom,0,1,0-1,0-0,1,0,2,4
+1783372,2027-01-01,CHAMPIONSHIP,2025-01-18,England - Championship 2024/2025,West Brom,Stoke City,1,1,1-1,1-0,2,1,X,4
+1783372,2027-01-01,CHAMPIONSHIP,2024-08-24,England - Championship 2024/2025,Stoke City,West Brom,1,2,1-2,2-1,3,1,2,8
+1783372,2027-01-01,CHAMPIONSHIP,2024-04-06,England - Championship 2023/2024,Stoke City,West Brom,2,2,2-2,1-0,4,1,X,8
+1783372,2027-01-01,CHAMPIONSHIP,2023-12-17,England - Championship 2023/2024,West Brom,Stoke City,1,1,1-1,1-1,2,1,X,6
+1783372,2027-01-01,CHAMPIONSHIP,2023-08-08,England - League Cup 2023/2024,Stoke City,West Brom,2,1,2-1,0-1,3,1,1,3
+1783372,2027-01-01,CHAMPIONSHIP,2023-04-15,England - Championship 2022/2023,Stoke City,West Brom,1,2,1-2,0-1,3,1,2,11
+1783372,2027-01-01,CHAMPIONSHIP,2022-11-12,England - Championship 2022/2023,West Brom,Stoke City,2,0,2-0,0-1,2,0,1,6
+1783372,2027-01-01,CHAMPIONSHIP,2022-04-09,England - Championship 2021/2022,West Brom,Stoke City,1,3,1-3,1-0,4,1,2,4
+1783372,2027-01-01,CHAMPIONSHIP,2021-10-01,England - Championship 2021/2022,Stoke City,West Brom,1,0,1-0,0-0,1,0,1,5
+1783372,2027-01-01,CHAMPIONSHIP,2020-01-20,England - Championship 2019/2020,West Brom,Stoke City,0,1,0-1,1-0,1,0,2,5
+1783372,2027-01-01,CHAMPIONSHIP,2019-11-04,England - Championship 2019/2020,Stoke City,West Brom,0,2,0-2,1-0,2,0,2,5
+1783372,2027-01-01,CHAMPIONSHIP,2019-02-09,England - Championship 2018/2019,Stoke City,West Brom,0,1,0-1,1-0,1,0,2,4
+1783372,2027-01-01,CHAMPIONSHIP,2018-09-01,England - Championship 2018/2019,West Brom,Stoke City,2,1,2-1,0-1,3,1,1,7
+1783372,2027-01-01,CHAMPIONSHIP,2017-12-23,England - Womens Super League 2017/2018,Stoke City,West Brom,3,1,3-1,0-2,4,1,1,5
+1783372,2027-01-01,CHAMPIONSHIP,2017-08-27,England - Womens Super League 2017/2018,West Brom,Stoke City,1,1,1-1,0-0,2,1,X,6
+1783372,2027-01-01,CHAMPIONSHIP,2017-02-04,England - Premier League 2016/2017,West Brom,Stoke City,1,0,1-0,0-1,1,0,1,5
+1783372,2027-01-01,CHAMPIONSHIP,2016-09-24,England - Premier League 2016/2017,Stoke City,West Brom,1,1,1-1,0-0,2,1,X,9
+1783372,2027-01-01,CHAMPIONSHIP,2016-01-02,England - Premier League 2015/2016,West Brom,Stoke City,2,1,2-1,0-0,3,1,1,6
+1783372,2027-01-01,CHAMPIONSHIP,2015-08-29,England - Premier League 2015/2016,Stoke City,West Brom,0,1,0-1,1-0,1,0,2,8
+1783372,2027-01-01,CHAMPIONSHIP,2015-03-14,England - Premier League 2014/2015,West Brom,Stoke City,1,0,1-0,0-1,1,0,1,4
+1783372,2027-01-01,CHAMPIONSHIP,2014-12-28,England - Premier League 2014/2015,Stoke City,West Brom,2,0,2-0,0-0,2,0,1,4
+1783372,2027-01-01,CHAMPIONSHIP,2014-05-11,England - Premier League 2013/2014,West Brom,Stoke City,1,2,1-2,1-0,3,1,2,3
+1783372,2027-01-01,CHAMPIONSHIP,2013-10-19,England - Premier League 2013/2014,Stoke City,West Brom,0,0,0-0,0-0,0,0,X,1
+1783372,2027-01-01,CHAMPIONSHIP,2013-03-16,England - Premier League 2012/2013,Stoke City,West Brom,0,0,0-0,0-0,0,0,X,4
+1783372,2027-01-01,CHAMPIONSHIP,2012-12-01,England - Premier League 2012/2013,West Brom,Stoke City,0,1,0-1,0-0,1,0,2,4
+1783372,2027-01-01,CHAMPIONSHIP,2012-01-21,England - Premier League 2011/2012,Stoke City,West Brom,1,2,1-2,1-0,3,1,2,3
+1783372,2027-01-01,CHAMPIONSHIP,2011-08-28,England - Premier League 2011/2012,West Brom,Stoke City,0,1,0-1,0-0,1,0,2,1
+1783372,2027-01-01,CHAMPIONSHIP,2011-02-28,England - Premier League 2010/2011,Stoke City,West Brom,1,1,1-1,0-0,2,1,X,6
+1783372,2027-01-01,CHAMPIONSHIP,2010-11-20,England - Premier League 2010/2011,West Brom,Stoke City,0,3,0-3,0-0,3,0,2,3
+1783372,2027-01-01,CHAMPIONSHIP,2009-04-04,England - Premier League 2008/2009,West Brom,Stoke City,0,2,0-2,1-0,2,0,2,2
+1783372,2027-01-01,CHAMPIONSHIP,2008-11-22,England - Premier League 2008/2009,Stoke City,West Brom,1,0,1-0,0-0,1,0,1,1
+1783372,2027-01-01,CHAMPIONSHIP,2007-12-22,England - Championship 2007/2008,Stoke City,West Brom,3,1,3-1,0-2,4,1,1,4
+1783372,2027-01-01,CHAMPIONSHIP,2007-10-03,England - Championship 2007/2008,West Brom,Stoke City,1,1,1-1,1-0,2,1,X,2
+1783372,2027-01-01,CHAMPIONSHIP,2007-04-07,England - Championship 2006/2007,West Brom,Stoke City,1,3,1-3,3-0,4,1,2,4
+1783372,2027-01-01,CHAMPIONSHIP,2006-11-25,England - Championship 2006/2007,Stoke City,West Brom,1,0,1-0,0-1,1,0,1,1
+1783372,2027-01-01,CHAMPIONSHIP,2004-05-04,England - Championship 2003/2004,Stoke City,West Brom,4,1,4-1,0-1,5,1,1,6
+1783372,2027-01-01,CHAMPIONSHIP,2003-09-27,England - Championship 2003/2004,West Brom,Stoke City,1,0,1-0,0-0,1,0,1,4
+1783372,2027-01-01,CHAMPIONSHIP,1997-12-27,England - Championship 1997/1998,West Brom,Stoke City,1,1,1-1,1-1,2,1,X,2
+1783372,2027-01-01,CHAMPIONSHIP,1997-09-02,England - Championship 1997/1998,Stoke City,West Brom,0,0,0-0,0-0,0,0,X,0
+1783372,2027-01-01,CHAMPIONSHIP,1997-05-03,England - Championship 1996/1997,Stoke City,West Brom,2,1,2-1,1-2,3,1,1,3
+1783372,2027-01-01,CHAMPIONSHIP,1996-10-15,England - Championship 1996/1997,West Brom,Stoke City,0,2,0-2,2-0,2,0,2,2
+1783372,2027-01-01,CHAMPIONSHIP,1995-12-08,England - Championship 1995/1996,West Brom,Stoke City,0,1,0-1,1-0,1,0,2,1
+1783372,2027-01-01,CHAMPIONSHIP,1995-09-23,England - Championship 1995/1996,Stoke City,West Brom,2,1,2-1,1-2,3,1,1,3
+1783372,2027-01-01,CHAMPIONSHIP,1995-02-24,England - Championship 1994/1995,West Brom,Stoke City,1,3,1-3,3-1,4,1,2,4
+1783372,2027-01-01,CHAMPIONSHIP,1994-10-01,England - Championship 1994/1995,Stoke City,West Brom,4,1,4-1,1-4,5,1,1,5
+1783372,2027-01-01,CHAMPIONSHIP,1994-03-04,England - Championship 1993/1994,West Brom,Stoke City,0,0,0-0,0-0,0,0,X,0
+1783372,2027-01-01,CHAMPIONSHIP,1993-08-27,England - Championship 1993/1994,Stoke City,West Brom,1,0,1-0,0-1,1,0,1,1
+1783364,2027-01-01,CHAMPIONSHIP,2026-12-12,England - Championship 2026/2027,Portsmouth,Birmingham,0,1,0-1,0-0,1,0,2,4
+1783364,2027-01-01,CHAMPIONSHIP,2026-05-02,England - Championship 2025/2026,Portsmouth,Birmingham,1,1,1-1,1-1,2,1,X,6
+1783364,2027-01-01,CHAMPIONSHIP,2025-11-01,England - Championship 2025/2026,Birmingham,Portsmouth,4,0,4-0,1-1,4,0,1,7
+1783364,2027-01-01,CHAMPIONSHIP,2019-08-06,England - League Cup 2019/2020,Portsmouth,Birmingham,3,0,3-0,0-2,3,0,1,3
+1783364,2027-01-01,CHAMPIONSHIP,2012-03-20,England - Championship 2011/2012,Portsmouth,Birmingham,4,1,4-1,1-0,5,1,1,6
+1783364,2027-01-01,CHAMPIONSHIP,2012-02-07,England - Championship 2011/2012,Birmingham,Portsmouth,1,0,1-0,0-0,1,0,1,1
+1783364,2027-01-01,CHAMPIONSHIP,2010-03-09,England - Premier League 2009/2010,Portsmouth,Birmingham,1,2,1-2,2-0,3,1,2,6
+1783364,2027-01-01,CHAMPIONSHIP,2010-03-06,England - FA Cup 2009/2010,Portsmouth,Birmingham,2,0,2-0,0-0,2,0,1,2
+1783364,2027-01-01,CHAMPIONSHIP,2009-08-19,England - Premier League 2009/2010,Birmingham,Portsmouth,1,0,1-0,0-0,1,0,1,1
+1783364,2027-01-01,CHAMPIONSHIP,2008-03-12,England - Premier League 2007/2008,Portsmouth,Birmingham,4,2,4-2,2-2,6,1,1,6
+1783364,2027-01-01,CHAMPIONSHIP,2007-11-24,England - Premier League 2007/2008,Birmingham,Portsmouth,0,2,0-2,1-0,2,0,2,2
+1783364,2027-01-01,CHAMPIONSHIP,2006-01-21,England - Premier League 2005/2006,Birmingham,Portsmouth,5,0,5-0,0-2,5,0,1,5
+1783364,2027-01-01,CHAMPIONSHIP,2005-09-17,England - Premier League 2005/2006,Portsmouth,Birmingham,1,1,1-1,1-1,2,1,X,3
+1783364,2027-01-01,CHAMPIONSHIP,2005-04-16,England - Premier League 2004/2005,Birmingham,Portsmouth,0,0,0-0,0-0,0,0,X,0
+1783364,2027-01-01,CHAMPIONSHIP,2004-08-14,England - Premier League 2004/2005,Portsmouth,Birmingham,1,1,1-1,1-1,2,1,X,2
+1783364,2027-01-01,CHAMPIONSHIP,2004-04-12,England - Premier League 2003/2004,Portsmouth,Birmingham,3,1,3-1,0-1,4,1,1,5
+1783364,2027-01-01,CHAMPIONSHIP,2003-09-27,England - Premier League 2003/2004,Birmingham,Portsmouth,2,0,2-0,0-1,2,0,1,2
+1783364,2027-01-01,CHAMPIONSHIP,2002-04-07,England - Championship 2001/2002,Birmingham,Portsmouth,1,1,1-1,0-1,2,1,X,2
+1783364,2027-01-01,CHAMPIONSHIP,2001-10-30,England - Championship 2001/2002,Portsmouth,Birmingham,1,1,1-1,1-1,2,1,X,2
+1783364,2027-01-01,CHAMPIONSHIP,2001-04-16,England - Championship 2000/2001,Birmingham,Portsmouth,0,0,0-0,0-0,0,0,X,0
+1783364,2027-01-01,CHAMPIONSHIP,2000-10-28,England - Championship 2000/2001,Portsmouth,Birmingham,1,1,1-1,0-1,2,1,X,2
+1783364,2027-01-01,CHAMPIONSHIP,2000-03-07,England - Championship 1999/2000,Birmingham,Portsmouth,1,0,1-0,0-0,1,0,1,1
+1783364,2027-01-01,CHAMPIONSHIP,1999-11-06,England - Championship 1999/2000,Portsmouth,Birmingham,2,2,2-2,0-1,4,1,X,4
+1783364,2027-01-01,CHAMPIONSHIP,1999-03-06,England - Championship 1998/1999,Birmingham,Portsmouth,4,1,4-1,1-1,5,1,1,5
+1783364,2027-01-01,CHAMPIONSHIP,1998-09-29,England - Championship 1998/1999,Portsmouth,Birmingham,0,1,0-1,0-0,1,0,2,1
+1783364,2027-01-01,CHAMPIONSHIP,1998-04-03,England - Championship 1997/1998,Portsmouth,Birmingham,1,1,1-1,1-1,2,1,X,2
+1783364,2027-01-01,CHAMPIONSHIP,1997-11-28,England - Championship 1997/1998,Birmingham,Portsmouth,2,1,2-1,1-2,3,1,1,3
+1783364,2027-01-01,CHAMPIONSHIP,1997-02-07,England - Championship 1996/1997,Birmingham,Portsmouth,0,3,0-3,3-0,3,0,2,3
+1783364,2027-01-01,CHAMPIONSHIP,1996-10-28,England - Championship 1996/1997,Portsmouth,Birmingham,1,1,1-1,1-1,2,1,X,2
+1783364,2027-01-01,CHAMPIONSHIP,1996-04-01,England - Championship 1995/1996,Birmingham,Portsmouth,2,0,2-0,0-2,2,0,1,2
+1783364,2027-01-01,CHAMPIONSHIP,1995-10-13,England - Championship 1995/1996,Portsmouth,Birmingham,0,1,0-1,1-0,1,0,2,1
+1783364,2027-01-01,CHAMPIONSHIP,1994-04-22,England - Championship 1993/1994,Portsmouth,Birmingham,0,2,0-2,2-0,2,0,2,2
+1783364,2027-01-01,CHAMPIONSHIP,1993-11-19,England - Championship 1993/1994,Birmingham,Portsmouth,0,1,0-1,1-0,1,0,2,1
+1783371,2027-01-01,CHAMPIONSHIP,2026-12-12,England - Championship 2026/2027,QPR,Watford,3,2,3-2,1-2,5,1,1,3
+1783371,2027-01-01,CHAMPIONSHIP,2026-04-03,England - Championship 2025/2026,QPR,Watford,2,1,2-1,0-1,3,1,1,13
+1783371,2027-01-01,CHAMPIONSHIP,2025-08-16,England - Championship 2025/2026,Watford,QPR,2,1,2-1,2-2,3,1,1,7
+1783371,2027-01-01,CHAMPIONSHIP,2025-01-01,England - Championship 2024/2025,QPR,Watford,3,1,3-1,0-2,4,1,1,12
+1783371,2027-01-01,CHAMPIONSHIP,2024-11-30,England - Championship 2024/2025,Watford,QPR,0,0,0-0,0-0,0,0,X,5
+1783371,2027-01-01,CHAMPIONSHIP,2024-01-14,England - Championship 2023/2024,QPR,Watford,1,2,1-2,0-0,3,1,2,9
+1783371,2027-01-01,CHAMPIONSHIP,2023-08-05,England - Championship 2023/2024,Watford,QPR,4,0,4-0,0-4,4,0,1,7
+1783371,2027-01-01,CHAMPIONSHIP,2023-08-05,England - Championship 2023/2024,QPR,Watford,0,10,0-10,10-0,10,0,2,13
+1783371,2027-01-01,CHAMPIONSHIP,2023-03-11,England - Championship 2022/2023,QPR,Watford,1,0,1-0,0-1,1,0,1,5
+1783371,2027-01-01,CHAMPIONSHIP,2022-08-27,England - Championship 2022/2023,Watford,QPR,2,3,2-3,2-1,5,1,2,12
+1783371,2027-01-01,CHAMPIONSHIP,2021-02-01,England - Championship 2020/2021,Watford,QPR,1,2,1-2,0-0,3,1,2,6
+1783371,2027-01-01,CHAMPIONSHIP,2020-11-21,England - Championship 2020/2021,QPR,Watford,1,1,1-1,1-0,2,1,X,5
+1783371,2027-01-01,CHAMPIONSHIP,2019-07-27,Friendly Games - Friendly Clubs 2019/2020,QPR,Watford,0,1,0-1,1-0,1,0,2,1
+1783371,2027-01-01,CHAMPIONSHIP,2019-02-15,England - FA Cup 2018/2019,QPR,Watford,0,1,0-1,1-0,1,0,2,5
+1783371,2027-01-01,CHAMPIONSHIP,2016-07-30,Friendly Games - Friendly 2016/2017,QPR,Watford,2,0,2-0,0-1,2,0,1,2
+1783371,2027-01-01,CHAMPIONSHIP,2014-04-21,England - Championship 2013/2014,QPR,Watford,2,1,2-1,0-0,3,1,1,7
+1783371,2027-01-01,CHAMPIONSHIP,2013-12-29,England - Championship 2013/2014,Watford,QPR,0,0,0-0,0-0,0,0,X,4
+1783371,2027-01-01,CHAMPIONSHIP,2011-04-30,England - Championship 2010/2011,Watford,QPR,0,2,0-2,0-0,2,0,2,2
+1783371,2027-01-01,CHAMPIONSHIP,2010-12-10,England - Championship 2010/2011,QPR,Watford,1,3,1-3,2-0,4,1,2,4
+1783371,2027-01-01,CHAMPIONSHIP,2010-04-20,England - Championship 2009/2010,QPR,Watford,1,0,1-0,0-1,1,0,1,1
+1783371,2027-01-01,CHAMPIONSHIP,2009-12-07,England - Championship 2009/2010,Watford,QPR,3,1,3-1,1-1,4,1,1,4
+1783371,2027-01-01,CHAMPIONSHIP,2008-12-28,England - Championship 2008/2009,QPR,Watford,0,0,0-0,0-0,0,0,X,0
+1783371,2027-01-01,CHAMPIONSHIP,2008-11-22,England - Championship 2008/2009,Watford,QPR,3,0,3-0,0-3,3,0,1,4
+1783371,2027-01-01,CHAMPIONSHIP,2007-12-29,England - Championship 2007/2008,Watford,QPR,2,4,2-4,3-0,6,1,2,6
+1783371,2027-01-01,CHAMPIONSHIP,2007-09-22,England - Championship 2007/2008,QPR,Watford,1,1,1-1,0-0,2,1,X,3
+1783371,2027-01-01,CHAMPIONSHIP,2006-04-22,England - Championship 2005/2006,QPR,Watford,1,2,1-2,1-1,3,1,2,4
+1783371,2027-01-01,CHAMPIONSHIP,2005-11-01,England - Championship 2005/2006,Watford,QPR,3,1,3-1,0-1,4,1,1,4
+1783371,2027-01-01,CHAMPIONSHIP,2005-03-12,England - Championship 2004/2005,QPR,Watford,3,1,3-1,0-2,4,1,1,5
+1783371,2027-01-01,CHAMPIONSHIP,2004-08-09,England - Championship 2004/2005,Watford,QPR,3,0,3-0,0-2,3,0,1,3
+1783371,2027-01-01,CHAMPIONSHIP,2001-03-07,England - Championship 2000/2001,QPR,Watford,1,1,1-1,0-0,2,1,X,2
+1783371,2027-01-01,CHAMPIONSHIP,2000-10-14,England - Championship 2000/2001,Watford,QPR,3,1,3-1,0-2,4,1,1,4
+1783371,2027-01-01,CHAMPIONSHIP,1999-02-20,England - Championship 1998/1999,QPR,Watford,1,2,1-2,1-1,3,1,2,3
+1783371,2027-01-01,CHAMPIONSHIP,1998-09-12,England - Championship 1998/1999,Watford,QPR,2,1,2-1,0-1,3,1,1,3
+1783365,2027-01-01,CHAMPIONSHIP,2026-12-12,England - Championship 2026/2027,West Ham,Bristol City,2,0,2-0,0-0,2,0,1,2
+1783365,2027-01-01,CHAMPIONSHIP,2024-01-16,England - Fa Cup 2023/2024,Bristol City,West Ham,1,0,1-0,0-1,1,0,1,5
+1783365,2027-01-01,CHAMPIONSHIP,2024-01-07,England - Fa Cup 2023/2024,West Ham,Bristol City,1,1,1-1,0-1,2,1,X,7
+1783365,2027-01-01,CHAMPIONSHIP,2015-01-25,England - FA Cup 2014/2015,Bristol City,West Ham,0,1,0-1,0-0,1,0,2,3
+1783365,2027-01-01,CHAMPIONSHIP,2012-04-17,England - Championship 2011/2012,Bristol City,West Ham,1,1,1-1,1-1,2,1,X,2
+1783365,2027-01-01,CHAMPIONSHIP,2011-11-01,England - Championship 2011/2012,West Ham,Bristol City,0,0,0-0,0-0,0,0,X,0
+1783363,2027-01-01,CHAMPIONSHIP,2026-12-12,England - Championship 2026/2027,Wolves,Millwall,1,1,1-1,0-0,2,1,X,6
+1783363,2027-01-01,CHAMPIONSHIP,2017-12-26,England - Championship 2017/2018,Millwall,Wolves,2,2,2-2,1-1,4,1,X,10
+1783363,2027-01-01,CHAMPIONSHIP,2017-09-09,England - Championship 2017/2018,Wolves,Millwall,1,0,1-0,0-1,1,0,1,5
+1783363,2027-01-01,CHAMPIONSHIP,2015-05-02,England - Championship 2014/2015,Wolves,Millwall,4,2,4-2,0-1,6,1,1,8
+1783363,2027-01-01,CHAMPIONSHIP,2014-10-18,England - Championship 2014/2015,Millwall,Wolves,3,3,3-3,1-0,6,1,X,14
+1783363,2027-01-01,CHAMPIONSHIP,2013-03-05,England - Championship 2012/2013,Millwall,Wolves,0,2,0-2,1-0,2,0,2,4
+1783363,2027-01-01,CHAMPIONSHIP,2012-11-27,England - Championship 2012/2013,Wolves,Millwall,0,1,0-1,0-0,1,0,2,1
+1783363,2027-01-01,CHAMPIONSHIP,2011-09-20,England - League Cup 2011/2012,Wolves,Millwall,5,0,5-0,0-3,5,0,1,5
+1783363,2027-01-01,CHAMPIONSHIP,2006-01-21,England - Championship 2005/2006,Millwall,Wolves,0,0,0-0,0-0,0,0,X,0
+1783363,2027-01-01,CHAMPIONSHIP,2005-09-13,England - Championship 2005/2006,Wolves,Millwall,1,2,1-2,1-1,3,1,2,3
+1783363,2027-01-01,CHAMPIONSHIP,2005-01-22,England - Championship 2004/2005,Millwall,Wolves,1,2,1-2,1-0,3,1,2,3
+1783363,2027-01-01,CHAMPIONSHIP,2005-01-08,England - FA Cup 2004/2005,Wolves,Millwall,2,0,2-0,0-2,2,0,1,2
+1783363,2027-01-01,CHAMPIONSHIP,2004-12-07,England - Championship 2004/2005,Wolves,Millwall,1,2,1-2,1-0,3,1,2,3
+1783363,2027-01-01,CHAMPIONSHIP,2003-04-19,England - Championship 2002/2003,Wolves,Millwall,3,0,3-0,0-1,3,0,1,3
+1783363,2027-01-01,CHAMPIONSHIP,2002-12-21,England - Championship 2002/2003,Millwall,Wolves,1,1,1-1,1-1,2,1,X,2
+1783363,2027-01-01,CHAMPIONSHIP,2002-04-05,England - Championship 2001/2002,Millwall,Wolves,1,0,1-0,0-0,1,0,1,1
+1783363,2027-01-01,CHAMPIONSHIP,2001-10-31,England - Championship 2001/2002,Wolves,Millwall,1,0,1-0,0-0,1,0,1,1
+1783363,2027-01-01,CHAMPIONSHIP,1996-03-01,England - Championship 1995/1996,Millwall,Wolves,0,1,0-1,1-0,1,0,2,1
+1783363,2027-01-01,CHAMPIONSHIP,1995-12-25,England - Championship 1995/1996,Wolves,Millwall,1,1,1-1,1-1,2,1,X,2
+1783363,2027-01-01,CHAMPIONSHIP,1994-12-03,England - Championship 1994/1995,Millwall,Wolves,1,0,1-0,0-1,1,0,1,1
+1783363,2027-01-01,CHAMPIONSHIP,1994-10-21,England - Championship 1994/1995,Wolves,Millwall,3,3,3-3,3-3,6,1,X,6
+1783363,2027-01-01,CHAMPIONSHIP,1994-04-20,England - Championship 1993/1994,Millwall,Wolves,1,0,1-0,0-1,1,0,1,1
+1783363,2027-01-01,CHAMPIONSHIP,1993-08-24,England - Championship 1993/1994,Wolves,Millwall,2,0,2-0,0-2,2,0,1,2
+1783366,2027-01-01,CHAMPIONSHIP,2026-12-12,England - Championship 2026/2027,Blackburn,Derby,0,1,0-1,0-0,1,0,2,1
+1783366,2027-01-01,CHAMPIONSHIP,2026-02-28,England - Championship 2025/2026,Derby,Blackburn,3,1,3-1,1-0,4,1,1,11
+1783366,2027-01-01,CHAMPIONSHIP,2025-11-08,England - Championship 2025/2026,Blackburn,Derby,1,2,1-2,0-0,3,1,2,7
+1783366,2027-01-01,CHAMPIONSHIP,2025-03-08,England - Championship 2024/2025,Derby,Blackburn,2,1,2-1,1-2,3,1,1,9
+1783366,2027-01-01,CHAMPIONSHIP,2024-08-09,England - Championship 2024/2025,Blackburn,Derby,4,2,4-2,0-1,6,1,1,10
+1783366,2027-01-01,CHAMPIONSHIP,2022-03-15,England - Championship 2021/2022,Blackburn,Derby,3,1,3-1,1-0,4,1,1,6
+1783366,2027-01-01,CHAMPIONSHIP,2021-10-30,England - Championship 2021/2022,Derby,Blackburn,1,2,1-2,2-0,3,1,2,10
+1783366,2027-01-01,CHAMPIONSHIP,2021-04-16,England - Championship 2020/2021,Blackburn,Derby,2,1,2-1,1-1,3,1,1,6
+1783366,2027-01-01,CHAMPIONSHIP,2020-09-26,England - Championship 2020/2021,Derby,Blackburn,0,4,0-4,3-0,4,0,2,9
+1783366,2027-01-01,CHAMPIONSHIP,2020-03-08,England - Championship 2019/2020,Derby,Blackburn,3,0,3-0,0-2,3,0,1,9
+1783366,2027-01-01,CHAMPIONSHIP,2019-12-07,England - Championship 2019/2020,Blackburn,Derby,1,0,1-0,0-0,1,0,1,3
+1783366,2027-01-01,CHAMPIONSHIP,2019-04-09,England - Championship 2018/2019,Blackburn,Derby,2,0,2-0,0-0,2,0,1,4
+1783366,2027-01-01,CHAMPIONSHIP,2018-09-18,England - Championship 2018/2019,Derby,Blackburn,0,0,0-0,0-0,0,0,X,5
+1783366,2027-01-01,CHAMPIONSHIP,2017-02-28,England - Championship 2016/2017,Blackburn,Derby,1,0,1-0,0-0,1,0,1,7
+1783366,2027-01-01,CHAMPIONSHIP,2016-09-24,England - Championship 2016/2017,Derby,Blackburn,1,2,1-2,0-0,3,1,2,6
+1783366,2027-01-01,CHAMPIONSHIP,2016-02-24,England - Championship 2015/2016,Derby,Blackburn,1,0,1-0,0-1,1,0,1,1
+1783366,2027-01-01,CHAMPIONSHIP,2015-10-21,England - Championship 2015/2016,Blackburn,Derby,0,0,0-0,0-0,0,0,X,6
+1783366,2027-01-01,CHAMPIONSHIP,2015-01-27,England - Championship 2014/2015,Derby,Blackburn,2,0,2-0,0-0,2,0,1,6
+1783366,2027-01-01,CHAMPIONSHIP,2014-09-17,England - Championship 2014/2015,Blackburn,Derby,2,3,2-3,2-1,5,1,2,9
+1783366,2027-01-01,CHAMPIONSHIP,2014-01-25,England - Championship 2013/2014,Blackburn,Derby,1,1,1-1,0-0,2,1,X,5
+1783366,2027-01-01,CHAMPIONSHIP,2013-08-04,England - Championship 2013/2014,Derby,Blackburn,1,1,1-1,0-1,2,1,X,5
+1783366,2027-01-01,CHAMPIONSHIP,2013-04-13,England - Championship 2012/2013,Blackburn,Derby,2,0,2-0,0-2,2,0,1,5
+1783366,2027-01-01,CHAMPIONSHIP,2013-01-26,England - FA Cup 2012/2013,Derby,Blackburn,0,3,0-3,1-0,3,0,2,3
+1783366,2027-01-01,CHAMPIONSHIP,2012-10-20,England - Championship 2012/2013,Derby,Blackburn,1,1,1-1,1-0,2,1,X,3
+1783366,2027-01-01,CHAMPIONSHIP,2008-05-03,England - Premier League 2007/2008,Blackburn,Derby,3,1,3-1,1-1,4,1,1,4
+1783366,2027-01-01,CHAMPIONSHIP,2007-12-30,England - Premier League 2007/2008,Derby,Blackburn,1,2,1-2,2-1,3,1,2,3
+1783366,2027-01-01,CHAMPIONSHIP,2001-12-29,England - Premier League 2001/2002,Blackburn,Derby,0,1,0-1,1-0,1,0,2,1
+1783366,2027-01-01,CHAMPIONSHIP,2001-08-18,England - Premier League 2001/2002,Derby,Blackburn,2,1,2-1,0-1,3,1,1,4
+1783366,2027-01-01,CHAMPIONSHIP,2001-02-07,England - FA Cup 2000/2001,Derby,Blackburn,2,5,2-5,0-1,7,1,2,7
+1783366,2027-01-01,CHAMPIONSHIP,2001-01-27,England - FA Cup 2000/2001,Blackburn,Derby,0,0,0-0,0-0,0,0,X,0
+1783366,2027-01-01,CHAMPIONSHIP,1999-01-16,England - Premier League 1998/1999,Derby,Blackburn,1,0,1-0,0-0,1,0,1,1
+1783366,2027-01-01,CHAMPIONSHIP,1998-08-15,England - Premier League 1998/1999,Blackburn,Derby,0,0,0-0,0-0,0,0,X,0
+1783366,2027-01-01,CHAMPIONSHIP,1998-01-09,England - Premier League 1997/1998,Derby,Blackburn,3,1,3-1,0-2,4,1,1,4
+1783366,2027-01-01,CHAMPIONSHIP,1997-08-08,England - Premier League 1997/1998,Blackburn,Derby,1,0,1-0,0-1,1,0,1,1
+1783366,2027-01-01,CHAMPIONSHIP,1996-12-27,England - Premier League 1996/1997,Derby,Blackburn,0,0,0-0,0-0,0,0,X,0
+1783366,2027-01-01,CHAMPIONSHIP,1996-09-08,England - Premier League 1996/1997,Blackburn,Derby,1,2,1-2,1-1,3,1,2,3
+1783367,2027-01-01,CHAMPIONSHIP,2026-12-12,England - Championship 2026/2027,Preston,Middlesbrough,1,3,1-3,1-0,4,1,2,1
+1783367,2027-01-01,CHAMPIONSHIP,2026-01-24,England - Championship 2025/2026,Middlesbrough,Preston,4,0,4-0,0-3,4,0,1,7
+1783367,2027-01-01,CHAMPIONSHIP,2025-09-13,England - Championship 2025/2026,Preston,Middlesbrough,2,2,2-2,1-1,4,1,X,8
+1783367,2027-01-01,CHAMPIONSHIP,2025-01-25,England - Championship 2024/2025,Preston,Middlesbrough,2,1,2-1,0-1,3,1,1,7
+1783367,2027-01-01,CHAMPIONSHIP,2024-09-14,England - Championship 2024/2025,Middlesbrough,Preston,1,1,1-1,1-1,2,1,X,7
+1783367,2027-01-01,CHAMPIONSHIP,2024-02-14,England - Championship 2023/2024,Preston,Middlesbrough,2,1,2-1,0-1,3,1,1,6
+1783367,2027-01-01,CHAMPIONSHIP,2023-11-28,England - Championship 2023/2024,Middlesbrough,Preston,4,0,4-0,0-3,4,0,1,6
+1783367,2027-01-01,CHAMPIONSHIP,2023-03-18,England - Championship 2022/2023,Middlesbrough,Preston,4,0,4-0,0-1,4,0,1,13
+1783367,2027-01-01,CHAMPIONSHIP,2022-10-29,England - Championship 2022/2023,Preston,Middlesbrough,2,1,2-1,1-1,3,1,1,9
+1783367,2027-01-01,CHAMPIONSHIP,2022-05-07,England - Championship 2021/2022,Preston,Middlesbrough,4,1,4-1,0-2,5,1,1,15
+1783367,2027-01-01,CHAMPIONSHIP,2021-11-23,England - Championship 2021/2022,Middlesbrough,Preston,1,2,1-2,0-1,3,1,2,7
+1783367,2027-01-01,CHAMPIONSHIP,2021-03-16,England - Championship 2020/2021,Middlesbrough,Preston,2,0,2-0,0-1,2,0,1,5
+1783367,2027-01-01,CHAMPIONSHIP,2020-12-09,England - Championship 2020/2021,Preston,Middlesbrough,3,0,3-0,0-0,3,0,1,4
+1783367,2027-01-01,CHAMPIONSHIP,2020-01-01,England - Championship 2019/2020,Preston,Middlesbrough,0,2,0-2,1-0,2,0,2,4
+1783367,2027-01-01,CHAMPIONSHIP,2019-10-01,England - Championship 2019/2020,Middlesbrough,Preston,1,1,1-1,1-1,2,1,X,6
+1783367,2027-01-01,CHAMPIONSHIP,2019-03-13,England - Championship 2018/2019,Middlesbrough,Preston,1,2,1-2,0-1,3,1,2,6
+1783367,2027-01-01,CHAMPIONSHIP,2018-11-27,England - Championship 2018/2019,Preston,Middlesbrough,1,1,1-1,0-1,2,1,X,7
+1783367,2027-01-01,CHAMPIONSHIP,2018-09-25,England - League Cup 2018/2019,Preston,Middlesbrough,3,4,3-4,1-1,7,1,2,11
+1783367,2027-01-01,CHAMPIONSHIP,2018-01-01,England - Championship 2017/2018,Preston,Middlesbrough,2,3,2-3,1-2,5,1,2,11
+1783367,2027-01-01,CHAMPIONSHIP,2017-08-26,England - Championship 2017/2018,Middlesbrough,Preston,0,0,0-0,0-0,0,0,X,3
+1783367,2027-01-01,CHAMPIONSHIP,2016-04-09,England - Championship 2015/2016,Middlesbrough,Preston,1,0,1-0,0-1,1,0,1,3
+1783367,2027-01-01,CHAMPIONSHIP,2015-08-09,England - Championship 2015/2016,Preston,Middlesbrough,0,0,0-0,0-0,0,0,X,3
+1783367,2027-01-01,CHAMPIONSHIP,2014-08-26,England - League Cup 2014/2015,Middlesbrough,Preston,3,1,3-1,0-0,4,1,1,4
+1783367,2027-01-01,CHAMPIONSHIP,2012-09-25,England - League Cup 2012/2013,Preston,Middlesbrough,1,3,1-3,2-1,4,1,2,4
+1783367,2027-01-01,CHAMPIONSHIP,2011-01-22,England - Championship 2010/2011,Middlesbrough,Preston,1,1,1-1,0-0,2,1,X,2
+1783367,2027-01-01,CHAMPIONSHIP,2010-12-28,England - Championship 2010/2011,Preston,Middlesbrough,1,3,1-3,1-1,4,1,2,4
+1783367,2027-01-01,CHAMPIONSHIP,2010-03-23,England - Championship 2009/2010,Middlesbrough,Preston,2,0,2-0,0-1,2,0,1,2
+1783367,2027-01-01,CHAMPIONSHIP,2009-10-24,England - Championship 2009/2010,Preston,Middlesbrough,2,2,2-2,1-0,4,1,X,4
+1783367,2027-01-01,CHAMPIONSHIP,2006-02-19,England - FA Cup 2005/2006,Preston,Middlesbrough,0,2,0-2,0-0,2,0,2,2
+1783368,2027-01-01,CHAMPIONSHIP,2026-12-13,England - Championship 2026/2027,Lincoln,Norwich,2,2,2-2,1-2,4,1,X,4
+1783368,2027-01-01,CHAMPIONSHIP,2021-07-20,Friendly Games - Club Friendlies 2021/2022,Norwich,Lincoln,1,0,1-0,0-0,1,0,1,1
+1783368,2027-01-01,CHAMPIONSHIP,2018-07-10,Friendly Games - Friendly Clubs 2018/2019,Lincoln,Norwich,1,3,1-3,1-0,4,1,2,4
+1783356,2027-01-01,SAUDI PRO LEAGUE,2024-04-07,Saudi Arabia - Premier League 2023/2024,Abha,Al-Fateh,2,1,2-1,0-1,3,1,1,6
+1783356,2027-01-01,SAUDI PRO LEAGUE,2023-10-20,Saudi Arabia - Premier League 2023/2024,Al-Fateh,Abha,4,1,4-1,0-2,5,1,1,9
+1783356,2027-01-01,SAUDI PRO LEAGUE,2023-03-10,Saudi Arabia - Premier League 2022/2023,Abha,Al-Fateh,2,2,2-2,0-2,4,1,X,5
+1783356,2027-01-01,SAUDI PRO LEAGUE,2022-10-02,Saudi Arabia - Premier League 2022/2023,Al-Fateh,Abha,3,0,3-0,0-1,3,0,1,4
+1783356,2027-01-01,SAUDI PRO LEAGUE,2022-03-10,Saudi Arabia - Premier League 2021/2022,Al-Fateh,Abha,3,0,3-0,0-0,3,0,1,8
+1783356,2027-01-01,SAUDI PRO LEAGUE,2021-10-23,Saudi Arabia - Premier League 2021/2022,Abha,Al-Fateh,3,1,3-1,1-2,4,1,1,7
+1783356,2027-01-01,SAUDI PRO LEAGUE,2021-03-05,Saudi Arabia - Premier League 2020/2021,Abha,Al-Fateh,2,1,2-1,0-1,3,1,1,8
+1783356,2027-01-01,SAUDI PRO LEAGUE,2020-12-07,Saudi Arabia - Premier League 2020/2021,Al-Fateh,Abha,1,3,1-3,2-1,4,1,2,8
+1783356,2027-01-01,SAUDI PRO LEAGUE,2020-08-14,Saudi Arabia - Pro League 2019/2020,Al-Fateh,Abha,2,1,2-1,1-2,3,1,1,10
+1783356,2027-01-01,SAUDI PRO LEAGUE,2020-01-18,Saudi Arabia - Kings Cup 2019/2020,Abha,Al-Fateh,5,3,5-3,0-1,8,1,1,10
+1783356,2027-01-01,SAUDI PRO LEAGUE,2019-11-22,Saudi Arabia - Pro League 2019/2020,Abha,Al-Fateh,3,1,3-1,0-2,4,1,1,5
+1783357,2027-01-01,SAUDI PRO LEAGUE,2026-01-24,Saudi Arabia - Saudi Pro League 2025/2026,Neom Sc,Al-Ahli Jeddah,0,3,0-3,0-0,3,0,2,9
+1783357,2027-01-01,SAUDI PRO LEAGUE,2025-08-28,Saudi Arabia - Saudi Pro League 2025/2026,Al-Ahli Jeddah,Neom Sc,1,0,1-0,1-1,1,0,1,4
+1783385,2027-01-01,LEAGUE ONE,2026-03-14,England - League One 2025/2026,Wigan,Bradford,2,0,2-0,0-1,2,0,1,8
+1783385,2027-01-01,LEAGUE ONE,2025-12-26,England - League One 2025/2026,Bradford,Wigan,2,1,2-1,0-1,3,1,1,9
+1783385,2027-01-01,LEAGUE ONE,2019-07-20,Friendly Games - Friendly Clubs 2019/2020,Bradford,Wigan,1,1,1-1,0-1,2,1,X,2
+1783385,2027-01-01,LEAGUE ONE,2018-03-14,England - League One 2017/2018,Bradford,Wigan,0,1,0-1,0-0,1,0,2,1
+1783385,2027-01-01,LEAGUE ONE,2017-11-18,England - League One 2017/2018,Wigan,Bradford,1,2,1-2,1-1,3,1,2,3
+1783385,2027-01-01,LEAGUE ONE,2016-03-19,England - League One 2015/2016,Wigan,Bradford,1,0,1-0,0-0,1,0,1,1
+1783385,2027-01-01,LEAGUE ONE,2015-10-24,England - League One 2015/2016,Bradford,Wigan,1,1,1-1,0-0,2,1,X,2
+1783385,2027-01-01,LEAGUE ONE,2012-10-30,England - League Cup 2012/2013,Wigan,Bradford,2,4,2-4,0-0,6,1,2,6
+1783385,2027-01-01,LEAGUE ONE,2004-03-13,England - Championship 2003/2004,Bradford,Wigan,0,0,0-0,0-0,0,0,X,0
+1783385,2027-01-01,LEAGUE ONE,2003-12-13,England - Championship 2003/2004,Wigan,Bradford,1,0,1-0,0-0,1,0,1,2
+1783380,2027-01-01,LEAGUE ONE,2026-03-14,England - League One 2025/2026,Doncaster,Blackpool,2,1,2-1,0-1,3,1,1,8
+1783380,2027-01-01,LEAGUE ONE,2025-12-26,England - League One 2025/2026,Blackpool,Doncaster,1,0,1-0,0-1,1,0,1,7
+1783380,2027-01-01,LEAGUE ONE,2021-05-04,England - League One 2020/2021,Blackpool,Doncaster,2,0,2-0,0-1,2,0,1,6
+1783380,2027-01-01,LEAGUE ONE,2020-11-24,England - League One 2020/2021,Doncaster,Blackpool,3,2,3-2,2-0,5,1,1,8
+1783380,2027-01-01,LEAGUE ONE,2019-09-17,England - League One 2019/2020,Doncaster,Blackpool,0,1,0-1,0-0,1,0,2,1
+1783380,2027-01-01,LEAGUE ONE,2019-03-12,England - League One 2018/2019,Blackpool,Doncaster,1,1,1-1,0-0,2,1,X,2
+1783380,2027-01-01,LEAGUE ONE,2018-11-27,England - League One 2018/2019,Doncaster,Blackpool,2,0,2-0,0-1,2,0,1,2
+1783380,2027-01-01,LEAGUE ONE,2018-08-28,England - League Cup 2018/2019,Doncaster,Blackpool,1,2,1-2,1-1,3,1,2,3
+1783380,2027-01-01,LEAGUE ONE,2018-03-30,England - League One 2017/2018,Blackpool,Doncaster,1,2,1-2,1-0,3,1,2,3
+1783380,2027-01-01,LEAGUE ONE,2017-08-19,England - League One 2017/2018,Doncaster,Blackpool,3,3,3-3,1-2,6,1,X,6
+1783380,2027-01-01,LEAGUE ONE,2017-04-17,England - League Two 2016/2017,Doncaster,Blackpool,0,1,0-1,0-0,1,0,2,2
+1783380,2027-01-01,LEAGUE ONE,2016-12-06,England - Football League Trophy 2016/2017,Doncaster,Blackpool,7,8,7-8,1-0,15,1,2,17
+1783380,2027-01-01,LEAGUE ONE,2016-10-22,England - League Two 2016/2017,Blackpool,Doncaster,4,2,4-2,1-2,6,1,1,6
+1783380,2027-01-01,LEAGUE ONE,2016-03-28,England - League One 2015/2016,Doncaster,Blackpool,0,1,0-1,0-0,1,0,2,1
+1783380,2027-01-01,LEAGUE ONE,2015-11-14,England - League One 2015/2016,Blackpool,Doncaster,0,2,0-2,2-0,2,0,2,2
+1783380,2027-01-01,LEAGUE ONE,2014-01-25,England - Championship 2013/2014,Blackpool,Doncaster,1,1,1-1,0-0,2,1,X,4
+1783380,2027-01-01,LEAGUE ONE,2013-08-03,England - Championship 2013/2014,Doncaster,Blackpool,1,3,1-3,1-0,4,1,2,8
+1783380,2027-01-01,LEAGUE ONE,2012-02-14,England - Championship 2011/2012,Doncaster,Blackpool,1,3,1-3,2-1,4,1,2,4
+1783380,2027-01-01,LEAGUE ONE,2011-10-18,England - Championship 2011/2012,Blackpool,Doncaster,2,1,2-1,1-0,3,1,1,3
+1783380,2027-01-01,LEAGUE ONE,2010-04-05,England - Championship 2009/2010,Blackpool,Doncaster,2,0,2-0,0-1,2,0,1,2
+1783380,2027-01-01,LEAGUE ONE,2009-10-31,England - Championship 2009/2010,Doncaster,Blackpool,3,3,3-3,1-1,6,1,X,6
+1783380,2027-01-01,LEAGUE ONE,2009-02-07,England - Championship 2008/2009,Blackpool,Doncaster,2,3,2-3,1-1,5,1,2,6
+1783380,2027-01-01,LEAGUE ONE,2008-10-18,England - Championship 2008/2009,Doncaster,Blackpool,0,0,0-0,0-0,0,0,X,0
+1783380,2027-01-01,LEAGUE ONE,2006-12-30,England - League One 2006/2007,Blackpool,Doncaster,3,1,3-1,0-0,4,1,1,4
+1783380,2027-01-01,LEAGUE ONE,2006-09-23,England - League One 2006/2007,Doncaster,Blackpool,0,0,0-0,0-0,0,0,X,0
+1783380,2027-01-01,LEAGUE ONE,2006-01-24,England - League One 2005/2006,Blackpool,Doncaster,4,2,4-2,1-3,6,1,1,6
+1783380,2027-01-01,LEAGUE ONE,2005-11-06,England - FA Cup 2005/2006,Doncaster,Blackpool,4,1,4-1,0-1,5,1,1,5
+1783380,2027-01-01,LEAGUE ONE,2005-09-02,England - League One 2005/2006,Doncaster,Blackpool,0,1,0-1,0-0,1,0,2,1
+1783380,2027-01-01,LEAGUE ONE,2005-03-19,England - League One 2004/2005,Blackpool,Doncaster,1,1,1-1,1-0,2,1,X,3
+1783380,2027-01-01,LEAGUE ONE,2004-08-07,England - League One 2004/2005,Doncaster,Blackpool,2,0,2-0,0-1,2,0,1,2
+1783380,2027-01-01,LEAGUE ONE,2003-11-04,England - Football League Trophy 2003/2004,Blackpool,Doncaster,1,0,1-0,0-0,1,0,1,1
+1783383,2027-01-01,LEAGUE ONE,2026-10-10,England - League One 2026/2027,Milton Keynes Dons,Reading,1,5,1-5,1-0,6,1,2,5
+1783383,2027-01-01,LEAGUE ONE,2025-10-07,England - Efl Trophy Southern Grp. D 2025/2026,Reading,Milton Keynes Dons,1,0,1-0,0-0,1,0,1,1
+1783383,2027-01-01,LEAGUE ONE,2023-11-04,England - Fa Cup 2023/2024,Reading,Milton Keynes Dons,3,2,3-2,1-1,5,1,1,9
+1783383,2027-01-01,LEAGUE ONE,2016-08-23,England - League Cup 2016/2017,Reading,Milton Keynes Dons,4,2,4-2,1-0,6,1,1,10
+1783383,2027-01-01,LEAGUE ONE,2016-01-16,England - Championship 2015/2016,Milton Keynes Dons,Reading,1,0,1-0,0-0,1,0,1,6
+1783383,2027-01-01,LEAGUE ONE,2015-08-22,England - Championship 2015/2016,Reading,Milton Keynes Dons,0,0,0-0,0-0,0,0,X,3
+1783383,2027-01-01,LEAGUE ONE,2008-07-19,Friendly Games - Friendly 2008/2009,Milton Keynes Dons,Reading,1,2,1-2,1-1,3,1,2,3
+1783384,2027-01-01,LEAGUE ONE,2026-10-10,England - League One 2026/2027,Huddersfield,Sheffield Wed,2,2,2-2,0-0,4,1,X,5
+1783384,2027-01-01,LEAGUE ONE,2024-02-03,England - Championship 2023/2024,Huddersfield,Sheffield Wed,4,0,4-0,0-0,4,0,1,8
+1783384,2027-01-01,LEAGUE ONE,2023-10-07,England - Championship 2023/2024,Sheffield Wed,Huddersfield,0,0,0-0,0-0,0,0,X,2
+1783384,2027-01-01,LEAGUE ONE,2021-08-01,England - League Cup 2021/2022,Sheffield Wed,Huddersfield,2,4,2-4,0-0,6,1,2,6
+1783384,2027-01-01,LEAGUE ONE,2021-03-17,England - Championship 2020/2021,Sheffield Wed,Huddersfield,1,1,1-1,0-1,2,1,X,4
+1783384,2027-01-01,LEAGUE ONE,2020-12-08,England - Championship 2020/2021,Huddersfield,Sheffield Wed,2,0,2-0,0-2,2,0,1,6
+1783384,2027-01-01,LEAGUE ONE,2020-07-14,England - Championship 2019/2020,Sheffield Wed,Huddersfield,0,0,0-0,0-0,0,0,X,2
+1783384,2027-01-01,LEAGUE ONE,2019-09-15,England - Championship 2019/2020,Huddersfield,Sheffield Wed,0,2,0-2,1-0,2,0,2,7
+1783384,2027-01-01,LEAGUE ONE,2017-05-17,England - Championship Promotion Play Offs 2016/2017,Sheffield Wed,Huddersfield,3,4,3-4,0-0,7,1,2,13
+1783384,2027-01-01,LEAGUE ONE,2017-05-14,England - Championship Promotion Play Offs 2016/2017,Huddersfield,Sheffield Wed,0,0,0-0,0-0,0,0,X,5
+1783384,2027-01-01,LEAGUE ONE,2017-01-14,England - Championship 2016/2017,Sheffield Wed,Huddersfield,2,0,2-0,0-0,2,0,1,6
+1783384,2027-01-01,LEAGUE ONE,2016-10-16,England - Championship 2016/2017,Huddersfield,Sheffield Wed,0,1,0-1,0-0,1,0,2,4
+1783384,2027-01-01,LEAGUE ONE,2016-04-02,England - Championship 2015/2016,Huddersfield,Sheffield Wed,0,1,0-1,0-0,1,0,2,3
+1783384,2027-01-01,LEAGUE ONE,2015-11-21,England - Championship 2015/2016,Sheffield Wed,Huddersfield,3,1,3-1,0-0,4,1,1,8
+1783384,2027-01-01,LEAGUE ONE,2015-04-04,England - Championship 2014/2015,Sheffield Wed,Huddersfield,1,1,1-1,0-0,2,1,X,5
+1783384,2027-01-01,LEAGUE ONE,2014-11-22,England - Championship 2014/2015,Huddersfield,Sheffield Wed,0,0,0-0,0-0,0,0,X,5
+1783384,2027-01-01,LEAGUE ONE,2014-02-22,England - Championship 2013/2014,Huddersfield,Sheffield Wed,0,2,0-2,1-0,2,0,2,7
+1783384,2027-01-01,LEAGUE ONE,2013-11-23,England - Championship 2013/2014,Sheffield Wed,Huddersfield,1,2,1-2,1-0,3,1,2,9
+1783384,2027-01-01,LEAGUE ONE,2012-12-29,England - Championship 2012/2013,Huddersfield,Sheffield Wed,0,0,0-0,0-0,0,0,X,5
+1783384,2027-01-01,LEAGUE ONE,2012-09-19,England - Championship 2012/2013,Sheffield Wed,Huddersfield,1,3,1-3,2-1,4,1,2,14
+1783384,2027-01-01,LEAGUE ONE,2012-04-07,England - League One 2011/2012,Huddersfield,Sheffield Wed,0,2,0-2,0-0,2,0,2,2
+1783384,2027-01-01,LEAGUE ONE,2011-12-17,England - League One 2011/2012,Sheffield Wed,Huddersfield,4,4,4-4,2-2,8,1,X,8
+1783384,2027-01-01,LEAGUE ONE,2011-01-03,England - League One 2010/2011,Huddersfield,Sheffield Wed,1,0,1-0,0-1,1,0,1,1
+1783384,2027-01-01,LEAGUE ONE,2010-11-02,England - League One 2010/2011,Sheffield Wed,Huddersfield,0,2,0-2,2-0,2,0,2,2
+1783384,2027-01-01,LEAGUE ONE,2005-03-29,England - League One 2004/2005,Huddersfield,Sheffield Wed,1,0,1-0,0-1,1,0,1,2
+1783384,2027-01-01,LEAGUE ONE,2004-08-21,England - League One 2004/2005,Sheffield Wed,Huddersfield,1,0,1-0,0-1,1,0,1,1
+1783384,2027-01-01,LEAGUE ONE,2000-12-30,England - Championship 2000/2001,Huddersfield,Sheffield Wed,0,0,0-0,0-0,0,0,X,0
+1783384,2027-01-01,LEAGUE ONE,2000-08-19,England - Championship 2000/2001,Sheffield Wed,Huddersfield,2,3,2-3,3-1,5,1,2,5
+1783384,2027-01-01,LEAGUE ONE,1998-01-26,England - Championship 1997/1998,Sheffield Wed,Huddersfield,1,1,1-1,1-1,2,1,X,2
+1783384,2027-01-01,LEAGUE ONE,1997-08-29,England - Championship 1997/1998,Huddersfield,Sheffield Wed,0,0,0-0,0-0,0,0,X,0
+1783382,2027-01-01,LEAGUE ONE,2026-08-08,England - Efl Cup 2026/2027,Leyton Orient,Oxford United,2,0,2-0,0-0,2,0,1,4
+1783382,2027-01-01,LEAGUE ONE,2024-02-24,England - League One 2023/2024,Oxford United,Leyton Orient,1,2,1-2,0-1,3,1,2,11
+1783382,2027-01-01,LEAGUE ONE,2023-11-11,England - League One 2023/2024,Leyton Orient,Oxford United,2,3,2-3,2-0,5,1,2,9
+1783382,2027-01-01,LEAGUE ONE,2022-08-30,England - Group Stage 2022/2023,Oxford United,Leyton Orient,5,0,5-0,0-2,5,0,1,5
+1783382,2027-01-01,LEAGUE ONE,2016-03-12,England - League Two 2015/2016,Oxford United,Leyton Orient,0,1,0-1,0-0,1,0,2,2
+1783382,2027-01-01,LEAGUE ONE,2015-10-17,England - League Two 2015/2016,Leyton Orient,Oxford United,2,2,2-2,2-0,4,1,X,5
+1783382,2027-01-01,LEAGUE ONE,2006-05-06,England - League Two 2005/2006,Oxford United,Leyton Orient,2,3,2-3,1-1,5,1,2,6
+1783382,2027-01-01,LEAGUE ONE,2005-11-23,England - Football League Trophy 2005/2006,Oxford United,Leyton Orient,1,0,1-0,0-1,1,0,1,1
+1783382,2027-01-01,LEAGUE ONE,2005-10-29,England - League Two 2005/2006,Leyton Orient,Oxford United,1,0,1-0,0-1,1,0,1,1
+1783382,2027-01-01,LEAGUE ONE,2005-03-28,England - League Two 2004/2005,Oxford United,Leyton Orient,2,2,2-2,1-1,4,1,X,4
+1783382,2027-01-01,LEAGUE ONE,2004-08-21,England - League Two 2004/2005,Leyton Orient,Oxford United,0,0,0-0,0-0,0,0,X,0
+1783382,2027-01-01,LEAGUE ONE,2004-02-07,England - League Two 2003/2004,Leyton Orient,Oxford United,1,0,1-0,0-0,1,0,1,1
+1783382,2027-01-01,LEAGUE ONE,2003-12-26,England - League Two 2003/2004,Oxford United,Leyton Orient,2,1,2-1,1-1,3,1,1,4
+1783382,2027-01-01,LEAGUE ONE,2003-03-04,England - League Two 2002/2003,Oxford United,Leyton Orient,0,2,0-2,1-0,2,0,2,2
+1783382,2027-01-01,LEAGUE ONE,2002-09-17,England - League Two 2002/2003,Leyton Orient,Oxford United,1,2,1-2,1-0,3,1,2,3
+1783382,2027-01-01,LEAGUE ONE,2002-04-06,England - League Two 2001/2002,Oxford United,Leyton Orient,1,1,1-1,0-0,2,1,X,2
+1783382,2027-01-01,LEAGUE ONE,2001-11-20,England - League Two 2001/2002,Leyton Orient,Oxford United,3,0,3-0,0-2,3,0,1,3
+1783382,2027-01-01,LEAGUE ONE,1995-03-03,England - League One 1994/1995,Leyton Orient,Oxford United,1,1,1-1,1-1,2,1,X,2
+1783382,2027-01-01,LEAGUE ONE,1994-09-23,England - League One 1994/1995,Oxford United,Leyton Orient,3,2,3-2,2-3,5,1,1,5
+1783381,2027-01-01,LEAGUE ONE,2025-10-07,England - Efl Trophy Southern Grp. E 2025/2026,Stevenage,Bromley,2,1,2-1,1-1,3,1,1,3
+1783379,2027-01-01,LEAGUE ONE,2025-09-30,England - Efl Trophy Northern Grp. D 2025/2026,Notts County,Barnsley,2,1,2-1,1-1,3,1,1,4
+1783379,2027-01-01,LEAGUE ONE,2018-11-10,England - FA Cup 2018/2019,Barnsley,Notts County,4,0,4-0,0-0,4,0,1,7
+1783379,2027-01-01,LEAGUE ONE,2015-04-14,England - League One 2014/2015,Notts County,Barnsley,1,1,1-1,1-0,2,1,X,2
+1783379,2027-01-01,LEAGUE ONE,2014-10-21,England - League One 2014/2015,Barnsley,Notts County,2,3,2-3,1-2,5,1,2,5
+1783379,2027-01-01,LEAGUE ONE,2004-01-31,England - League One 2003/2004,Notts County,Barnsley,1,1,1-1,0-1,2,1,X,3
+1783379,2027-01-01,LEAGUE ONE,2003-10-15,England - Football League Trophy 2003/2004,Notts County,Barnsley,0,0,0-0,0-0,0,0,X,0
+1783379,2027-01-01,LEAGUE ONE,2003-08-30,England - League One 2003/2004,Barnsley,Notts County,1,1,1-1,0-0,2,1,X,2
+1783379,2027-01-01,LEAGUE ONE,2002-12-26,England - League One 2002/2003,Notts County,Barnsley,3,2,3-2,1-1,5,1,1,6
+1783379,2027-01-01,LEAGUE ONE,2002-08-26,England - League One 2002/2003,Barnsley,Notts County,0,0,0-0,0-0,0,0,X,0
+1783379,2027-01-01,LEAGUE ONE,1995-03-31,England - Championship 1994/1995,Notts County,Barnsley,1,3,1-3,3-1,4,1,2,4
+1783379,2027-01-01,LEAGUE ONE,1994-09-12,England - Championship 1994/1995,Barnsley,Notts County,1,1,1-1,1-1,2,1,X,2
+1783379,2027-01-01,LEAGUE ONE,1994-04-03,England - Championship 1993/1994,Barnsley,Notts County,0,3,0-3,3-0,3,0,2,3
+1783379,2027-01-01,LEAGUE ONE,1994-02-28,England - Championship 1993/1994,Notts County,Barnsley,3,1,3-1,1-3,4,1,1,4
+1783378,2027-01-01,LEAGUE ONE,2026-03-21,England - League One 2025/2026,AFC Wimbledon,Peterborough,1,1,1-1,0-1,2,1,X,7
+1783378,2027-01-01,LEAGUE ONE,2025-11-08,England - League One 2025/2026,Peterborough,AFC Wimbledon,5,0,5-0,3-3,5,0,1,8
+1783378,2027-01-01,LEAGUE ONE,2024-01-30,England - Football League Trophy 2023/2024,Peterborough,AFC Wimbledon,3,1,3-1,0-2,4,1,1,6
+1783378,2027-01-01,LEAGUE ONE,2021-02-20,England - League One 2020/2021,Peterborough,AFC Wimbledon,3,0,3-0,0-0,3,0,1,4
+1783378,2027-01-01,LEAGUE ONE,2020-12-02,England - League One 2020/2021,AFC Wimbledon,Peterborough,2,1,2-1,0-0,3,1,1,5
+1783378,2027-01-01,LEAGUE ONE,2020-01-18,England - League One 2019/2020,AFC Wimbledon,Peterborough,1,0,1-0,0-0,1,0,1,1
+1783378,2027-01-01,LEAGUE ONE,2019-09-28,England - League One 2019/2020,Peterborough,AFC Wimbledon,3,2,3-2,0-2,5,1,1,5
+1783378,2027-01-01,LEAGUE ONE,2019-03-12,England - League One 2018/2019,AFC Wimbledon,Peterborough,1,0,1-0,0-0,1,0,1,2
+1783378,2027-01-01,LEAGUE ONE,2018-11-27,England - League One 2018/2019,Peterborough,AFC Wimbledon,1,0,1-0,0-0,1,0,1,1
+1783378,2027-01-01,LEAGUE ONE,2018-02-24,England - League One 2017/2018,Peterborough,AFC Wimbledon,1,1,1-1,0-0,2,1,X,2
+1783378,2027-01-01,LEAGUE ONE,2017-11-12,England - League One 2017/2018,AFC Wimbledon,Peterborough,2,2,2-2,2-2,4,1,X,4
+1783378,2027-01-01,LEAGUE ONE,2017-04-17,England - League One 2016/2017,AFC Wimbledon,Peterborough,0,0,0-0,0-0,0,0,X,0
+1783378,2027-01-01,LEAGUE ONE,2016-10-22,England - League One 2016/2017,Peterborough,AFC Wimbledon,0,1,0-1,1-0,1,0,2,1
+1783378,2027-01-01,LEAGUE ONE,2016-08-09,England - League Cup 2016/2017,Peterborough,AFC Wimbledon,3,2,3-2,1-0,5,1,1,5
+1783362,2027-01-01,PREMIER LEAGUE,2026-08-15,Wales - Premier League 2026/2027,Caernarfon Town,Colwyn Bay,3,0,3-0,0-1,3,0,1,3
+1783362,2027-01-01,PREMIER LEAGUE,2026-04-03,Wales - Premier League Championship Group 2025/2026,Colwyn Bay,Caernarfon Town,0,2,0-2,0-0,2,0,2,2
+1783362,2027-01-01,PREMIER LEAGUE,2026-02-27,Wales - Premier League Championship Group 2025/2026,Caernarfon Town,Colwyn Bay,3,0,3-0,0-1,3,0,1,3
+1783362,2027-01-01,PREMIER LEAGUE,2025-12-27,Wales - Premier League 2025/2026,Caernarfon Town,Colwyn Bay,1,2,1-2,1-0,3,1,2,3
+1783362,2027-01-01,PREMIER LEAGUE,2025-10-04,Wales - Premier League 2025/2026,Colwyn Bay,Caernarfon Town,1,0,1-0,1-1,1,0,1,2
+1783362,2027-01-01,PREMIER LEAGUE,2023-12-31,Wales - Premier League 2023/2024,Caernarfon Town,Colwyn Bay,2,1,2-1,0-0,3,1,1,3
+1783362,2027-01-01,PREMIER LEAGUE,2023-08-13,Wales - Premier League 2023/2024,Colwyn Bay,Caernarfon Town,0,4,0-4,1-0,4,0,2,4
+1783361,2027-01-01,PREMIER LEAGUE,2026-08-31,Wales - Premier League 2026/2027,Cambrian and Clydach,Penybont FC,2,2,2-2,1-1,4,1,X,4
+1783359,2027-01-01,PREMIER LEAGUE,2026-09-11,Wales - Premier League 2026/2027,Haverfordwest County,Briton Ferry,3,1,3-1,0-0,4,1,1,4
+1783359,2027-01-01,PREMIER LEAGUE,2026-03-28,Wales - Premier League Relegation Group 2025/2026,Haverfordwest County,Briton Ferry,1,0,1-0,0-0,1,0,1,1
+1783359,2027-01-01,PREMIER LEAGUE,2026-02-06,Wales - Premier League Relegation Group 2025/2026,Briton Ferry,Haverfordwest County,0,2,0-2,0-0,2,0,2,3
+1783359,2027-01-01,PREMIER LEAGUE,2026-01-13,Wales - Premier League 2025/2026,Haverfordwest County,Briton Ferry,2,3,2-3,3-0,5,1,2,5
+1783359,2027-01-01,PREMIER LEAGUE,2025-08-25,Wales - Premier League 2025/2026,Briton Ferry,Haverfordwest County,0,1,0-1,0-0,1,0,2,1
+1783359,2027-01-01,PREMIER LEAGUE,2025-01-04,Wales - Faw Championship 2024/2025,Haverfordwest County,Briton Ferry,5,1,5-1,1-1,6,1,1,6
+1783359,2027-01-01,PREMIER LEAGUE,2024-10-15,Wales - Faw Championship 2024/2025,Briton Ferry,Haverfordwest County,1,2,1-2,1-1,3,1,2,4
+1783359,2027-01-01,PREMIER LEAGUE,2019-11-22,Wales - Championship South 2019/2020,Haverfordwest County,Briton Ferry,1,4,1-4,0-0,5,1,2,5
+1783359,2027-01-01,PREMIER LEAGUE,2019-08-31,Wales - Championship South 2019/2020,Briton Ferry,Haverfordwest County,2,4,2-4,0-0,6,1,2,6
+1783408,2027-01-01,LEAGUE TWO,2026-03-07,England - League Two 2025/2026,Crawley Town,Swindon Town,2,2,2-2,0-0,4,1,X,0
+1783408,2027-01-01,LEAGUE TWO,2025-12-20,England - League Two 2025/2026,Swindon Town,Crawley Town,1,0,1-0,0-0,1,0,1,5
+1783408,2027-01-01,LEAGUE TWO,2024-08-13,England - League Cup 2024/2025,Crawley Town,Swindon Town,4,2,4-2,0-1,6,1,1,10
+1783408,2027-01-01,LEAGUE TWO,2024-01-01,England - League Two 2023/2024,Crawley Town,Swindon Town,3,1,3-1,0-2,4,1,1,4
+1783408,2027-01-01,LEAGUE TWO,2023-08-26,England - League Two 2023/2024,Swindon Town,Crawley Town,6,0,6-0,0-1,6,0,1,7
+1783408,2027-01-01,LEAGUE TWO,2023-05-08,England - League Two 2022/2023,Swindon Town,Crawley Town,2,1,2-1,0-2,3,1,1,6
+1783408,2027-01-01,LEAGUE TWO,2022-12-03,England - League Two 2022/2023,Crawley Town,Swindon Town,2,0,2-0,0-0,2,0,1,4
+1783408,2027-01-01,LEAGUE TWO,2022-03-19,England - League Two 2021/2022,Crawley Town,Swindon Town,3,1,3-1,0-1,4,1,1,8
+1783408,2027-01-01,LEAGUE TWO,2022-02-01,England - League Two 2021/2022,Swindon Town,Crawley Town,1,1,1-1,1-0,2,1,X,8
+1783408,2027-01-01,LEAGUE TWO,2019-10-26,England - League Two 2019/2020,Crawley Town,Swindon Town,0,4,0-4,2-0,4,0,2,4
+1783408,2027-01-01,LEAGUE TWO,2019-01-26,England - League Two 2018/2019,Swindon Town,Crawley Town,0,1,0-1,1-0,1,0,2,1
+1783408,2027-01-01,LEAGUE TWO,2018-08-21,England - League Two 2018/2019,Crawley Town,Swindon Town,2,2,2-2,2-0,4,1,X,7
+1783408,2027-01-01,LEAGUE TWO,2018-04-02,England - League Two 2017/2018,Crawley Town,Swindon Town,1,1,1-1,0-1,2,1,X,2
+1783408,2027-01-01,LEAGUE TWO,2017-08-26,England - League Two 2017/2018,Swindon Town,Crawley Town,0,3,0-3,1-0,3,0,2,3
+1783408,2027-01-01,LEAGUE TWO,2015-02-21,England - League One 2014/2015,Swindon Town,Crawley Town,1,2,1-2,1-0,3,1,2,3
+1783408,2027-01-01,LEAGUE TWO,2014-08-16,England - League One 2014/2015,Crawley Town,Swindon Town,1,0,1-0,0-0,1,0,1,2
+1783408,2027-01-01,LEAGUE TWO,2014-02-25,England - League One 2013/2014,Swindon Town,Crawley Town,1,1,1-1,0-0,2,1,X,2
+1783408,2027-01-01,LEAGUE TWO,2013-11-26,England - League One 2013/2014,Crawley Town,Swindon Town,0,0,0-0,0-0,0,0,X,1
+1783408,2027-01-01,LEAGUE TWO,2013-02-02,England - League One 2012/2013,Crawley Town,Swindon Town,1,1,1-1,0-1,2,1,X,2
+1783408,2027-01-01,LEAGUE TWO,2012-08-21,England - League One 2012/2013,Swindon Town,Crawley Town,3,0,3-0,0-2,3,0,1,3
+1783408,2027-01-01,LEAGUE TWO,2012-02-14,England - League Two 2011/2012,Swindon Town,Crawley Town,3,0,3-0,0-1,3,0,1,3
+1783408,2027-01-01,LEAGUE TWO,2011-09-13,England - League Two 2011/2012,Crawley Town,Swindon Town,0,3,0-3,1-0,3,0,2,3
+1783408,2027-01-01,LEAGUE TWO,2010-12-07,England - FA Cup 2010/2011,Swindon Town,Crawley Town,2,3,2-3,1-2,5,1,2,6
+1783408,2027-01-01,LEAGUE TWO,2010-11-26,England - FA Cup 2010/2011,Crawley Town,Swindon Town,1,1,1-1,0-0,2,1,X,2
+1783409,2027-01-01,LEAGUE TWO,2026-04-11,England - League Two 2025/2026,Walsall,Cheltenham,0,4,0-4,0-0,4,0,2,6
+1783409,2027-01-01,LEAGUE TWO,2025-10-25,England - League Two 2025/2026,Cheltenham,Walsall,1,0,1-0,0-0,1,0,1,4
+1783409,2027-01-01,LEAGUE TWO,2025-02-25,England - League Two 2024/2025,Cheltenham,Walsall,2,2,2-2,1-0,4,1,X,6
+1783409,2027-01-01,LEAGUE TWO,2024-08-31,England - League Two 2024/2025,Walsall,Cheltenham,2,1,2-1,0-0,3,1,1,9
+1783409,2027-01-01,LEAGUE TWO,2022-09-20,England - Group Stage 2022/2023,Cheltenham,Walsall,2,1,2-1,0-2,3,1,1,3
+1783409,2027-01-01,LEAGUE TWO,2021-02-16,England - League Two 2020/2021,Walsall,Cheltenham,1,2,1-2,2-1,3,1,2,5
+1783409,2027-01-01,LEAGUE TWO,2020-11-21,England - League Two 2020/2021,Cheltenham,Walsall,3,0,3-0,0-0,3,0,1,8
+1783409,2027-01-01,LEAGUE TWO,2020-01-11,England - League Two 2019/2020,Cheltenham,Walsall,3,1,3-1,0-1,4,1,1,4
+1783409,2027-01-01,LEAGUE TWO,2019-10-19,England - League Two 2019/2020,Walsall,Cheltenham,1,2,1-2,1-0,3,1,2,3
+1783409,2027-01-01,LEAGUE TWO,2018-07-28,Friendly Games - Friendly Clubs 2018/2019,Cheltenham,Walsall,1,2,1-2,1-0,3,1,2,3
+1783409,2027-01-01,LEAGUE TWO,2009-03-28,England - League One 2008/2009,Walsall,Cheltenham,1,1,1-1,1-0,2,1,X,2
+1783409,2027-01-01,LEAGUE TWO,2008-12-20,England - League One 2008/2009,Cheltenham,Walsall,0,0,0-0,0-0,0,0,X,0
+1783409,2027-01-01,LEAGUE TWO,2008-10-07,England - Football League Trophy 2008/2009,Cheltenham,Walsall,1,2,1-2,0-1,3,1,2,3
+1783409,2027-01-01,LEAGUE TWO,2008-04-12,England - League One 2007/2008,Cheltenham,Walsall,1,2,1-2,2-0,3,1,2,3
+1783409,2027-01-01,LEAGUE TWO,2007-11-03,England - League One 2007/2008,Walsall,Cheltenham,2,0,2-0,0-1,2,0,1,2
+1783409,2027-01-01,LEAGUE TWO,2004-11-02,England - Football League Trophy 2004/2005,Cheltenham,Walsall,3,4,3-4,0-1,7,1,2,4
+1783407,2027-01-01,LEAGUE TWO,2024-02-24,England - National League 2023/2024,Chesterfield,Rochdale,2,2,2-2,0-0,4,1,X,11
+1783407,2027-01-01,LEAGUE TWO,2023-09-26,England - National League 2023/2024,Rochdale,Chesterfield,1,2,1-2,2-1,3,1,2,9
+1783407,2027-01-01,LEAGUE TWO,2017-03-25,England - League One 2016/2017,Chesterfield,Rochdale,1,3,1-3,3-0,4,1,2,5
+1783407,2027-01-01,LEAGUE TWO,2016-12-26,England - League One 2016/2017,Rochdale,Chesterfield,3,0,3-0,0-1,3,0,1,3
+1783407,2027-01-01,LEAGUE TWO,2016-12-06,England - Football League Trophy 2016/2017,Rochdale,Chesterfield,0,2,0-2,1-0,2,0,2,4
+1783407,2027-01-01,LEAGUE TWO,2016-08-09,England - League Cup 2016/2017,Rochdale,Chesterfield,3,1,3-1,1-0,4,1,1,4
+1783407,2027-01-01,LEAGUE TWO,2016-01-09,England - League One 2015/2016,Rochdale,Chesterfield,2,3,2-3,1-0,5,1,2,6
+1783407,2027-01-01,LEAGUE TWO,2015-10-06,England - Football League Trophy 2015/2016,Rochdale,Chesterfield,2,1,2-1,0-1,3,1,1,3
+1783407,2027-01-01,LEAGUE TWO,2015-08-22,England - League One 2015/2016,Chesterfield,Rochdale,0,0,0-0,0-0,0,0,X,0
+1783407,2027-01-01,LEAGUE TWO,2015-02-21,England - League One 2014/2015,Rochdale,Chesterfield,1,0,1-0,0-0,1,0,1,1
+1783407,2027-01-01,LEAGUE TWO,2014-08-16,England - League One 2014/2015,Chesterfield,Rochdale,2,1,2-1,0-1,3,1,1,3
+1783407,2027-01-01,LEAGUE TWO,2014-01-21,England - League Two 2013/2014,Chesterfield,Rochdale,2,2,2-2,0-1,4,1,X,5
+1783407,2027-01-01,LEAGUE TWO,2013-11-12,England - Football League Trophy 2013/2014,Chesterfield,Rochdale,3,0,3-0,0-1,3,0,1,3
+1783407,2027-01-01,LEAGUE TWO,2013-08-17,England - League Two 2013/2014,Rochdale,Chesterfield,2,2,2-2,1-1,4,1,X,4
+1783407,2027-01-01,LEAGUE TWO,2013-02-02,England - League Two 2012/2013,Rochdale,Chesterfield,1,1,1-1,0-0,2,1,X,3
+1783407,2027-01-01,LEAGUE TWO,2012-08-21,England - League Two 2012/2013,Chesterfield,Rochdale,1,1,1-1,0-0,2,1,X,2
+1783407,2027-01-01,LEAGUE TWO,2012-04-21,England - League One 2011/2012,Chesterfield,Rochdale,2,1,2-1,0-0,3,1,1,3
+1783407,2027-01-01,LEAGUE TWO,2011-10-25,England - League One 2011/2012,Rochdale,Chesterfield,1,1,1-1,1-0,2,1,X,2
+1783407,2027-01-01,LEAGUE TWO,2011-08-09,England - League Cup 2011/2012,Rochdale,Chesterfield,3,2,3-2,1-1,5,1,1,5
+1783407,2027-01-01,LEAGUE TWO,2010-04-03,England - League Two 2009/2010,Chesterfield,Rochdale,2,0,2-0,0-0,2,0,1,2
+1783407,2027-01-01,LEAGUE TWO,2009-11-14,England - League Two 2009/2010,Rochdale,Chesterfield,2,3,2-3,2-0,5,1,2,5
+1783407,2027-01-01,LEAGUE TWO,2009-03-25,England - League Two 2008/2009,Chesterfield,Rochdale,3,0,3-0,0-1,3,0,1,3
+1783407,2027-01-01,LEAGUE TWO,2008-09-20,England - League Two 2008/2009,Rochdale,Chesterfield,2,1,2-1,0-0,3,1,1,4
+1783407,2027-01-01,LEAGUE TWO,2008-03-01,England - League Two 2007/2008,Rochdale,Chesterfield,0,1,0-1,0-0,1,0,2,1
+1783407,2027-01-01,LEAGUE TWO,2008-01-16,England - League Two 2007/2008,Chesterfield,Rochdale,3,4,3-4,2-0,7,1,2,7
+1783407,2027-01-01,LEAGUE TWO,2001-03-17,England - League Two 2000/2001,Chesterfield,Rochdale,1,1,1-1,1-0,2,1,X,2
+1783407,2027-01-01,LEAGUE TWO,2000-10-17,England - League Two 2000/2001,Rochdale,Chesterfield,2,2,2-2,2-1,4,1,X,4
+1783407,2027-01-01,LEAGUE TWO,1994-12-09,England - League Two 1994/1995,Chesterfield,Rochdale,2,2,2-2,2-2,4,1,X,4
+1783407,2027-01-01,LEAGUE TWO,1994-08-19,England - League Two 1994/1995,Rochdale,Chesterfield,4,1,4-1,1-4,5,1,1,5
+1783407,2027-01-01,LEAGUE TWO,1994-03-18,England - League Two 1993/1994,Chesterfield,Rochdale,1,1,1-1,1-1,2,1,X,2
+1783407,2027-01-01,LEAGUE TWO,1993-09-24,England - League Two 1993/1994,Rochdale,Chesterfield,5,1,5-1,1-5,6,1,1,6
+1783406,2027-01-01,LEAGUE TWO,2026-01-09,England - Fa Cup 2025/2026,Port Vale,Fleetwood Town,1,0,1-0,0-1,1,0,1,5
+1783406,2027-01-01,LEAGUE TWO,2025-11-11,England - Efl Trophy Northern Grp. G 2025/2026,Port Vale,Fleetwood Town,3,3,3-3,0-0,6,1,X,6
+1783406,2027-01-01,LEAGUE TWO,2025-03-08,England - League Two 2024/2025,Fleetwood Town,Port Vale,1,1,1-1,0-0,2,1,X,2
+1783406,2027-01-01,LEAGUE TWO,2024-10-19,England - League Two 2024/2025,Port Vale,Fleetwood Town,3,1,3-1,1-1,4,1,1,8
+1783406,2027-01-01,LEAGUE TWO,2024-02-27,England - League One 2023/2024,Port Vale,Fleetwood Town,2,2,2-2,0-2,4,1,X,6
+1783406,2027-01-01,LEAGUE TWO,2024-02-03,England - League One 2023/2024,Fleetwood Town,Port Vale,3,0,3-0,0-1,3,0,1,7
+1783406,2027-01-01,LEAGUE TWO,2023-08-08,England - League Cup 2023/2024,Port Vale,Fleetwood Town,3,2,3-2,1-1,5,1,1,5
+1783406,2027-01-01,LEAGUE TWO,2023-03-11,England - League One 2022/2023,Fleetwood Town,Port Vale,1,1,1-1,0-0,2,1,X,6
+1783406,2027-01-01,LEAGUE TWO,2022-07-30,England - League One 2022/2023,Port Vale,Fleetwood Town,2,1,2-1,1-2,3,1,1,7
+1783406,2027-01-01,LEAGUE TWO,2020-09-15,England - League Cup 2020/2021,Fleetwood Town,Port Vale,2,1,2-1,0-1,3,1,1,3
+1783406,2027-01-01,LEAGUE TWO,2019-07-17,Friendly Games - Friendly Clubs 2019/2020,Port Vale,Fleetwood Town,1,0,1-0,0-0,1,0,1,1
+1783406,2027-01-01,LEAGUE TWO,2017-04-30,England - League One 2016/2017,Fleetwood Town,Port Vale,0,0,0-0,0-0,0,0,X,0
+1783406,2027-01-01,LEAGUE TWO,2016-11-12,England - League One 2016/2017,Port Vale,Fleetwood Town,2,1,2-1,0-0,3,1,1,5
+1783406,2027-01-01,LEAGUE TWO,2016-02-13,England - League One 2015/2016,Port Vale,Fleetwood Town,0,0,0-0,0-0,0,0,X,0
+1783406,2027-01-01,LEAGUE TWO,2015-09-26,England - League One 2015/2016,Fleetwood Town,Port Vale,1,2,1-2,0-1,3,1,2,3
+1783406,2027-01-01,LEAGUE TWO,2015-05-03,England - League One 2014/2015,Port Vale,Fleetwood Town,1,2,1-2,2-0,3,1,2,3
+1783406,2027-01-01,LEAGUE TWO,2014-10-04,England - League One 2014/2015,Fleetwood Town,Port Vale,1,0,1-0,0-0,1,0,1,2
+1783406,2027-01-01,LEAGUE TWO,2013-01-01,England - League Two 2012/2013,Port Vale,Fleetwood Town,0,2,0-2,2-0,2,0,2,2
+1783406,2027-01-01,LEAGUE TWO,2012-09-18,England - League Two 2012/2013,Fleetwood Town,Port Vale,2,5,2-5,2-1,7,1,2,7
+1783404,2027-01-01,LEAGUE TWO,2026-05-02,England - League Two 2025/2026,Tranmere,Grimsby,1,1,1-1,1-0,2,1,X,1
+1783404,2027-01-01,LEAGUE TWO,2025-11-27,England - League Two 2025/2026,Grimsby,Tranmere,1,2,1-2,0-0,3,1,2,7
+1783404,2027-01-01,LEAGUE TWO,2025-03-04,England - League Two 2024/2025,Grimsby,Tranmere,1,1,1-1,1-0,2,1,X,4
+1783404,2027-01-01,LEAGUE TWO,2024-10-22,England - League Two 2024/2025,Tranmere,Grimsby,0,1,0-1,0-0,1,0,2,9
+1783404,2027-01-01,LEAGUE TWO,2024-01-27,England - League Two 2023/2024,Grimsby,Tranmere,1,2,1-2,1-1,3,1,2,6
+1783404,2027-01-01,LEAGUE TWO,2023-10-07,England - League Two 2023/2024,Tranmere,Grimsby,2,2,2-2,2-1,4,1,X,6
+1783404,2027-01-01,LEAGUE TWO,2023-04-22,England - League Two 2022/2023,Tranmere,Grimsby,2,0,2-0,0-1,2,0,1,5
+1783404,2027-01-01,LEAGUE TWO,2022-12-10,England - League Two 2022/2023,Grimsby,Tranmere,2,1,2-1,0-1,3,1,1,5
+1783404,2027-01-01,LEAGUE TWO,2021-03-17,England - League Two 2020/2021,Grimsby,Tranmere,0,0,0-0,0-0,0,0,X,4
+1783404,2027-01-01,LEAGUE TWO,2020-11-21,England - League Two 2020/2021,Tranmere,Grimsby,5,0,5-0,0-4,5,0,1,8
+1783404,2027-01-01,LEAGUE TWO,2019-03-12,England - League Two 2018/2019,Tranmere,Grimsby,4,1,4-1,1-4,5,1,1,5
+1783404,2027-01-01,LEAGUE TWO,2018-11-27,England - League Two 2018/2019,Grimsby,Tranmere,5,2,5-2,1-2,7,1,1,7
+1783404,2027-01-01,LEAGUE TWO,2016-04-30,England - National League 2015/2016,Tranmere,Grimsby,1,0,1-0,0-1,1,0,1,1
+1783404,2027-01-01,LEAGUE TWO,2015-09-18,England - National League 2015/2016,Grimsby,Tranmere,1,1,1-1,0-1,2,1,X,2
+1783404,2027-01-01,LEAGUE TWO,2009-08-11,England - League Cup 2009/2010,Tranmere,Grimsby,4,0,4-0,0-3,4,0,1,4
+1783404,2027-01-01,LEAGUE TWO,2008-08-12,England - League Cup 2008/2009,Grimsby,Tranmere,2,0,2-0,0-1,2,0,1,2
+1783404,2027-01-01,LEAGUE TWO,2004-05-08,England - League One 2003/2004,Tranmere,Grimsby,2,1,2-1,1-0,3,1,1,4
+1783404,2027-01-01,LEAGUE TWO,2003-11-29,England - League One 2003/2004,Grimsby,Tranmere,0,1,0-1,0-0,1,0,2,1
+1783404,2027-01-01,LEAGUE TWO,2001-04-07,England - Championship 2000/2001,Grimsby,Tranmere,3,1,3-1,1-0,4,1,1,4
+1783404,2027-01-01,LEAGUE TWO,2000-12-09,England - Championship 2000/2001,Tranmere,Grimsby,2,0,2-0,0-0,2,0,1,2
+1783404,2027-01-01,LEAGUE TWO,2000-04-29,England - Championship 1999/2000,Grimsby,Tranmere,1,2,1-2,1-1,3,1,2,3
+1783404,2027-01-01,LEAGUE TWO,1999-10-19,England - Championship 1999/2000,Tranmere,Grimsby,3,2,3-2,1-2,5,1,1,5
+1783404,2027-01-01,LEAGUE TWO,1999-05-01,England - Championship 1998/1999,Grimsby,Tranmere,1,0,1-0,0-1,1,0,1,1
+1783404,2027-01-01,LEAGUE TWO,1998-12-05,England - Championship 1998/1999,Tranmere,Grimsby,1,2,1-2,1-1,3,1,2,3
+1783404,2027-01-01,LEAGUE TWO,1997-03-21,England - Championship 1996/1997,Grimsby,Tranmere,0,0,0-0,0-0,0,0,X,0
+1783404,2027-01-01,LEAGUE TWO,1996-08-22,England - Championship 1996/1997,Tranmere,Grimsby,3,2,3-2,2-3,5,1,1,5
+1783404,2027-01-01,LEAGUE TWO,1996-04-26,England - Championship 1995/1996,Grimsby,Tranmere,1,1,1-1,1-1,2,1,X,2
+1783404,2027-01-01,LEAGUE TWO,1995-11-24,England - Championship 1995/1996,Tranmere,Grimsby,0,1,0-1,1-0,1,0,2,1
+1783404,2027-01-01,LEAGUE TWO,1995-03-10,England - Championship 1994/1995,Tranmere,Grimsby,2,0,2-0,0-2,2,0,1,2
+1783404,2027-01-01,LEAGUE TWO,1994-08-26,England - Championship 1994/1995,Grimsby,Tranmere,3,1,3-1,1-3,4,1,1,4
+1783404,2027-01-01,LEAGUE TWO,1994-03-04,England - Championship 1993/1994,Tranmere,Grimsby,1,2,1-2,2-1,3,1,2,3
+1783404,2027-01-01,LEAGUE TWO,1993-08-27,England - Championship 1993/1994,Grimsby,Tranmere,0,0,0-0,0-0,0,0,X,0
+1783403,2027-01-01,LEAGUE TWO,2026-03-28,England - League Two 2025/2026,Crewe,Oldham,2,1,2-1,1-1,3,1,1,7
+1783403,2027-01-01,LEAGUE TWO,2025-11-15,England - League Two 2025/2026,Oldham,Crewe,0,0,0-0,0-0,0,0,X,3
+1783403,2027-01-01,LEAGUE TWO,2020-02-08,England - League Two 2019/2020,Crewe,Oldham,2,1,2-1,0-0,3,1,1,3
+1783403,2027-01-01,LEAGUE TWO,2019-08-10,England - League Two 2019/2020,Oldham,Crewe,1,2,1-2,2-1,3,1,2,3
+1783403,2027-01-01,LEAGUE TWO,2019-02-16,England - League Two 2018/2019,Oldham,Crewe,1,1,1-1,0-1,2,1,X,2
+1783403,2027-01-01,LEAGUE TWO,2018-12-08,England - League Two 2018/2019,Crewe,Oldham,0,2,0-2,2-0,2,0,2,2
+1783403,2027-01-01,LEAGUE TWO,2017-10-03,England - Football League Trophy 2017/2018,Crewe,Oldham,0,1,0-1,1-0,1,0,2,1
+1783403,2027-01-01,LEAGUE TWO,2016-04-23,England - League One 2015/2016,Oldham,Crewe,1,0,1-0,0-0,1,0,1,1
+1783403,2027-01-01,LEAGUE TWO,2015-11-28,England - League One 2015/2016,Crewe,Oldham,1,0,1-0,0-1,1,0,1,1
+1783403,2027-01-01,LEAGUE TWO,2015-03-21,England - League One 2014/2015,Crewe,Oldham,0,1,0-1,0-0,1,0,2,1
+1783403,2027-01-01,LEAGUE TWO,2014-12-26,England - League One 2014/2015,Oldham,Crewe,1,2,1-2,0-0,3,1,2,4
+1783403,2027-01-01,LEAGUE TWO,2014-03-15,England - League One 2013/2014,Crewe,Oldham,1,1,1-1,0-0,2,1,X,2
+1783403,2027-01-01,LEAGUE TWO,2013-09-21,England - League One 2013/2014,Oldham,Crewe,1,1,1-1,1-0,2,1,X,3
+1783403,2027-01-01,LEAGUE TWO,2012-12-29,England - League One 2012/2013,Oldham,Crewe,1,2,1-2,0-0,3,1,2,3
+1783403,2027-01-01,LEAGUE TWO,2012-10-02,England - League One 2012/2013,Crewe,Oldham,0,2,0-2,0-0,2,0,2,2
+1783403,2027-01-01,LEAGUE TWO,2011-11-08,England - Football League Trophy 2011/2012,Oldham,Crewe,3,1,3-1,0-1,4,1,1,4
+1783403,2027-01-01,LEAGUE TWO,2009-04-13,England - League One 2008/2009,Oldham,Crewe,1,1,1-1,0-1,2,1,X,2
+1783403,2027-01-01,LEAGUE TWO,2008-12-26,England - League One 2008/2009,Crewe,Oldham,0,3,0-3,0-0,3,0,2,3
+1783403,2027-01-01,LEAGUE TWO,2008-05-03,England - League One 2007/2008,Crewe,Oldham,1,4,1-4,2-0,5,1,2,5
+1783403,2027-01-01,LEAGUE TWO,2007-12-01,England - FA Cup 2007/2008,Oldham,Crewe,1,0,1-0,0-1,1,0,1,1
+1783403,2027-01-01,LEAGUE TWO,2007-09-29,England - League One 2007/2008,Oldham,Crewe,3,2,3-2,2-1,5,1,1,5
+1783403,2027-01-01,LEAGUE TWO,2007-04-21,England - League One 2006/2007,Crewe,Oldham,2,1,2-1,0-1,3,1,1,3
+1783403,2027-01-01,LEAGUE TWO,2006-12-05,England - League One 2006/2007,Oldham,Crewe,1,0,1-0,0-1,1,0,1,1
+1783403,2027-01-01,LEAGUE TWO,2003-01-25,England - League One 2002/2003,Oldham,Crewe,1,3,1-3,0-0,4,1,2,5
+1783403,2027-01-01,LEAGUE TWO,2002-12-29,England - League One 2002/2003,Crewe,Oldham,1,2,1-2,1-0,3,1,2,3
+1783402,2027-01-01,LEAGUE TWO,2014-03-04,England - League One 2013/2014,Colchester,Rotherham,0,0,0-0,0-0,0,0,X,0
+1783402,2027-01-01,LEAGUE TWO,2013-11-02,England - League One 2013/2014,Rotherham,Colchester,2,2,2-2,1-2,4,1,X,4
+1783402,2027-01-01,LEAGUE TWO,2006-04-29,England - League One 2005/2006,Colchester,Rotherham,2,0,2-0,0-1,2,0,1,2
+1783402,2027-01-01,LEAGUE TWO,2005-11-12,England - League One 2005/2006,Rotherham,Colchester,1,2,1-2,0-1,3,1,2,3
+1783402,2027-01-01,LEAGUE TWO,2003-09-23,England - League Cup 2003/2004,Rotherham,Colchester,1,0,1-0,0-1,1,0,1,2
+1783402,2027-01-01,LEAGUE TWO,2001-02-27,England - League One 2000/2001,Rotherham,Colchester,3,2,3-2,1-0,5,1,1,5
+1783402,2027-01-01,LEAGUE TWO,2000-08-18,England - League One 2000/2001,Colchester,Rotherham,0,1,0-1,1-0,1,0,2,1
+1783402,2027-01-01,LEAGUE TWO,1998-04-02,England - League Two 1997/1998,Colchester,Rotherham,2,1,2-1,1-2,3,1,1,3
+1783402,2027-01-01,LEAGUE TWO,1997-11-28,England - League Two 1997/1998,Rotherham,Colchester,3,2,3-2,2-3,5,1,1,5
+1783401,2027-01-01,LEAGUE TWO,2026-02-21,England - League Two 2025/2026,Accrington St,Shrewsbury,0,2,0-2,1-0,2,0,2,5
+1783401,2027-01-01,LEAGUE TWO,2025-08-30,England - League Two 2025/2026,Shrewsbury,Accrington St,0,0,0-0,0-0,0,0,X,6
+1783401,2027-01-01,LEAGUE TWO,2023-02-18,England - League One 2022/2023,Accrington St,Shrewsbury,1,0,1-0,0-1,1,0,1,7
+1783401,2027-01-01,LEAGUE TWO,2022-08-06,England - League One 2022/2023,Shrewsbury,Accrington St,0,1,0-1,0-0,1,0,2,5
+1783401,2027-01-01,LEAGUE TWO,2021-12-29,England - League One 2021/2022,Shrewsbury,Accrington St,0,0,0-0,0-0,0,0,X,4
+1783401,2027-01-01,LEAGUE TWO,2021-09-04,England - League One 2021/2022,Accrington St,Shrewsbury,1,0,1-0,0-1,1,0,1,6
+1783401,2027-01-01,LEAGUE TWO,2021-02-20,England - League One 2020/2021,Accrington St,Shrewsbury,1,1,1-1,0-0,2,1,X,6
+1783401,2027-01-01,LEAGUE TWO,2020-12-02,England - League One 2020/2021,Shrewsbury,Accrington St,2,2,2-2,1-1,4,1,X,9
+1783401,2027-01-01,LEAGUE TWO,2020-02-11,England - League One 2019/2020,Shrewsbury,Accrington St,0,2,0-2,1-0,2,0,2,2
+1783401,2027-01-01,LEAGUE TWO,2019-08-20,England - League One 2019/2020,Accrington St,Shrewsbury,2,3,2-3,0-0,5,1,2,5
+1783401,2027-01-01,LEAGUE TWO,2018-12-26,England - League One 2018/2019,Accrington St,Shrewsbury,2,1,2-1,0-2,3,1,1,3
+1783401,2027-01-01,LEAGUE TWO,2018-10-06,England - League One 2018/2019,Shrewsbury,Accrington St,1,0,1-0,0-0,1,0,1,2
+1783401,2027-01-01,LEAGUE TWO,2015-03-03,England - League Two 2014/2015,Accrington St,Shrewsbury,1,2,1-2,1-1,3,1,2,3
+1783401,2027-01-01,LEAGUE TWO,2014-08-19,England - League Two 2014/2015,Shrewsbury,Accrington St,4,0,4-0,0-3,4,0,1,5
+1783401,2027-01-01,LEAGUE TWO,2012-04-21,England - League Two 2011/2012,Accrington St,Shrewsbury,1,1,1-1,1-0,2,1,X,2
+1783401,2027-01-01,LEAGUE TWO,2011-10-25,England - League Two 2011/2012,Shrewsbury,Accrington St,1,0,1-0,0-1,1,0,1,1
+1783401,2027-01-01,LEAGUE TWO,2011-04-25,England - League Two 2010/2011,Shrewsbury,Accrington St,0,0,0-0,0-0,0,0,X,0
+1783401,2027-01-01,LEAGUE TWO,2011-01-18,England - League Two 2010/2011,Accrington St,Shrewsbury,1,3,1-3,0-0,4,1,2,4
+1783401,2027-01-01,LEAGUE TWO,2010-01-30,England - League Two 2009/2010,Shrewsbury,Accrington St,0,1,0-1,1-0,1,0,2,2
+1783401,2027-01-01,LEAGUE TWO,2009-10-20,England - Football League Trophy 2009/2010,Accrington St,Shrewsbury,2,0,2-0,0-0,2,0,1,2
+1783401,2027-01-01,LEAGUE TWO,2009-08-29,England - League Two 2009/2010,Accrington St,Shrewsbury,1,3,1-3,1-0,4,1,2,4
+1783401,2027-01-01,LEAGUE TWO,2009-02-03,England - League Two 2008/2009,Shrewsbury,Accrington St,2,0,2-0,0-2,2,0,1,2
+1783401,2027-01-01,LEAGUE TWO,2008-10-21,England - League Two 2008/2009,Accrington St,Shrewsbury,2,1,2-1,0-2,3,1,1,3
+1783401,2027-01-01,LEAGUE TWO,2007-12-22,England - League Two 2007/2008,Accrington St,Shrewsbury,1,2,1-2,0-1,3,1,2,3
+1783401,2027-01-01,LEAGUE TWO,2007-09-15,England - League Two 2007/2008,Shrewsbury,Accrington St,2,0,2-0,0-1,2,0,1,3
+1783401,2027-01-01,LEAGUE TWO,2007-04-21,England - League Two 2006/2007,Shrewsbury,Accrington St,2,1,2-1,1-1,3,1,1,3
+1783401,2027-01-01,LEAGUE TWO,2006-12-02,England - League Two 2006/2007,Accrington St,Shrewsbury,3,3,3-3,2-1,6,1,X,6
+1783401,2027-01-01,LEAGUE TWO,2004-01-17,England - Football Conference 2003/2004,Shrewsbury,Accrington St,0,0,0-0,0-0,0,0,X,0
+1783401,2027-01-01,LEAGUE TWO,2003-08-16,England - Football Conference 2003/2004,Accrington St,Shrewsbury,0,1,0-1,0-0,1,0,2,1
